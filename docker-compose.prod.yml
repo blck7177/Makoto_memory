@@ -1,0 +1,371 @@
+version: '3.8'
+
+# 生产环境 Docker Compose 配置
+# 使用方法: docker-compose -f docker-compose.yml -f docker-compose.prod.yml up -d
+
+services:
+  # =============================================================================
+  # FastAPI - 生产环境配置
+  # =============================================================================
+  fastapi:
+    build:
+      context: .
+      dockerfile: FastAPI/Dockerfile.prod
+      target: production
+    image: memory-fastapi:latest
+    environment:
+      - ENVIRONMENT=production
+      - DEBUG=false
+      - FASTAPI_RELOAD=false
+      - LOG_LEVEL=WARNING
+      - PYTHONPATH=/app
+    command: gunicorn FastAPI.main:app -w 8 -k uvicorn.workers.UvicornWorker -b 0.0.0.0:8000 --log-level warning
+    deploy:
+      resources:
+        limits:
+          cpus: '2.0'
+          memory: 4G
+        reservations:
+          cpus: '1.0'
+          memory: 2G
+      restart_policy:
+        condition: on-failure
+        delay: 5s
+        max_attempts: 3
+        window: 120s
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 40s
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.fastapi.rule=Host(`${DOMAIN}`)"
+      - "traefik.http.routers.fastapi.tls=true"
+      - "traefik.http.routers.fastapi.tls.certresolver=letsencrypt"
+    
+  # =============================================================================
+  # Qdrant - 生产环境配置
+  # =============================================================================
+  qdrant:
+    image: qdrant/qdrant:v1.7.4
+    environment:
+      - QDRANT__LOG_LEVEL=WARNING
+      - QDRANT__SERVICE__ENABLE_CORS=false
+      - QDRANT__SERVICE__MAX_REQUEST_SIZE_MB=32
+      - QDRANT__STORAGE__PERFORMANCE__MAX_SEGMENT_SIZE_KB=2000000
+    deploy:
+      resources:
+        limits:
+          cpus: '1.0'
+          memory: 2G
+        reservations:
+          cpus: '0.5'
+          memory: 1G
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:6333/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 40s
+    
+    
+  # =============================================================================
+  # PostgreSQL Conversation Record - 生产环境配置
+  # =============================================================================
+  postgres-conversation:
+    image: postgres:15-alpine
+    environment:
+      - POSTGRES_DB=conversation_db
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=${POSTGRES_CONVERSATION_PASSWORD}
+      - POSTGRES_INITDB_ARGS=--encoding=UTF-8 --lc-collate=C --lc-ctype=C
+      - POSTGRES_SHARED_PRELOAD_LIBRARIES=pg_stat_statements
+      - POSTGRES_MAX_CONNECTIONS=200
+      - POSTGRES_SHARED_BUFFERS=256MB
+      - POSTGRES_EFFECTIVE_CACHE_SIZE=1GB
+      - POSTGRES_WORK_MEM=4MB
+      - POSTGRES_MAINTENANCE_WORK_MEM=64MB
+    volumes:
+      - postgres_conversation_prod_data:/var/lib/postgresql/data
+      - ./database/init-scripts/conversation-db-init.sql:/docker-entrypoint-initdb.d/01-init.sql
+      - ./database/init-scripts/prod-optimizations.sql:/docker-entrypoint-initdb.d/02-optimizations.sql
+    deploy:
+      resources:
+        limits:
+          cpus: '1.0'
+          memory: 2G
+        reservations:
+          cpus: '0.5'
+          memory: 1G
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d conversation_db"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 40s
+    
+  # =============================================================================
+  # Redis - 生产环境配置
+  # =============================================================================
+  redis:
+    image: redis:7-alpine
+    command: >
+      redis-server 
+      --appendonly yes 
+      --appendfsync everysec
+      --save 900 1
+      --save 300 10
+      --save 60 10000
+      --maxmemory 1gb
+      --maxmemory-policy allkeys-lru
+      --tcp-keepalive 300
+      --timeout 0
+      ${REDIS_PASSWORD:+--requirepass $REDIS_PASSWORD}
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 1G
+        reservations:
+          cpus: '0.25'
+          memory: 512M
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    
+  # =============================================================================
+  # Celery Worker - 生产环境配置
+  # =============================================================================
+  celery-worker:
+    build:
+      context: .
+      dockerfile: FastAPI/Dockerfile.prod
+      target: production
+    image: memory-celery-worker:latest
+    environment:
+      - ENVIRONMENT=production
+      - DEBUG=false
+      - LOG_LEVEL=WARNING
+      - PYTHONPATH=/app
+    command: celery -A FastAPI.celery_app worker --loglevel=warning --concurrency=8 --prefetch-multiplier=1
+    deploy:
+      resources:
+        limits:
+          cpus: '2.0'
+          memory: 4G
+        reservations:
+          cpus: '1.0'
+          memory: 2G
+      restart_policy:
+        condition: on-failure
+        delay: 5s
+        max_attempts: 3
+        window: 120s
+    healthcheck:
+      test: ["CMD", "celery", "-A", "FastAPI.celery_app", "inspect", "ping"]
+      interval: 60s
+      timeout: 30s
+      retries: 5
+      start_period: 40s
+    
+  # =============================================================================
+  # Celery Beat - 生产环境配置
+  # =============================================================================
+  celery-beat:
+    build:
+      context: .
+      dockerfile: FastAPI/Dockerfile.prod
+      target: production
+    image: memory-celery-beat:latest
+    environment:
+      - ENVIRONMENT=production
+      - DEBUG=false
+      - LOG_LEVEL=WARNING
+      - PYTHONPATH=/app
+    command: celery -A FastAPI.celery_app beat --loglevel=warning --schedule=/app/celerybeat-schedule
+    volumes:
+      - celery_beat_prod_data:/app/celerybeat-schedule
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 1G
+        reservations:
+          cpus: '0.25'
+          memory: 512M
+      restart_policy:
+        condition: on-failure
+        delay: 5s
+        max_attempts: 3
+        window: 120s
+    
+  # =============================================================================
+  # Nginx - 反向代理和负载均衡
+  # =============================================================================
+  nginx:
+    image: nginx:alpine
+    container_name: memory-nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./nginx/conf.d:/etc/nginx/conf.d:ro
+      - ./nginx/ssl:/etc/nginx/ssl:ro
+      - nginx_logs:/var/log/nginx
+    depends_on:
+      - fastapi
+    networks:
+      - memory-network
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 512M
+        reservations:
+          cpus: '0.25'
+          memory: 256M
+    healthcheck:
+      test: ["CMD", "nginx", "-t"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.routers.nginx.rule=Host(`${DOMAIN}`)"
+      - "traefik.http.routers.nginx.tls=true"
+      - "traefik.http.routers.nginx.tls.certresolver=letsencrypt"
+    
+  # =============================================================================
+  # 监控 - Prometheus
+  # =============================================================================
+  prometheus:
+    image: prom/prometheus:latest
+    container_name: memory-prometheus
+    ports:
+      - "9090:9090"
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - prometheus_data:/prometheus
+    command:
+      - '--config.file=/etc/prometheus/prometheus.yml'
+      - '--storage.tsdb.path=/prometheus'
+      - '--web.console.libraries=/etc/prometheus/console_libraries'
+      - '--web.console.templates=/etc/prometheus/consoles'
+      - '--storage.tsdb.retention.time=200h'
+      - '--web.enable-lifecycle'
+    networks:
+      - memory-network
+    restart: unless-stopped
+    profiles:
+      - monitoring
+    
+  # =============================================================================
+  # 监控 - Grafana
+  # =============================================================================
+  grafana:
+    image: grafana/grafana:latest
+    container_name: memory-grafana
+    ports:
+      - "3000:3000"
+    environment:
+      - GF_SECURITY_ADMIN_PASSWORD=${GRAFANA_PASSWORD:-admin}
+      - GF_USERS_ALLOW_SIGN_UP=false
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./monitoring/grafana/provisioning:/etc/grafana/provisioning
+      - ./monitoring/grafana/dashboards:/var/lib/grafana/dashboards
+    depends_on:
+      - prometheus
+    networks:
+      - memory-network
+    restart: unless-stopped
+    profiles:
+      - monitoring
+    
+  # =============================================================================
+  # 日志聚合 - ELK Stack (可选)
+  # =============================================================================
+  elasticsearch:
+    image: docker.elastic.co/elasticsearch/elasticsearch:8.11.0
+    container_name: memory-elasticsearch
+    environment:
+      - discovery.type=single-node
+      - ES_JAVA_OPTS=-Xms1g -Xmx1g
+      - xpack.security.enabled=false
+    volumes:
+      - elasticsearch_data:/usr/share/elasticsearch/data
+    ports:
+      - "9200:9200"
+    networks:
+      - memory-network
+    restart: unless-stopped
+    profiles:
+      - logging
+    deploy:
+      resources:
+        limits:
+          cpus: '1.0'
+          memory: 2G
+        reservations:
+          cpus: '0.5'
+          memory: 1G
+    
+  logstash:
+    image: docker.elastic.co/logstash/logstash:8.11.0
+    container_name: memory-logstash
+    volumes:
+      - ./logging/logstash.conf:/usr/share/logstash/pipeline/logstash.conf:ro
+      - ./logs:/logs:ro
+    depends_on:
+      - elasticsearch
+    networks:
+      - memory-network
+    restart: unless-stopped
+    profiles:
+      - logging
+    
+  kibana:
+    image: docker.elastic.co/kibana/kibana:8.11.0
+    container_name: memory-kibana
+    ports:
+      - "5601:5601"
+    environment:
+      - ELASTICSEARCH_HOSTS=http://elasticsearch:9200
+    depends_on:
+      - elasticsearch
+    networks:
+      - memory-network
+    restart: unless-stopped
+    profiles:
+      - logging
+
+# =============================================================================
+# 生产环境专用 Volumes
+# =============================================================================
+volumes:
+  postgres_conversation_prod_data:
+    driver: local
+    name: memory-postgres-conversation-prod-data
+  celery_beat_prod_data:
+    driver: local
+    name: memory-celery-beat-prod-data
+  nginx_logs:
+    driver: local
+    name: memory-nginx-logs
+  prometheus_data:
+    driver: local
+    name: memory-prometheus-data
+  grafana_data:
+    driver: local
+    name: memory-grafana-data
+  elasticsearch_data:
+    driver: local
+    name: memory-elasticsearch-data 

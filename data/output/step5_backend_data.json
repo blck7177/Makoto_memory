@@ -1,0 +1,61 @@
+{
+  "step_info": {
+    "number": 5,
+    "name": "Saving Edges to SQL"
+  },
+  "status": "completed",
+  "start_time": "2025-06-22 16:34:03,115",
+  "end_time": null,
+  "duration": null,
+  "config": {},
+  "result": null,
+  "token_usage": {},
+  "success": {
+    "message": "Successfully saved 12 edges to SQL",
+    "count": 12,
+    "type": "edges"
+  },
+  "progress": 100,
+  "step5_details": {
+    "node_mapping": {
+      "entries": 5
+    },
+    "edges_saved": 12,
+    "user_id": "1cea5db3-0b1f-4f3d-97c9-10fc9763a051",
+    "sql_connected": true,
+    "timeline": [
+      {
+        "timestamp": "2025-06-22 16:34:03,115",
+        "event": "Step 5 Started"
+      },
+      {
+        "timestamp": "2025-06-22 16:34:03,115",
+        "event": "Node Mapping Created",
+        "details": "5 entries"
+      },
+      {
+        "timestamp": "2025-06-22 16:34:03,145",
+        "event": "SQL Connection Initialized"
+      },
+      {
+        "timestamp": "2025-06-22 16:34:03,145",
+        "event": "Save Edges Started",
+        "details": "User: 1cea5db3-0b1f-4f3d-97c9-10fc9763a051"
+      },
+      {
+        "timestamp": "2025-06-22 16:34:03,154",
+        "event": "Edges Saved",
+        "details": "12 edges saved"
+      },
+      {
+        "timestamp": "2025-06-22 16:34:03,154",
+        "event": "Edges Saved",
+        "details": "12 edges saved"
+      },
+      {
+        "timestamp": "2025-06-22 16:34:03,154",
+        "event": "Step 5 Completed"
+      }
+    ]
+  }
+}

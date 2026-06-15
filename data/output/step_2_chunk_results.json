@@ -1,0 +1,276 @@
+[
+    {
+        "label": "分手",
+        "type": "event",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "失落",
+        "type": "emotion",
+        "original_label": "失落",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "愧疚",
+        "type": "emotion",
+        "original_label": "愧疚",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "担忧",
+        "type": "emotion",
+        "original_label": "担忧",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "反思",
+        "type": "cognition",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "期待",
+        "type": "emotion",
+        "original_label": "期待",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "焦虑",
+        "type": "emotion",
+        "original_label": "焦虑",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "慢慢走出",
+        "type": "emotion",
+        "original_label": "慢慢走出",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "忍受困难",
+        "type": "emotion",
+        "original_label": "忍受困难",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "写信",
+        "type": "action",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "情绪分析",
+        "type": "tool_use",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "情绪波动图",
+        "type": "tool_use",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "统计指标",
+        "type": "tool_use",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "关键触发事件",
+        "type": "event",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "情绪恢复曲线",
+        "type": "cognition",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "情绪评分",
+        "type": "cognition",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "活动对比",
+        "type": "cognition",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "label": "图表依赖",
+        "type": "cognition",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "时间管理工具",
+        "type": "tool_use",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "工作效率",
+        "type": "cognition",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "投资走势",
+        "type": "cognition",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "基本面分析",
+        "type": "cognition",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "综合仪表盘",
+        "type": "tool_use",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "担忧",
+        "type": "emotion",
+        "original_label": "担心",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "犹豫",
+        "type": "emotion",
+        "original_label": "犹豫",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "专注",
+        "type": "emotion",
+        "original_label": "专注",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "好奇",
+        "type": "emotion",
+        "original_label": "感兴趣",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "满意",
+        "type": "emotion",
+        "original_label": "觉得还不错",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "效率分析",
+        "type": "action",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "设计工作效率提醒系统",
+        "type": "action",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "学习基本面分析",
+        "type": "action",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "写分析博客",
+        "type": "action",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "绘制雷达图",
+        "type": "action",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "添加简洁说明",
+        "type": "action",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "label": "个人状态图",
+        "type": "event",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "节点embedding",
+        "type": "action",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "相似性检索",
+        "type": "action",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "社群检测",
+        "type": "action",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "关系预测",
+        "type": "action",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "图表结构设计",
+        "type": "action",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "兴奋",
+        "type": "emotion",
+        "original_label": "兴奋",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "专注",
+        "type": "emotion",
+        "original_label": "专注",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "好奇",
+        "type": "emotion",
+        "original_label": "好奇",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "满意",
+        "type": "emotion",
+        "original_label": "满意",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "担忧",
+        "type": "emotion",
+        "original_label": "担忧",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "期待",
+        "type": "emotion",
+        "original_label": "期待",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "感谢",
+        "type": "emotion",
+        "original_label": "感谢",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "可视化工具",
+        "type": "tool_use",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "Cypher 查询",
+        "type": "action",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "天气干扰因素",
+        "type": "cognition",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "label": "聚类分析",
+        "type": "action",
+        "source_file": "chat_simu_3.json"
+    }
+]

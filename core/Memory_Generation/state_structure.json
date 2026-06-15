@@ -1,0 +1,206 @@
+{
+  "conversations": [
+    {
+      "id": "uuid",
+      "user_input": "string",
+      "response": "string",
+      "time-stamp": "string"
+    }
+  ],
+  "user_id": "string",
+  "current_step": "string",
+  "errors": [],
+  "warnings": [],
+  "completed_steps": [],
+  "failed_steps": [],
+  
+  "step1": {
+    "schema_pool": {
+      "schema_label": "schema_id_uuid"
+    },
+    "existing_topics": {
+      "topic_label": "topic_id_uuid"
+    },
+    "existing_centroids": [],
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
+    },
+    "performance": {
+      "duration": 0.0
+    },
+    "config": {
+      "model": "string",
+      "temperature": 0.0,
+      "max_tokens": 0
+    }
+  },
+  
+  "step1a": {
+    "cleaned_conversations": [
+      {
+        "id": 1,
+        "cleaned_content": "string",
+        "time-stamp": "string",
+        "original_id": "uuid",
+        "user_input": "string",
+        "response": "string"
+      }
+    ],
+    "conversation_id_mapping": {
+      "1": "uuid"
+    },
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
+    },
+    "performance": {
+      "duration": 0.0
+    },
+    "config": {
+      "model": "string",
+      "temperature": 0.0,
+      "max_tokens": 0
+    }
+  },
+  
+  "step2": {
+    "input": [
+      {
+        "id": 1,
+        "cleaned_content": "string",
+        "time-stamp": "string"
+      }
+    ],
+    "nodes": [
+      {
+        "id": "N1",
+        "source_conversation_id": 1,
+        "label": "用户负责的Makoto项目进入关键节点",
+        "node_type": "Evidence",
+        "schema": "工作经历",
+        "topic": "Makoto项目",
+        "Person": [],
+        "Emotion": [],
+        "Concept": ["Makoto项目"],
+        "Tool": []
+      }
+    ],
+    "nodes_mapping": {
+      "N1": "node_uuid"
+    },
+    "topics": [],
+    "entities": {
+      "entity_label": "entity_uuid"
+    },
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
+    },
+    "performance": {
+      "duration": 0.0
+    },
+    "config": {
+      "model": "string",
+      "temperature": 0.0,
+      "max_tokens": 0
+    }
+  },
+  
+  "step3": {
+    "input": [
+      {
+        "id": "N1",
+        "label": "用户负责的Makoto项目进入关键节点",
+        "node_type": "Evidence",
+        "schema": "工作经历",
+        "topic": "Makoto项目",
+        "Person": [],
+        "Emotion": [],
+        "Concept": ["Makoto项目"],
+        "Tool": []
+      }
+    ],
+    "is_fact_ids": ["N1", "N2"],
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
+    },
+    "performance": {
+      "duration": 0.0
+    },
+    "config": {
+      "model": "string",
+      "temperature": 0.0,
+      "max_tokens": 0
+    }
+  },
+  
+  "step4": {
+    "input": [
+      {
+        "id": "N1",
+        "label": "用户负责的Makoto项目进入关键节点",
+        "node_type": "Evidence",
+        "schema": "工作经历",
+        "topic": "Makoto项目",
+        "source_conversation_id": 1
+      }
+    ],
+    "nodes_with_time": [
+      {
+        "id": "N1",
+        "label": "用户负责的Makoto项目进入关键节点",
+        "node_type": "Evidence",
+        "schema": "工作经历",
+        "topic": "Makoto项目",
+        "source_conversation_id": 1,
+        "time_generated": "2024-03-15 14:30:00",
+        "confidence_score": 0.95
+      }
+    ],
+    "time_extraction_results": {
+      "N1": {
+        "extracted_time": "2024-03-15 14:30:00",
+        "confidence": 0.95,
+        "source": "conversation_timestamp"
+      }
+    },
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "total_tokens": 0
+    },
+    "performance": {
+      "duration": 0.0
+    },
+    "config": {
+      "model": "string",
+      "temperature": 0.0,
+      "max_tokens": 0
+    }
+  },
+  
+  "current_nodes": [
+    {
+      "id": "N1",
+      "source_conversation_id": 1,
+      "original_conversation_id": "uuid",
+      "label": "用户负责的Makoto项目进入关键节点",
+      "node_type": "Evidence",
+      "schema": "工作经历",
+      "topic": "Makoto项目",
+      "Person": [],
+      "Emotion": [],
+      "Concept": ["Makoto项目"],
+      "Tool": [],
+      "is_fact": true,
+      "time_generated": "2024-03-15 14:30:00",
+      "confidence_score": 0.95
+    }
+  ]
+}

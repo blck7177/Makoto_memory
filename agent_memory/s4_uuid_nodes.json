@@ -1,0 +1,2618 @@
+{
+  "metadata": {
+    "total_nodes": 92,
+    "total_categories": 13,
+    "total_entities": 79,
+    "generated_at": "2025-09-08T07:37:10.650775"
+  },
+  "nodes": [
+    {
+      "id": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "name": "家庭成员",
+      "type": "category",
+      "level": "parent",
+      "explanation": "构成我过去记忆的根源，如今他们或疏远或失忆，成为我孤独背景音的一部分。",
+      "question": "什么是家庭成员？",
+      "children": [
+        "15bc2e18-69d5-409a-b86f-59a15c56fab8",
+        "d36cd074-1528-421f-b410-ae787cb51501",
+        "0aac9b7b-11cc-49e4-8f83-64b7419b14cc",
+        "f62f993a-d77f-4f1b-9fe7-9f179d1bc4c7",
+        "b54c8b33-8145-43f5-98f2-f99d6b99d58a",
+        "7976f4e1-d424-407e-bd74-c702a11fb77b",
+        "5e438291-9b06-4f93-94b6-c5f982025cb0"
+      ],
+      "parent": null,
+      "created_at": "2025-09-08T07:37:10.650363"
+    },
+    {
+      "id": "9386e750-d0a7-4483-a167-a40a88cb9511",
+      "name": "职业角色",
+      "type": "category",
+      "level": "parent",
+      "explanation": "人们用来定义身份的标签，对我而言，无论是译者还是作家，都只是我与声音和文字共存的方式。",
+      "question": "什么是职业角色？",
+      "children": [
+        "0d53ff57-57d5-4bfa-8df4-2b0b2dea9e64",
+        "d03e6790-c65f-4102-8fef-fd737f34c301",
+        "cb1fa7a5-76e2-41e8-979e-e1503ef93b9e",
+        "b3ff52ce-10f5-4c36-b026-90820ce977fa",
+        "8587ba92-51d0-41bb-b9de-05cb8ab60a53",
+        "8515e3af-6785-4578-98e7-20cce0ace30b"
+      ],
+      "parent": null,
+      "created_at": "2025-09-08T07:37:10.650376"
+    },
+    {
+      "id": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "name": "艺术家学者",
+      "type": "category",
+      "level": "parent",
+      "explanation": "用音乐、文字或理论为我的孤独世界提供共鸣的遥远知己。",
+      "question": "什么是艺术家学者？",
+      "children": [
+        "95e78f08-46fd-4a64-b7d3-40376edbaf5c",
+        "7199445c-2534-4677-bfdd-03aa1fce710a",
+        "0151ebc9-c3fd-4938-966a-5fa74e615387",
+        "866971cf-20a9-4f88-b725-75d66552eca4",
+        "8c37b849-cc0d-4808-8b3d-467d70351dd3",
+        "485d6b91-1247-4daa-b729-f4f7811f2e3c",
+        "6cdad9b9-6364-40e4-8967-b8353e7eaa49"
+      ],
+      "parent": null,
+      "created_at": "2025-09-08T07:37:10.650381"
+    },
+    {
+      "id": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+      "name": "象征形象",
+      "type": "category",
+      "level": "parent",
+      "explanation": "出现在我现实与梦境中的符号，是解读我内心世界的线索。",
+      "question": "什么是象征形象？",
+      "children": [
+        "1a89eaac-b7a4-4c71-82f3-e5eee810067a",
+        "f600b48e-d10e-4220-8beb-9e229b0872cc",
+        "49470a4f-a8ab-450f-a80a-6ceb5aaf2ad8",
+        "ee987e5c-7636-4d8a-89cb-4de1bcd915f2",
+        "568341e3-064c-49fa-bd27-e11ea609401a"
+      ],
+      "parent": null,
+      "created_at": "2025-09-08T07:37:10.650391"
+    },
+    {
+      "id": "21b42376-79e9-485b-88ff-2e3016f215fc",
+      "name": "声音媒介",
+      "type": "category",
+      "level": "parent",
+      "explanation": "捕捉和播放旋律与声响的物件，是我连接过去和内心世界的桥梁。",
+      "question": "什么是声音媒介？",
+      "children": [
+        "69677e4b-b96e-4fe6-8042-e858cf154405",
+        "7ace2bae-036b-4c84-accb-3101ba3b6019",
+        "7eaadae4-d58f-468d-9d69-5af36f278d84",
+        "59069176-f8b0-4def-826b-97b5a42e21f2",
+        "7e59f10a-5111-4220-a08a-fbf7dfa59268",
+        "4934004d-b28e-4de7-996a-c0e8bf2cd042"
+      ],
+      "parent": null,
+      "created_at": "2025-09-08T07:37:10.650396"
+    },
+    {
+      "id": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+      "name": "信息载体",
+      "type": "category",
+      "level": "parent",
+      "explanation": "承载着文字、记忆和情感的物理形式，是我对抗遗忘的方式。",
+      "question": "什么是信息载体？",
+      "children": [
+        "f070c19c-3198-43a2-a7a9-6c0f9811ec67",
+        "d15f268c-404a-4182-9b65-5d1c628eb835",
+        "2a9e81c4-f400-4d42-a51c-3e792c504bdc",
+        "3b01654f-d6fb-40eb-abc7-0c8acbbad53a",
+        "dfa8dd63-4c73-4b98-9c29-0f31e85d3a6f",
+        "51be844d-7b69-457b-b9a5-dc720f888f45"
+      ],
+      "parent": null,
+      "created_at": "2025-09-08T07:37:10.650400"
+    },
+    {
+      "id": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+      "name": "日常物品",
+      "type": "category",
+      "level": "parent",
+      "explanation": "我收藏的那些被遗弃的小物件，每一个都藏着一段无声的故事。",
+      "question": "什么是日常物品？",
+      "children": [
+        "d0e0682e-a9f8-42ad-a836-e26c7dc7a7fb",
+        "f05f6027-ecea-4177-905f-4cfd6b7688e2",
+        "261ccedc-0485-412c-9733-8bf371085a51",
+        "7622e394-38dc-4059-9b48-64425a72e326"
+      ],
+      "parent": null,
+      "created_at": "2025-09-08T07:37:10.650405"
+    },
+    {
+      "id": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "name": "生活空间",
+      "type": "category",
+      "level": "parent",
+      "explanation": "容纳我孤独、思考与创作的场所，是我的身体与世界的边界。",
+      "question": "什么是生活空间？",
+      "children": [
+        "0c5071d5-c5a7-4069-bbb2-6e9d3822dd7f",
+        "c4ed0893-72a7-4dc8-bd20-0073353dca91",
+        "06d136bc-af4e-4ea5-9556-67a7b709f840",
+        "a8eb836e-83fc-40c2-803f-f2661caf4c56",
+        "f6b4e7e3-7820-4757-b6ca-435cb3a192c5",
+        "8c14c92b-a712-4998-8304-913ee135fe0f",
+        "18108800-8e77-4c13-b8ce-7dcdb2c4cb7e",
+        "4587b213-b41f-4a72-9b93-d939ed1feb87"
+      ],
+      "parent": null,
+      "created_at": "2025-09-08T07:37:10.650414"
+    },
+    {
+      "id": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+      "name": "地理位置",
+      "type": "category",
+      "level": "parent",
+      "explanation": "标记着我人生不同阶段记忆坐标的城市或区域。",
+      "question": "什么是地理位置？",
+      "children": [
+        "6df004b5-5ff4-49d7-869d-20f61a8d22c6",
+        "afadc4fb-9bbd-42db-b35d-71794ee8a362",
+        "7b62b550-85b0-4eb4-87ad-85c45b0cd184",
+        "5d26fdc3-7b1d-421b-ad09-1aeb29e7a4e1"
+      ],
+      "parent": null,
+      "created_at": "2025-09-08T07:37:10.650419"
+    },
+    {
+      "id": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "name": "艺术概念",
+      "type": "category",
+      "level": "parent",
+      "explanation": "我用来描述和构建自己独特感受世界的方式的词语。",
+      "question": "什么是艺术概念？",
+      "children": [
+        "958392cc-70ef-475e-8bda-1d474c2fd34a",
+        "0c81d716-ab12-43b1-a553-6b6f654b3822",
+        "cc4914a0-cbb8-4230-ad0e-95d62e837711",
+        "0543c893-57ff-4607-a252-f7d8de60f08b",
+        "9286e03d-7df1-4138-aa1c-e585473e8ead",
+        "ff0dca30-5c07-4836-98a6-118a3023f027",
+        "c5df54d3-2023-460b-aa5d-073324323574",
+        "969c1635-a15a-4e80-8bab-0807df1d83eb",
+        "48645788-0c25-4c8a-9d2e-b690c83d1ff5",
+        "f2d0180f-ba8f-4242-9dfa-dd90c5c49694",
+        "5f3a215d-ff8a-401d-b551-aa0439f1feca",
+        "f568e683-6a3e-4804-8af8-8791c798ca62"
+      ],
+      "parent": null,
+      "created_at": "2025-09-08T07:37:10.650424"
+    },
+    {
+      "id": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "name": "心理概念",
+      "type": "category",
+      "level": "parent",
+      "explanation": "我用来探索自己内在风景，特别是梦与记忆的理论工具。",
+      "question": "什么是心理概念？",
+      "children": [
+        "89629b8b-dffb-4f73-8599-18915bdf766c",
+        "df278dd0-73e1-4207-90ec-501d9d49bcef",
+        "63a702d1-1502-49d0-8185-e93afc6d5373",
+        "f96c4d79-1e64-48a2-ba0d-6f0ca9304bb5",
+        "c5726a55-41e5-44ef-bacb-0fca7ae6b2a0",
+        "993749d0-7025-489f-84c9-3267f1a9071f",
+        "54642372-ebeb-406e-84e4-efd92dfdb524",
+        "28f5f7ef-4a3e-419c-ac6b-829788f1e439",
+        "073dec0c-b4df-4d06-bfe0-791b73b2cfcb"
+      ],
+      "parent": null,
+      "created_at": "2025-09-08T07:37:10.650428"
+    },
+    {
+      "id": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+      "name": "哲学概念",
+      "type": "category",
+      "level": "parent",
+      "explanation": "关于存在与意义的宏大命题，我选择不去追问，而是在日常中静静体会。",
+      "question": "什么是哲学概念？",
+      "children": [
+        "1a325480-3ee9-467b-87bf-386809a0b14d",
+        "0bd9cbfc-02b4-4d5d-b054-78abf6f098cd",
+        "b40deb76-a5ce-45e9-91f7-680a3a415c22",
+        "e608493e-3efe-42ce-aad6-56f420955a48"
+      ],
+      "parent": null,
+      "created_at": "2025-09-08T07:37:10.650433"
+    },
+    {
+      "id": "68a35fe5-cf01-47a7-9d90-f137744e1853",
+      "name": "创作记录",
+      "type": "category",
+      "level": "parent",
+      "explanation": "我将易逝的声音、梦境和情绪转化为文字的具体形式。",
+      "question": "什么是创作记录？",
+      "children": [
+        "97635cd4-a3e6-43ad-96eb-a4a9bde3299b"
+      ],
+      "parent": null,
+      "created_at": "2025-09-08T07:37:10.650437"
+    },
+    {
+      "id": "15bc2e18-69d5-409a-b86f-59a15c56fab8",
+      "name": "西野真琴",
+      "type": "entity",
+      "level": "child",
+      "explanation": "这是我的名字，一个试图用文字翻译声音、用沉默对抗遗忘的人。",
+      "question": "什么是西野真琴？",
+      "children": [],
+      "parent": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "parent_name": "家庭成员",
+      "created_at": "2025-09-08T07:37:10.650445"
+    },
+    {
+      "id": "d36cd074-1528-421f-b410-ae787cb51501",
+      "name": "西野太一",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我的父亲，他教会我聆听声音里的故事，如今却被自己的沉默所困。",
+      "question": "什么是西野太一？",
+      "children": [],
+      "parent": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "parent_name": "家庭成员",
+      "created_at": "2025-09-08T07:37:10.650450"
+    },
+    {
+      "id": "0aac9b7b-11cc-49e4-8f83-64b7419b14cc",
+      "name": "藤井沙织",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我的母亲，一位用钢琴迎接我出生、又用遗忘教会我记忆之重的音乐教师。",
+      "question": "什么是藤井沙织？",
+      "children": [],
+      "parent": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "parent_name": "家庭成员",
+      "created_at": "2025-09-08T07:37:10.650454"
+    },
+    {
+      "id": "f62f993a-d77f-4f1b-9fe7-9f179d1bc4c7",
+      "name": "西野遥",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我现实主义的妹妹，生活在名古屋，是我们已然疏离的家庭关系的延续。",
+      "question": "什么是西野遥？",
+      "children": [],
+      "parent": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "parent_name": "家庭成员",
+      "created_at": "2025-09-08T07:37:10.650458"
+    },
+    {
+      "id": "b54c8b33-8145-43f5-98f2-f99d6b99d58a",
+      "name": "父亲",
+      "type": "entity",
+      "level": "child",
+      "explanation": "那个曾是邮局职员、喜欢讲述声音故事的人，现在是我记忆中一个孤独的背影。",
+      "question": "什么是父亲？",
+      "children": [],
+      "parent": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "parent_name": "家庭成员",
+      "created_at": "2025-09-08T07:37:10.650463"
+    },
+    {
+      "id": "7976f4e1-d424-407e-bd74-c702a11fb77b",
+      "name": "母亲",
+      "type": "entity",
+      "level": "child",
+      "explanation": "她的钢琴声是我生命的序曲，而她患上阿兹海默症后，她的沉默则成了我思考存在本身的原因。",
+      "question": "什么是母亲？",
+      "children": [],
+      "parent": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "parent_name": "家庭成员",
+      "created_at": "2025-09-08T07:37:10.650467"
+    },
+    {
+      "id": "5e438291-9b06-4f93-94b6-c5f982025cb0",
+      "name": "妹妹",
+      "type": "entity",
+      "level": "child",
+      "explanation": "居住在另一个城市、拥有不同生活逻辑的家人，提醒着我与外部世界的距离。",
+      "question": "什么是妹妹？",
+      "children": [],
+      "parent": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "parent_name": "家庭成员",
+      "created_at": "2025-09-08T07:37:10.650471"
+    },
+    {
+      "id": "0d53ff57-57d5-4bfa-8df4-2b0b2dea9e64",
+      "name": "邮局职员",
+      "type": "entity",
+      "level": "child",
+      "explanation": "父亲曾经的身份，代表着一种我记忆中早已消失的、规律而沉默的生活。",
+      "question": "什么是邮局职员？",
+      "children": [],
+      "parent": "9386e750-d0a7-4483-a167-a40a88cb9511",
+      "parent_name": "职业角色",
+      "created_at": "2025-09-08T07:37:10.650476"
+    },
+    {
+      "id": "d03e6790-c65f-4102-8fef-fd737f34c301",
+      "name": "小学音乐教师",
+      "type": "entity",
+      "level": "child",
+      "explanation": "母亲的职业，这个身份伴随着她弹奏的钢琴声，构成了我童年声音记忆的底色。",
+      "question": "什么是小学音乐教师？",
+      "children": [],
+      "parent": "9386e750-d0a7-4483-a167-a40a88cb9511",
+      "parent_name": "职业角色",
+      "created_at": "2025-09-08T07:37:10.650481"
+    },
+    {
+      "id": "cb1fa7a5-76e2-41e8-979e-e1503ef93b9e",
+      "name": "老师",
+      "type": "entity",
+      "level": "child",
+      "explanation": "那个坚称《消失的兔子》从未存在过的人，是我第一次对记忆的确定性产生怀疑的开端。",
+      "question": "什么是老师？",
+      "children": [],
+      "parent": "9386e750-d0a7-4483-a167-a40a88cb9511",
+      "parent_name": "职业角色",
+      "created_at": "2025-09-08T07:37:10.650485"
+    },
+    {
+      "id": "b3ff52ce-10f5-4c36-b026-90820ce977fa",
+      "name": "大学生",
+      "type": "entity",
+      "level": "child",
+      "explanation": "十七岁时在公园遇到的那个画画的人，我们之间无言的默契定义了我对情感的理解。",
+      "question": "什么是大学生？",
+      "children": [],
+      "parent": "9386e750-d0a7-4483-a167-a40a88cb9511",
+      "parent_name": "职业角色",
+      "created_at": "2025-09-08T07:37:10.650491"
+    },
+    {
+      "id": "8587ba92-51d0-41bb-b9de-05cb8ab60a53",
+      "name": "调音师",
+      "type": "entity",
+      "level": "child",
+      "explanation": "与我同居三年，教我命名街头声音的恋人，他离开我去寻找一种听起来像白色的声音。",
+      "question": "什么是调音师？",
+      "children": [],
+      "parent": "9386e750-d0a7-4483-a167-a40a88cb9511",
+      "parent_name": "职业角色",
+      "created_at": "2025-09-08T07:37:10.650495"
+    },
+    {
+      "id": "8515e3af-6785-4578-98e7-20cce0ace30b",
+      "name": "自由译者",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我大学毕业后选择的职业，一种让我可以独自沉浸在文字世界里的生存方式。",
+      "question": "什么是自由译者？",
+      "children": [],
+      "parent": "9386e750-d0a7-4483-a167-a40a88cb9511",
+      "parent_name": "职业角色",
+      "created_at": "2025-09-08T07:37:10.650500"
+    },
+    {
+      "id": "95e78f08-46fd-4a64-b7d3-40376edbaf5c",
+      "name": "巴赫",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我出生时母亲正在弹奏他的《G弦上的咏叹调》，是我与声音结缘的最初见证。",
+      "question": "什么是巴赫？",
+      "children": [],
+      "parent": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "parent_name": "艺术家学者",
+      "created_at": "2025-09-08T07:37:10.650504"
+    },
+    {
+      "id": "7199445c-2534-4677-bfdd-03aa1fce710a",
+      "name": "比尔·埃文斯",
+      "type": "entity",
+      "level": "child",
+      "explanation": "他的爵士钢琴是我通过那台旧收音机最早爱上的声音之一，充满了内省与忧郁。",
+      "question": "什么是比尔·埃文斯？",
+      "children": [],
+      "parent": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "parent_name": "艺术家学者",
+      "created_at": "2025-09-08T07:37:10.650508"
+    },
+    {
+      "id": "0151ebc9-c3fd-4938-966a-5fa74e615387",
+      "name": "切特·贝克",
+      "type": "entity",
+      "level": "child",
+      "explanation": "他的音乐，如同从神秘电台13.3流淌出的旋律，是我青春期孤独的慰藉。",
+      "question": "什么是切特·贝克？",
+      "children": [],
+      "parent": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "parent_name": "艺术家学者",
+      "created_at": "2025-09-08T07:37:10.650512"
+    },
+    {
+      "id": "866971cf-20a9-4f88-b725-75d66552eca4",
+      "name": "坂本龙一",
+      "type": "entity",
+      "level": "child",
+      "explanation": "他的作品是我热爱的爵士乐的一部分，是构成我个人声音世界的重要元素。",
+      "question": "什么是坂本龙一？",
+      "children": [],
+      "parent": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "parent_name": "艺术家学者",
+      "created_at": "2025-09-08T07:37:10.650516"
+    },
+    {
+      "id": "8c37b849-cc0d-4808-8b3d-467d70351dd3",
+      "name": "普鲁斯特",
+      "type": "entity",
+      "level": "child",
+      "explanation": "大学时我独自翻译其作品的作家，他的文字让我开始探索记忆与时间的迷宫。",
+      "question": "什么是普鲁斯特？",
+      "children": [],
+      "parent": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "parent_name": "艺术家学者",
+      "created_at": "2025-09-08T07:37:10.650520"
+    },
+    {
+      "id": "485d6b91-1247-4daa-b729-f4f7811f2e3c",
+      "name": "荣格",
+      "type": "entity",
+      "level": "child",
+      "explanation": "他的梦象理论是我解读自己梦境的工具，帮助我理解那些反复出现的空列车与站台。",
+      "question": "什么是荣格？",
+      "children": [],
+      "parent": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "parent_name": "艺术家学者",
+      "created_at": "2025-09-08T07:37:10.650524"
+    },
+    {
+      "id": "6cdad9b9-6364-40e4-8967-b8353e7eaa49",
+      "name": "冷门美国作家",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我翻译他们的小说并获得认可，这证明了我的选择，即在安静的角落与世界交流。",
+      "question": "什么是冷门美国作家？",
+      "children": [],
+      "parent": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "parent_name": "艺术家学者",
+      "created_at": "2025-09-08T07:37:10.650528"
+    },
+    {
+      "id": "1a89eaac-b7a4-4c71-82f3-e5eee810067a",
+      "name": "无名孩子",
+      "type": "entity",
+      "level": "child",
+      "explanation": "最近出现在我梦里的新角色，一个穿着白衬衫的孩子，预示着我内心世界的某种未知变化。",
+      "question": "什么是无名孩子？",
+      "children": [],
+      "parent": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+      "parent_name": "象征形象",
+      "created_at": "2025-09-08T07:37:10.650533"
+    },
+    {
+      "id": "f600b48e-d10e-4220-8beb-9e229b0872cc",
+      "name": "深夜的看客",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我为捡来的橘猫'味增汤'起的名字，它是我孤独夜晚里无声的陪伴者。",
+      "question": "什么是深夜的看客？",
+      "children": [],
+      "parent": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+      "parent_name": "象征形象",
+      "created_at": "2025-09-08T07:37:10.650537"
+    },
+    {
+      "id": "49470a4f-a8ab-450f-a80a-6ceb5aaf2ad8",
+      "name": "空列车",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我梦中反复出现的意象，一列没有乘客的列车，象征着我内心深处的疏离与期待。",
+      "question": "什么是空列车？",
+      "children": [],
+      "parent": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+      "parent_name": "象征形象",
+      "created_at": "2025-09-08T07:37:10.650541"
+    },
+    {
+      "id": "ee987e5c-7636-4d8a-89cb-4de1bcd915f2",
+      "name": "橘猫",
+      "type": "entity",
+      "level": "child",
+      "explanation": "大学雨夜我在公园遇到的生命，它以'味增汤'的名字成为我生活与梦境的常客。",
+      "question": "什么是橘猫？",
+      "children": [],
+      "parent": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+      "parent_name": "象征形象",
+      "created_at": "2025-09-08T07:37:10.650545"
+    },
+    {
+      "id": "568341e3-064c-49fa-bd27-e11ea609401a",
+      "name": "味增汤",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我给那只橘猫取的名字，它是我孤独生活中一个温暖而具体的存在。",
+      "question": "什么是味增汤？",
+      "children": [],
+      "parent": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+      "parent_name": "象征形象",
+      "created_at": "2025-09-08T07:37:10.650549"
+    },
+    {
+      "id": "69677e4b-b96e-4fe6-8042-e858cf154405",
+      "name": "钢琴",
+      "type": "entity",
+      "level": "child",
+      "explanation": "与母亲紧密相连的乐器，它的声音既是我生命的开端，也是母亲记忆的终点。",
+      "question": "什么是钢琴？",
+      "children": [],
+      "parent": "21b42376-79e9-485b-88ff-2e3016f215fc",
+      "parent_name": "声音媒介",
+      "created_at": "2025-09-08T07:37:10.650553"
+    },
+    {
+      "id": "7ace2bae-036b-4c84-accb-3101ba3b6019",
+      "name": "风铃",
+      "type": "entity",
+      "level": "child",
+      "explanation": "五岁时，它与卡车声的混合让我第一次意识到城市声音中蕴含的情绪。",
+      "question": "什么是风铃？",
+      "children": [],
+      "parent": "21b42376-79e9-485b-88ff-2e3016f215fc",
+      "parent_name": "声音媒介",
+      "created_at": "2025-09-08T07:37:10.650557"
+    },
+    {
+      "id": "7eaadae4-d58f-468d-9d69-5af36f278d84",
+      "name": "收音机",
+      "type": "entity",
+      "level": "child",
+      "explanation": "十一岁时在父亲工具箱里找到的旧机器，它为我打开了通往13.3爵士电台的神秘入口。",
+      "question": "什么是收音机？",
+      "children": [],
+      "parent": "21b42376-79e9-485b-88ff-2e3016f215fc",
+      "parent_name": "声音媒介",
+      "created_at": "2025-09-08T07:37:10.650561"
+    },
+    {
+      "id": "59069176-f8b0-4def-826b-97b5a42e21f2",
+      "name": "音乐盒",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我收藏的旧物之一，一件破碎但仍能发出声响的物品，如同我对待记忆的方式。",
+      "question": "什么是音乐盒？",
+      "children": [],
+      "parent": "21b42376-79e9-485b-88ff-2e3016f215fc",
+      "parent_name": "声音媒介",
+      "created_at": "2025-09-08T07:37:10.650565"
+    },
+    {
+      "id": "7e59f10a-5111-4220-a08a-fbf7dfa59268",
+      "name": "录音带",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我用来建立自己'声音档案馆'的媒介，收藏着街头的、不可复现的瞬间。",
+      "question": "什么是录音带？",
+      "children": [],
+      "parent": "21b42376-79e9-485b-88ff-2e3016f215fc",
+      "parent_name": "声音媒介",
+      "created_at": "2025-09-08T07:37:10.650570"
+    },
+    {
+      "id": "4934004d-b28e-4de7-996a-c0e8bf2cd042",
+      "name": "黑胶",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我聆听爵士乐的方式，一种带有物理触感和时间痕迹的声音体验。",
+      "question": "什么是黑胶？",
+      "children": [],
+      "parent": "21b42376-79e9-485b-88ff-2e3016f215fc",
+      "parent_name": "声音媒介",
+      "created_at": "2025-09-08T07:37:10.650573"
+    },
+    {
+      "id": "f070c19c-3198-43a2-a7a9-6c0f9811ec67",
+      "name": "《消失的兔子》",
+      "type": "entity",
+      "level": "child",
+      "explanation": "八岁时在图书馆读过却被否认存在的书，它是我对记忆与现实产生怀疑的起点。",
+      "question": "什么是《消失的兔子》？",
+      "children": [],
+      "parent": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+      "parent_name": "信息载体",
+      "created_at": "2025-09-08T07:37:10.650578"
+    },
+    {
+      "id": "d15f268c-404a-4182-9b65-5d1c628eb835",
+      "name": "画作明信片",
+      "type": "entity",
+      "level": "child",
+      "explanation": "十七岁时那个画画的大学生留给我的唯一纪念，是我无言青春的物证。",
+      "question": "什么是画作明信片？",
+      "children": [],
+      "parent": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+      "parent_name": "信息载体",
+      "created_at": "2025-09-08T07:37:10.650583"
+    },
+    {
+      "id": "2a9e81c4-f400-4d42-a51c-3e792c504bdc",
+      "name": "梦日记",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我记录梦境的本子，没有日期，只有标题和气味，是我探索潜意识的地图。",
+      "question": "什么是梦日记？",
+      "children": [],
+      "parent": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+      "parent_name": "信息载体",
+      "created_at": "2025-09-08T07:37:10.650587"
+    },
+    {
+      "id": "3b01654f-d6fb-40eb-abc7-0c8acbbad53a",
+      "name": "《钟表和迷路者》",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我出版的第一本小说，是我将自己对时间、记忆和孤独的思考付诸文字的成果。",
+      "question": "什么是《钟表和迷路者》？",
+      "children": [],
+      "parent": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+      "parent_name": "信息载体",
+      "created_at": "2025-09-08T07:37:10.650591"
+    },
+    {
+      "id": "dfa8dd63-4c73-4b98-9c29-0f31e85d3a6f",
+      "name": "小说集",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我翻译并获得认可的作品，是我作为自由译者与世界建立联系的桥梁。",
+      "question": "什么是小说集？",
+      "children": [],
+      "parent": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+      "parent_name": "信息载体",
+      "created_at": "2025-09-08T07:37:10.650595"
+    },
+    {
+      "id": "51be844d-7b69-457b-b9a5-dc720f888f45",
+      "name": "信封",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我收藏的旧物之一，一个等待被填充故事的容器，象征着未曾发生的交流。",
+      "question": "什么是信封？",
+      "children": [],
+      "parent": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+      "parent_name": "信息载体",
+      "created_at": "2025-09-08T07:37:10.650599"
+    },
+    {
+      "id": "d0e0682e-a9f8-42ad-a836-e26c7dc7a7fb",
+      "name": "卡车",
+      "type": "entity",
+      "level": "child",
+      "explanation": "童年时它的轰鸣与风铃声交织，构成了我最初的、关于声音的情绪联想。",
+      "question": "什么是卡车？",
+      "children": [],
+      "parent": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+      "parent_name": "日常物品",
+      "created_at": "2025-09-08T07:37:10.650603"
+    },
+    {
+      "id": "f05f6027-ecea-4177-905f-4cfd6b7688e2",
+      "name": "工具箱",
+      "type": "entity",
+      "level": "child",
+      "explanation": "父亲的物品，我在里面发现了那台能接收到爵士乐的旧收音机。",
+      "question": "什么是工具箱？",
+      "children": [],
+      "parent": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+      "parent_name": "日常物品",
+      "created_at": "2025-09-08T07:37:10.650607"
+    },
+    {
+      "id": "261ccedc-0485-412c-9733-8bf371085a51",
+      "name": "钥匙",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我收藏的旧物之一，一把无法打开任何已知门锁的钥匙，象征着那些失落的可能性。",
+      "question": "什么是钥匙？",
+      "children": [],
+      "parent": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+      "parent_name": "日常物品",
+      "created_at": "2025-09-08T07:37:10.650611"
+    },
+    {
+      "id": "7622e394-38dc-4059-9b48-64425a72e326",
+      "name": "白衬衫",
+      "type": "entity",
+      "level": "child",
+      "explanation": "最近出现在我'空列车'梦境中的无名孩子所穿的衣服，一个纯粹而神秘的符号。",
+      "question": "什么是白衬衫？",
+      "children": [],
+      "parent": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+      "parent_name": "日常物品",
+      "created_at": "2025-09-08T07:37:10.650615"
+    },
+    {
+      "id": "0c5071d5-c5a7-4069-bbb2-6e9d3822dd7f",
+      "name": "公寓",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我现在居住的地方，一个位于下町二楼、能看到三棵樱花树的安静空间。",
+      "question": "什么是公寓？",
+      "children": [],
+      "parent": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "parent_name": "生活空间",
+      "created_at": "2025-09-08T07:37:10.650619"
+    },
+    {
+      "id": "c4ed0893-72a7-4dc8-bd20-0073353dca91",
+      "name": "阳台",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我公寓的一部分，是我观察外面世界、感受季节变化的安静角落。",
+      "question": "什么是阳台？",
+      "children": [],
+      "parent": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "parent_name": "生活空间",
+      "created_at": "2025-09-08T07:37:10.650623"
+    },
+    {
+      "id": "06d136bc-af4e-4ea5-9556-67a7b709f840",
+      "name": "三棵樱花树",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我从公寓阳台能看到的风景，是标记着时间流逝的、沉默的邻居。",
+      "question": "什么是三棵樱花树？",
+      "children": [],
+      "parent": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "parent_name": "生活空间",
+      "created_at": "2025-09-08T07:37:10.650627"
+    },
+    {
+      "id": "a8eb836e-83fc-40c2-803f-f2661caf4c56",
+      "name": "站台",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我梦中与'空列车'一同出现的场景，一个空无一人、充满等待意味的地方。",
+      "question": "什么是站台？",
+      "children": [],
+      "parent": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "parent_name": "生活空间",
+      "created_at": "2025-09-08T07:37:10.650631"
+    },
+    {
+      "id": "f6b4e7e3-7820-4757-b6ca-435cb3a192c5",
+      "name": "图书馆",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我八岁时遇到《消失的兔子》的地方，一个让知识与记忆变得不确定的场所。",
+      "question": "什么是图书馆？",
+      "children": [],
+      "parent": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "parent_name": "生活空间",
+      "created_at": "2025-09-08T07:37:10.650635"
+    },
+    {
+      "id": "8c14c92b-a712-4998-8304-913ee135fe0f",
+      "name": "私立大学",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我度过十九岁到二十二岁的地方，在那里我选择了与普鲁斯特为伴，而非人群。",
+      "question": "什么是私立大学？",
+      "children": [],
+      "parent": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "parent_name": "生活空间",
+      "created_at": "2025-09-08T07:37:10.650639"
+    },
+    {
+      "id": "18108800-8e77-4c13-b8ce-7dcdb2c4cb7e",
+      "name": "文学院",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我大学时所属的学院，一个我几乎没有朋友，但开始了翻译与自我探索的地方。",
+      "question": "什么是文学院？",
+      "children": [],
+      "parent": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "parent_name": "生活空间",
+      "created_at": "2025-09-08T07:37:10.650643"
+    },
+    {
+      "id": "4587b213-b41f-4a72-9b93-d939ed1feb87",
+      "name": "旧书店",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我时常光顾的地方，在那里寻找那些仿佛只为我一个人存在的'只对自己开放的书'。",
+      "question": "什么是旧书店？",
+      "children": [],
+      "parent": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "parent_name": "生活空间",
+      "created_at": "2025-09-08T07:37:10.650647"
+    },
+    {
+      "id": "6df004b5-5ff4-49d7-869d-20f61a8d22c6",
+      "name": "东京",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我出生、成长并至今仍在居住的城市，我的所有记忆都与这座城市的声音交织在一起。",
+      "question": "什么是东京？",
+      "children": [],
+      "parent": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+      "parent_name": "地理位置",
+      "created_at": "2025-09-08T07:37:10.650651"
+    },
+    {
+      "id": "afadc4fb-9bbd-42db-b35d-71794ee8a362",
+      "name": "目黑区",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我出生的街区，是我人生故事开始的地方。",
+      "question": "什么是目黑区？",
+      "children": [],
+      "parent": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+      "parent_name": "地理位置",
+      "created_at": "2025-09-08T07:37:10.650655"
+    },
+    {
+      "id": "7b62b550-85b0-4eb4-87ad-85c45b0cd184",
+      "name": "东京下町",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我现在居住的区域，这里的旧公寓和樱花树构成了我平静生活的背景。",
+      "question": "什么是东京下町？",
+      "children": [],
+      "parent": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+      "parent_name": "地理位置",
+      "created_at": "2025-09-08T07:37:10.650660"
+    },
+    {
+      "id": "5d26fdc3-7b1d-421b-ad09-1aeb29e7a4e1",
+      "name": "名古屋",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我妹妹西野遥居住的城市，一个对我来说仅代表着一份遥远亲缘关系的地理名词。",
+      "question": "什么是名古屋？",
+      "children": [],
+      "parent": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+      "parent_name": "地理位置",
+      "created_at": "2025-09-08T07:37:10.650664"
+    },
+    {
+      "id": "958392cc-70ef-475e-8bda-1d474c2fd34a",
+      "name": "声音",
+      "type": "entity",
+      "level": "child",
+      "explanation": "构成我世界的基本元素，是情感、记忆和故事的载体，也是我理解存在的媒介。",
+      "question": "什么是声音？",
+      "children": [],
+      "parent": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "parent_name": "艺术概念",
+      "created_at": "2025-09-08T07:37:10.650668"
+    },
+    {
+      "id": "0c81d716-ab12-43b1-a553-6b6f654b3822",
+      "name": "《G弦上的咏叹调》",
+      "type": "entity",
+      "level": "child",
+      "explanation": "巴赫的曲子，是母亲在我出生时弹奏的旋律，如同我人生的背景音乐序曲。",
+      "question": "什么是《G弦上的咏叹调》？",
+      "children": [],
+      "parent": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "parent_name": "艺术概念",
+      "created_at": "2025-09-08T07:37:10.650672"
+    },
+    {
+      "id": "cc4914a0-cbb8-4230-ad0e-95d62e837711",
+      "name": "爵士乐",
+      "type": "entity",
+      "level": "child",
+      "explanation": "通过旧收音机发现的音乐类型，它定义了我的青春，并成为我孤独生活中恒久的陪伴。",
+      "question": "什么是爵士乐？",
+      "children": [],
+      "parent": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "parent_name": "艺术概念",
+      "created_at": "2025-09-08T07:37:10.650676"
+    },
+    {
+      "id": "0543c893-57ff-4607-a252-f7d8de60f08b",
+      "name": "13.3电台",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我十一岁时用旧收音机发现的神秘频道，它永远播放着爵士乐，是我青春的秘密入口。",
+      "question": "什么是13.3电台？",
+      "children": [],
+      "parent": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "parent_name": "艺术概念",
+      "created_at": "2025-09-08T07:37:10.650680"
+    },
+    {
+      "id": "9286e03d-7df1-4138-aa1c-e585473e8ead",
+      "name": "爵士音乐",
+      "type": "entity",
+      "level": "child",
+      "explanation": "一种充满内省与即兴的音乐，是我通过神秘电台13.3发现并终生热爱的声音。",
+      "question": "什么是爵士音乐？",
+      "children": [],
+      "parent": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "parent_name": "艺术概念",
+      "created_at": "2025-09-08T07:37:10.650684"
+    },
+    {
+      "id": "ff0dca30-5c07-4836-98a6-118a3023f027",
+      "name": "静音式情绪散文",
+      "type": "entity",
+      "level": "child",
+      "explanation": "外界对我写作风格的称呼，或许准确描述了我试图用文字捕捉那些难以言喻的感受的努力。",
+      "question": "什么是静音式情绪散文？",
+      "children": [],
+      "parent": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "parent_name": "艺术概念",
+      "created_at": "2025-09-08T07:37:10.650688"
+    },
+    {
+      "id": "c5df54d3-2023-460b-aa5d-073324323574",
+      "name": "声音美学",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我和那位调音师恋人一起探索的领域，关于如何感知、分类并理解声音中的情感。",
+      "question": "什么是声音美学？",
+      "children": [],
+      "parent": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "parent_name": "艺术概念",
+      "created_at": "2025-09-08T07:37:10.650692"
+    },
+    {
+      "id": "969c1635-a15a-4e80-8bab-0807df1d83eb",
+      "name": "声音档案馆",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我为自己建立的个人收藏，记录着每日听到的特定声音，用以对抗时间的磨损。",
+      "question": "什么是声音档案馆？",
+      "children": [],
+      "parent": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "parent_name": "艺术概念",
+      "created_at": "2025-09-08T07:37:10.650696"
+    },
+    {
+      "id": "48645788-0c25-4c8a-9d2e-b690c83d1ff5",
+      "name": "声音墓碑",
+      "type": "entity",
+      "level": "child",
+      "explanation": "母亲失忆前为我弹奏的最后一首曲子，一个以声音形式存在的、关于终结和记忆的纪念碑。",
+      "question": "什么是声音墓碑？",
+      "children": [],
+      "parent": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "parent_name": "艺术概念",
+      "created_at": "2025-09-08T07:37:10.650701"
+    },
+    {
+      "id": "f2d0180f-ba8f-4242-9dfa-dd90c5c49694",
+      "name": "只对自己开放的书",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我在旧书店寻找的那类书，仿佛它们的命运就是为了在某个时刻与我相遇。",
+      "question": "什么是只对自己开放的书？",
+      "children": [],
+      "parent": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "parent_name": "艺术概念",
+      "created_at": "2025-09-08T07:37:10.650705"
+    },
+    {
+      "id": "5f3a215d-ff8a-401d-b551-aa0439f1feca",
+      "name": "比喻",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我将记忆和情绪转化为文字时最常用的工具，一种用已知描述未知的方式。",
+      "question": "什么是比喻？",
+      "children": [],
+      "parent": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "parent_name": "艺术概念",
+      "created_at": "2025-09-08T07:37:10.650710"
+    },
+    {
+      "id": "f568e683-6a3e-4804-8af8-8791c798ca62",
+      "name": "结构性沉默",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我写作风格的一部分，通过文字的留白和未言明之处来表达更深层的情感。",
+      "question": "什么是结构性沉默？",
+      "children": [],
+      "parent": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "parent_name": "艺术概念",
+      "created_at": "2025-09-08T07:37:10.650715"
+    },
+    {
+      "id": "89629b8b-dffb-4f73-8599-18915bdf766c",
+      "name": "情绪联想",
+      "type": "entity",
+      "level": "child",
+      "explanation": "五岁时风铃与卡车声在我心中激起的感受，是我对声音产生敏感认识的开端。",
+      "question": "什么是情绪联想？",
+      "children": [],
+      "parent": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "parent_name": "心理概念",
+      "created_at": "2025-09-08T07:37:10.650719"
+    },
+    {
+      "id": "df278dd0-73e1-4207-90ec-501d9d49bcef",
+      "name": "记忆",
+      "type": "entity",
+      "level": "child",
+      "explanation": "一种并不可靠、会被篡改和遗忘的东西，是我所有创作的核心与对抗的对象。",
+      "question": "什么是记忆？",
+      "children": [],
+      "parent": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "parent_name": "心理概念",
+      "created_at": "2025-09-08T07:37:10.650724"
+    },
+    {
+      "id": "63a702d1-1502-49d0-8185-e93afc6d5373",
+      "name": "爱情",
+      "type": "entity",
+      "level": "child",
+      "explanation": "一种更接近于无言默契而非激烈言语的情感，如同十七岁那段三个月的关系。",
+      "question": "什么是爱情？",
+      "children": [],
+      "parent": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "parent_name": "心理概念",
+      "created_at": "2025-09-08T07:37:10.650728"
+    },
+    {
+      "id": "f96c4d79-1e64-48a2-ba0d-6f0ca9304bb5",
+      "name": "梦象理论",
+      "type": "entity",
+      "level": "child",
+      "explanation": "荣格的理论，是我理解自己梦中反复出现的空列车和无名孩子的框架。",
+      "question": "什么是梦象理论？",
+      "children": [],
+      "parent": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "parent_name": "心理概念",
+      "created_at": "2025-09-08T07:37:10.650731"
+    },
+    {
+      "id": "c5726a55-41e5-44ef-bacb-0fca7ae6b2a0",
+      "name": "梦境",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我的另一个现实，是潜意识的剧场，也是我小说创作的重要素材来源。",
+      "question": "什么是梦境？",
+      "children": [],
+      "parent": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "parent_name": "心理概念",
+      "created_at": "2025-09-08T07:37:10.650735"
+    },
+    {
+      "id": "993749d0-7025-489f-84c9-3267f1a9071f",
+      "name": "孤独",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我的常态，并非一种悲伤的情绪，而是一种让我能更清晰地听见自己和世界声音的状态。",
+      "question": "什么是孤独？",
+      "children": [],
+      "parent": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "parent_name": "心理概念",
+      "created_at": "2025-09-08T07:37:10.650739"
+    },
+    {
+      "id": "54642372-ebeb-406e-84e4-efd92dfdb524",
+      "name": "听起来像白色",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我的调音师前男友去追寻的一种声音，这个无法被描述的目标最终导致了我们的分离。",
+      "question": "什么是听起来像白色？",
+      "children": [],
+      "parent": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "parent_name": "心理概念",
+      "created_at": "2025-09-08T07:37:10.650743"
+    },
+    {
+      "id": "28f5f7ef-4a3e-419c-ac6b-829788f1e439",
+      "name": "阿兹海默症",
+      "type": "entity",
+      "level": "child",
+      "explanation": "母亲所患的疾病，它一点点夺走她的记忆，也让我开始重新思考语言与存在的关联。",
+      "question": "什么是阿兹海默症？",
+      "children": [],
+      "parent": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "parent_name": "心理概念",
+      "created_at": "2025-09-08T07:37:10.650748"
+    },
+    {
+      "id": "073dec0c-b4df-4d06-bfe0-791b73b2cfcb",
+      "name": "不可被定义的情绪",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我写作时试图捕捉和记录的对象，那些游离于常规词汇之外的细微感受。",
+      "question": "什么是不可被定义的情绪？",
+      "children": [],
+      "parent": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "parent_name": "心理概念",
+      "created_at": "2025-09-08T07:37:10.650752"
+    },
+    {
+      "id": "1a325480-3ee9-467b-87bf-386809a0b14d",
+      "name": "语言",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我赖以为生的工具，但在母亲的遗忘面前，我感受到了它描述存在的局限性。",
+      "question": "什么是语言？",
+      "children": [],
+      "parent": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+      "parent_name": "哲学概念",
+      "created_at": "2025-09-08T07:37:10.650757"
+    },
+    {
+      "id": "0bd9cbfc-02b4-4d5d-b054-78abf6f098cd",
+      "name": "存在",
+      "type": "entity",
+      "level": "child",
+      "explanation": "对我而言，它并非一个需要探寻意义的哲学问题，而是由日常、声音和记忆构成的具体感受。",
+      "question": "什么是存在？",
+      "children": [],
+      "parent": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+      "parent_name": "哲学概念",
+      "created_at": "2025-09-08T07:37:10.650761"
+    },
+    {
+      "id": "b40deb76-a5ce-45e9-91f7-680a3a415c22",
+      "name": "生活的意义",
+      "type": "entity",
+      "level": "child",
+      "explanation": "一个我从不追问的问题，因为我相信答案就在于记录日常本身的行为之中。",
+      "question": "什么是生活的意义？",
+      "children": [],
+      "parent": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+      "parent_name": "哲学概念",
+      "created_at": "2025-09-08T07:37:10.650765"
+    },
+    {
+      "id": "e608493e-3efe-42ce-aad6-56f420955a48",
+      "name": "日常",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我存在的形式与答复，由翻译、写作、听音乐和记录声音等安静的活动构成。",
+      "question": "什么是日常？",
+      "children": [],
+      "parent": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+      "parent_name": "哲学概念",
+      "created_at": "2025-09-08T07:37:10.650769"
+    },
+    {
+      "id": "97635cd4-a3e6-43ad-96eb-a4a9bde3299b",
+      "name": "昨日三种声音",
+      "type": "entity",
+      "level": "child",
+      "explanation": "我每天记录声音的习惯，是我构建个人'声音档案馆'、对抗遗忘的具体实践。",
+      "question": "什么是昨日三种声音？",
+      "children": [],
+      "parent": "68a35fe5-cf01-47a7-9d90-f137744e1853",
+      "parent_name": "创作记录",
+      "created_at": "2025-09-08T07:37:10.650773"
+    }
+  ],
+  "uuid_mapping": {
+    "家庭成员": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+    "职业角色": "9386e750-d0a7-4483-a167-a40a88cb9511",
+    "艺术家学者": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+    "象征形象": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+    "声音媒介": "21b42376-79e9-485b-88ff-2e3016f215fc",
+    "信息载体": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+    "日常物品": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+    "生活空间": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+    "地理位置": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+    "艺术概念": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+    "心理概念": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+    "哲学概念": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+    "创作记录": "68a35fe5-cf01-47a7-9d90-f137744e1853",
+    "西野真琴": "15bc2e18-69d5-409a-b86f-59a15c56fab8",
+    "西野太一": "d36cd074-1528-421f-b410-ae787cb51501",
+    "藤井沙织": "0aac9b7b-11cc-49e4-8f83-64b7419b14cc",
+    "西野遥": "f62f993a-d77f-4f1b-9fe7-9f179d1bc4c7",
+    "父亲": "b54c8b33-8145-43f5-98f2-f99d6b99d58a",
+    "母亲": "7976f4e1-d424-407e-bd74-c702a11fb77b",
+    "妹妹": "5e438291-9b06-4f93-94b6-c5f982025cb0",
+    "邮局职员": "0d53ff57-57d5-4bfa-8df4-2b0b2dea9e64",
+    "小学音乐教师": "d03e6790-c65f-4102-8fef-fd737f34c301",
+    "老师": "cb1fa7a5-76e2-41e8-979e-e1503ef93b9e",
+    "大学生": "b3ff52ce-10f5-4c36-b026-90820ce977fa",
+    "调音师": "8587ba92-51d0-41bb-b9de-05cb8ab60a53",
+    "自由译者": "8515e3af-6785-4578-98e7-20cce0ace30b",
+    "巴赫": "95e78f08-46fd-4a64-b7d3-40376edbaf5c",
+    "比尔·埃文斯": "7199445c-2534-4677-bfdd-03aa1fce710a",
+    "切特·贝克": "0151ebc9-c3fd-4938-966a-5fa74e615387",
+    "坂本龙一": "866971cf-20a9-4f88-b725-75d66552eca4",
+    "普鲁斯特": "8c37b849-cc0d-4808-8b3d-467d70351dd3",
+    "荣格": "485d6b91-1247-4daa-b729-f4f7811f2e3c",
+    "冷门美国作家": "6cdad9b9-6364-40e4-8967-b8353e7eaa49",
+    "无名孩子": "1a89eaac-b7a4-4c71-82f3-e5eee810067a",
+    "深夜的看客": "f600b48e-d10e-4220-8beb-9e229b0872cc",
+    "空列车": "49470a4f-a8ab-450f-a80a-6ceb5aaf2ad8",
+    "橘猫": "ee987e5c-7636-4d8a-89cb-4de1bcd915f2",
+    "味增汤": "568341e3-064c-49fa-bd27-e11ea609401a",
+    "钢琴": "69677e4b-b96e-4fe6-8042-e858cf154405",
+    "风铃": "7ace2bae-036b-4c84-accb-3101ba3b6019",
+    "收音机": "7eaadae4-d58f-468d-9d69-5af36f278d84",
+    "音乐盒": "59069176-f8b0-4def-826b-97b5a42e21f2",
+    "录音带": "7e59f10a-5111-4220-a08a-fbf7dfa59268",
+    "黑胶": "4934004d-b28e-4de7-996a-c0e8bf2cd042",
+    "《消失的兔子》": "f070c19c-3198-43a2-a7a9-6c0f9811ec67",
+    "画作明信片": "d15f268c-404a-4182-9b65-5d1c628eb835",
+    "梦日记": "2a9e81c4-f400-4d42-a51c-3e792c504bdc",
+    "《钟表和迷路者》": "3b01654f-d6fb-40eb-abc7-0c8acbbad53a",
+    "小说集": "dfa8dd63-4c73-4b98-9c29-0f31e85d3a6f",
+    "信封": "51be844d-7b69-457b-b9a5-dc720f888f45",
+    "卡车": "d0e0682e-a9f8-42ad-a836-e26c7dc7a7fb",
+    "工具箱": "f05f6027-ecea-4177-905f-4cfd6b7688e2",
+    "钥匙": "261ccedc-0485-412c-9733-8bf371085a51",
+    "白衬衫": "7622e394-38dc-4059-9b48-64425a72e326",
+    "公寓": "0c5071d5-c5a7-4069-bbb2-6e9d3822dd7f",
+    "阳台": "c4ed0893-72a7-4dc8-bd20-0073353dca91",
+    "三棵樱花树": "06d136bc-af4e-4ea5-9556-67a7b709f840",
+    "站台": "a8eb836e-83fc-40c2-803f-f2661caf4c56",
+    "图书馆": "f6b4e7e3-7820-4757-b6ca-435cb3a192c5",
+    "私立大学": "8c14c92b-a712-4998-8304-913ee135fe0f",
+    "文学院": "18108800-8e77-4c13-b8ce-7dcdb2c4cb7e",
+    "旧书店": "4587b213-b41f-4a72-9b93-d939ed1feb87",
+    "东京": "6df004b5-5ff4-49d7-869d-20f61a8d22c6",
+    "目黑区": "afadc4fb-9bbd-42db-b35d-71794ee8a362",
+    "东京下町": "7b62b550-85b0-4eb4-87ad-85c45b0cd184",
+    "名古屋": "5d26fdc3-7b1d-421b-ad09-1aeb29e7a4e1",
+    "声音": "958392cc-70ef-475e-8bda-1d474c2fd34a",
+    "《G弦上的咏叹调》": "0c81d716-ab12-43b1-a553-6b6f654b3822",
+    "爵士乐": "cc4914a0-cbb8-4230-ad0e-95d62e837711",
+    "13.3电台": "0543c893-57ff-4607-a252-f7d8de60f08b",
+    "爵士音乐": "9286e03d-7df1-4138-aa1c-e585473e8ead",
+    "静音式情绪散文": "ff0dca30-5c07-4836-98a6-118a3023f027",
+    "声音美学": "c5df54d3-2023-460b-aa5d-073324323574",
+    "声音档案馆": "969c1635-a15a-4e80-8bab-0807df1d83eb",
+    "声音墓碑": "48645788-0c25-4c8a-9d2e-b690c83d1ff5",
+    "只对自己开放的书": "f2d0180f-ba8f-4242-9dfa-dd90c5c49694",
+    "比喻": "5f3a215d-ff8a-401d-b551-aa0439f1feca",
+    "结构性沉默": "f568e683-6a3e-4804-8af8-8791c798ca62",
+    "情绪联想": "89629b8b-dffb-4f73-8599-18915bdf766c",
+    "记忆": "df278dd0-73e1-4207-90ec-501d9d49bcef",
+    "爱情": "63a702d1-1502-49d0-8185-e93afc6d5373",
+    "梦象理论": "f96c4d79-1e64-48a2-ba0d-6f0ca9304bb5",
+    "梦境": "c5726a55-41e5-44ef-bacb-0fca7ae6b2a0",
+    "孤独": "993749d0-7025-489f-84c9-3267f1a9071f",
+    "听起来像白色": "54642372-ebeb-406e-84e4-efd92dfdb524",
+    "阿兹海默症": "28f5f7ef-4a3e-419c-ac6b-829788f1e439",
+    "不可被定义的情绪": "073dec0c-b4df-4d06-bfe0-791b73b2cfcb",
+    "语言": "1a325480-3ee9-467b-87bf-386809a0b14d",
+    "存在": "0bd9cbfc-02b4-4d5d-b054-78abf6f098cd",
+    "生活的意义": "b40deb76-a5ce-45e9-91f7-680a3a415c22",
+    "日常": "e608493e-3efe-42ce-aad6-56f420955a48",
+    "昨日三种声音": "97635cd4-a3e6-43ad-96eb-a4a9bde3299b"
+  },
+  "relationships": {
+    "parent_to_children": {
+      "a07e591d-ff98-419d-9ce1-26addb1b8ab3": [
+        "15bc2e18-69d5-409a-b86f-59a15c56fab8",
+        "d36cd074-1528-421f-b410-ae787cb51501",
+        "0aac9b7b-11cc-49e4-8f83-64b7419b14cc",
+        "f62f993a-d77f-4f1b-9fe7-9f179d1bc4c7",
+        "b54c8b33-8145-43f5-98f2-f99d6b99d58a",
+        "7976f4e1-d424-407e-bd74-c702a11fb77b",
+        "5e438291-9b06-4f93-94b6-c5f982025cb0"
+      ],
+      "9386e750-d0a7-4483-a167-a40a88cb9511": [
+        "0d53ff57-57d5-4bfa-8df4-2b0b2dea9e64",
+        "d03e6790-c65f-4102-8fef-fd737f34c301",
+        "cb1fa7a5-76e2-41e8-979e-e1503ef93b9e",
+        "b3ff52ce-10f5-4c36-b026-90820ce977fa",
+        "8587ba92-51d0-41bb-b9de-05cb8ab60a53",
+        "8515e3af-6785-4578-98e7-20cce0ace30b"
+      ],
+      "ddabf8b3-df74-492d-be05-5f6f9b3f4396": [
+        "95e78f08-46fd-4a64-b7d3-40376edbaf5c",
+        "7199445c-2534-4677-bfdd-03aa1fce710a",
+        "0151ebc9-c3fd-4938-966a-5fa74e615387",
+        "866971cf-20a9-4f88-b725-75d66552eca4",
+        "8c37b849-cc0d-4808-8b3d-467d70351dd3",
+        "485d6b91-1247-4daa-b729-f4f7811f2e3c",
+        "6cdad9b9-6364-40e4-8967-b8353e7eaa49"
+      ],
+      "48061cdf-7557-4e75-b26c-aed62c1c4432": [
+        "1a89eaac-b7a4-4c71-82f3-e5eee810067a",
+        "f600b48e-d10e-4220-8beb-9e229b0872cc",
+        "49470a4f-a8ab-450f-a80a-6ceb5aaf2ad8",
+        "ee987e5c-7636-4d8a-89cb-4de1bcd915f2",
+        "568341e3-064c-49fa-bd27-e11ea609401a"
+      ],
+      "21b42376-79e9-485b-88ff-2e3016f215fc": [
+        "69677e4b-b96e-4fe6-8042-e858cf154405",
+        "7ace2bae-036b-4c84-accb-3101ba3b6019",
+        "7eaadae4-d58f-468d-9d69-5af36f278d84",
+        "59069176-f8b0-4def-826b-97b5a42e21f2",
+        "7e59f10a-5111-4220-a08a-fbf7dfa59268",
+        "4934004d-b28e-4de7-996a-c0e8bf2cd042"
+      ],
+      "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63": [
+        "f070c19c-3198-43a2-a7a9-6c0f9811ec67",
+        "d15f268c-404a-4182-9b65-5d1c628eb835",
+        "2a9e81c4-f400-4d42-a51c-3e792c504bdc",
+        "3b01654f-d6fb-40eb-abc7-0c8acbbad53a",
+        "dfa8dd63-4c73-4b98-9c29-0f31e85d3a6f",
+        "51be844d-7b69-457b-b9a5-dc720f888f45"
+      ],
+      "abd5b4ab-639d-4db0-88ed-056e8cf77cc1": [
+        "d0e0682e-a9f8-42ad-a836-e26c7dc7a7fb",
+        "f05f6027-ecea-4177-905f-4cfd6b7688e2",
+        "261ccedc-0485-412c-9733-8bf371085a51",
+        "7622e394-38dc-4059-9b48-64425a72e326"
+      ],
+      "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7": [
+        "0c5071d5-c5a7-4069-bbb2-6e9d3822dd7f",
+        "c4ed0893-72a7-4dc8-bd20-0073353dca91",
+        "06d136bc-af4e-4ea5-9556-67a7b709f840",
+        "a8eb836e-83fc-40c2-803f-f2661caf4c56",
+        "f6b4e7e3-7820-4757-b6ca-435cb3a192c5",
+        "8c14c92b-a712-4998-8304-913ee135fe0f",
+        "18108800-8e77-4c13-b8ce-7dcdb2c4cb7e",
+        "4587b213-b41f-4a72-9b93-d939ed1feb87"
+      ],
+      "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c": [
+        "6df004b5-5ff4-49d7-869d-20f61a8d22c6",
+        "afadc4fb-9bbd-42db-b35d-71794ee8a362",
+        "7b62b550-85b0-4eb4-87ad-85c45b0cd184",
+        "5d26fdc3-7b1d-421b-ad09-1aeb29e7a4e1"
+      ],
+      "42b69d98-bb9e-46bb-b8e4-4447fcd63521": [
+        "958392cc-70ef-475e-8bda-1d474c2fd34a",
+        "0c81d716-ab12-43b1-a553-6b6f654b3822",
+        "cc4914a0-cbb8-4230-ad0e-95d62e837711",
+        "0543c893-57ff-4607-a252-f7d8de60f08b",
+        "9286e03d-7df1-4138-aa1c-e585473e8ead",
+        "ff0dca30-5c07-4836-98a6-118a3023f027",
+        "c5df54d3-2023-460b-aa5d-073324323574",
+        "969c1635-a15a-4e80-8bab-0807df1d83eb",
+        "48645788-0c25-4c8a-9d2e-b690c83d1ff5",
+        "f2d0180f-ba8f-4242-9dfa-dd90c5c49694",
+        "5f3a215d-ff8a-401d-b551-aa0439f1feca",
+        "f568e683-6a3e-4804-8af8-8791c798ca62"
+      ],
+      "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78": [
+        "89629b8b-dffb-4f73-8599-18915bdf766c",
+        "df278dd0-73e1-4207-90ec-501d9d49bcef",
+        "63a702d1-1502-49d0-8185-e93afc6d5373",
+        "f96c4d79-1e64-48a2-ba0d-6f0ca9304bb5",
+        "c5726a55-41e5-44ef-bacb-0fca7ae6b2a0",
+        "993749d0-7025-489f-84c9-3267f1a9071f",
+        "54642372-ebeb-406e-84e4-efd92dfdb524",
+        "28f5f7ef-4a3e-419c-ac6b-829788f1e439",
+        "073dec0c-b4df-4d06-bfe0-791b73b2cfcb"
+      ],
+      "fa4b7570-a486-4c1f-be7d-deff4fb52e8d": [
+        "1a325480-3ee9-467b-87bf-386809a0b14d",
+        "0bd9cbfc-02b4-4d5d-b054-78abf6f098cd",
+        "b40deb76-a5ce-45e9-91f7-680a3a415c22",
+        "e608493e-3efe-42ce-aad6-56f420955a48"
+      ],
+      "68a35fe5-cf01-47a7-9d90-f137744e1853": [
+        "97635cd4-a3e6-43ad-96eb-a4a9bde3299b"
+      ]
+    },
+    "child_to_parent": {
+      "15bc2e18-69d5-409a-b86f-59a15c56fab8": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "d36cd074-1528-421f-b410-ae787cb51501": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "0aac9b7b-11cc-49e4-8f83-64b7419b14cc": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "f62f993a-d77f-4f1b-9fe7-9f179d1bc4c7": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "b54c8b33-8145-43f5-98f2-f99d6b99d58a": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "7976f4e1-d424-407e-bd74-c702a11fb77b": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "5e438291-9b06-4f93-94b6-c5f982025cb0": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "0d53ff57-57d5-4bfa-8df4-2b0b2dea9e64": "9386e750-d0a7-4483-a167-a40a88cb9511",
+      "d03e6790-c65f-4102-8fef-fd737f34c301": "9386e750-d0a7-4483-a167-a40a88cb9511",
+      "cb1fa7a5-76e2-41e8-979e-e1503ef93b9e": "9386e750-d0a7-4483-a167-a40a88cb9511",
+      "b3ff52ce-10f5-4c36-b026-90820ce977fa": "9386e750-d0a7-4483-a167-a40a88cb9511",
+      "8587ba92-51d0-41bb-b9de-05cb8ab60a53": "9386e750-d0a7-4483-a167-a40a88cb9511",
+      "8515e3af-6785-4578-98e7-20cce0ace30b": "9386e750-d0a7-4483-a167-a40a88cb9511",
+      "95e78f08-46fd-4a64-b7d3-40376edbaf5c": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "7199445c-2534-4677-bfdd-03aa1fce710a": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "0151ebc9-c3fd-4938-966a-5fa74e615387": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "866971cf-20a9-4f88-b725-75d66552eca4": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "8c37b849-cc0d-4808-8b3d-467d70351dd3": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "485d6b91-1247-4daa-b729-f4f7811f2e3c": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "6cdad9b9-6364-40e4-8967-b8353e7eaa49": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "1a89eaac-b7a4-4c71-82f3-e5eee810067a": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+      "f600b48e-d10e-4220-8beb-9e229b0872cc": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+      "49470a4f-a8ab-450f-a80a-6ceb5aaf2ad8": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+      "ee987e5c-7636-4d8a-89cb-4de1bcd915f2": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+      "568341e3-064c-49fa-bd27-e11ea609401a": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+      "69677e4b-b96e-4fe6-8042-e858cf154405": "21b42376-79e9-485b-88ff-2e3016f215fc",
+      "7ace2bae-036b-4c84-accb-3101ba3b6019": "21b42376-79e9-485b-88ff-2e3016f215fc",
+      "7eaadae4-d58f-468d-9d69-5af36f278d84": "21b42376-79e9-485b-88ff-2e3016f215fc",
+      "59069176-f8b0-4def-826b-97b5a42e21f2": "21b42376-79e9-485b-88ff-2e3016f215fc",
+      "7e59f10a-5111-4220-a08a-fbf7dfa59268": "21b42376-79e9-485b-88ff-2e3016f215fc",
+      "4934004d-b28e-4de7-996a-c0e8bf2cd042": "21b42376-79e9-485b-88ff-2e3016f215fc",
+      "f070c19c-3198-43a2-a7a9-6c0f9811ec67": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+      "d15f268c-404a-4182-9b65-5d1c628eb835": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+      "2a9e81c4-f400-4d42-a51c-3e792c504bdc": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+      "3b01654f-d6fb-40eb-abc7-0c8acbbad53a": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+      "dfa8dd63-4c73-4b98-9c29-0f31e85d3a6f": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+      "51be844d-7b69-457b-b9a5-dc720f888f45": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+      "d0e0682e-a9f8-42ad-a836-e26c7dc7a7fb": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+      "f05f6027-ecea-4177-905f-4cfd6b7688e2": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+      "261ccedc-0485-412c-9733-8bf371085a51": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+      "7622e394-38dc-4059-9b48-64425a72e326": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+      "0c5071d5-c5a7-4069-bbb2-6e9d3822dd7f": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "c4ed0893-72a7-4dc8-bd20-0073353dca91": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "06d136bc-af4e-4ea5-9556-67a7b709f840": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "a8eb836e-83fc-40c2-803f-f2661caf4c56": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "f6b4e7e3-7820-4757-b6ca-435cb3a192c5": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "8c14c92b-a712-4998-8304-913ee135fe0f": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "18108800-8e77-4c13-b8ce-7dcdb2c4cb7e": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "4587b213-b41f-4a72-9b93-d939ed1feb87": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "6df004b5-5ff4-49d7-869d-20f61a8d22c6": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+      "afadc4fb-9bbd-42db-b35d-71794ee8a362": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+      "7b62b550-85b0-4eb4-87ad-85c45b0cd184": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+      "5d26fdc3-7b1d-421b-ad09-1aeb29e7a4e1": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+      "958392cc-70ef-475e-8bda-1d474c2fd34a": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "0c81d716-ab12-43b1-a553-6b6f654b3822": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "cc4914a0-cbb8-4230-ad0e-95d62e837711": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "0543c893-57ff-4607-a252-f7d8de60f08b": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "9286e03d-7df1-4138-aa1c-e585473e8ead": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "ff0dca30-5c07-4836-98a6-118a3023f027": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "c5df54d3-2023-460b-aa5d-073324323574": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "969c1635-a15a-4e80-8bab-0807df1d83eb": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "48645788-0c25-4c8a-9d2e-b690c83d1ff5": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "f2d0180f-ba8f-4242-9dfa-dd90c5c49694": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "5f3a215d-ff8a-401d-b551-aa0439f1feca": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "f568e683-6a3e-4804-8af8-8791c798ca62": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "89629b8b-dffb-4f73-8599-18915bdf766c": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "df278dd0-73e1-4207-90ec-501d9d49bcef": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "63a702d1-1502-49d0-8185-e93afc6d5373": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "f96c4d79-1e64-48a2-ba0d-6f0ca9304bb5": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "c5726a55-41e5-44ef-bacb-0fca7ae6b2a0": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "993749d0-7025-489f-84c9-3267f1a9071f": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "54642372-ebeb-406e-84e4-efd92dfdb524": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "28f5f7ef-4a3e-419c-ac6b-829788f1e439": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "073dec0c-b4df-4d06-bfe0-791b73b2cfcb": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "1a325480-3ee9-467b-87bf-386809a0b14d": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+      "0bd9cbfc-02b4-4d5d-b054-78abf6f098cd": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+      "b40deb76-a5ce-45e9-91f7-680a3a415c22": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+      "e608493e-3efe-42ce-aad6-56f420955a48": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+      "97635cd4-a3e6-43ad-96eb-a4a9bde3299b": "68a35fe5-cf01-47a7-9d90-f137744e1853"
+    },
+    "name_to_uuid": {
+      "家庭成员": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+      "职业角色": "9386e750-d0a7-4483-a167-a40a88cb9511",
+      "艺术家学者": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+      "象征形象": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+      "声音媒介": "21b42376-79e9-485b-88ff-2e3016f215fc",
+      "信息载体": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+      "日常物品": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+      "生活空间": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+      "地理位置": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+      "艺术概念": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+      "心理概念": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+      "哲学概念": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+      "创作记录": "68a35fe5-cf01-47a7-9d90-f137744e1853",
+      "西野真琴": "15bc2e18-69d5-409a-b86f-59a15c56fab8",
+      "西野太一": "d36cd074-1528-421f-b410-ae787cb51501",
+      "藤井沙织": "0aac9b7b-11cc-49e4-8f83-64b7419b14cc",
+      "西野遥": "f62f993a-d77f-4f1b-9fe7-9f179d1bc4c7",
+      "父亲": "b54c8b33-8145-43f5-98f2-f99d6b99d58a",
+      "母亲": "7976f4e1-d424-407e-bd74-c702a11fb77b",
+      "妹妹": "5e438291-9b06-4f93-94b6-c5f982025cb0",
+      "邮局职员": "0d53ff57-57d5-4bfa-8df4-2b0b2dea9e64",
+      "小学音乐教师": "d03e6790-c65f-4102-8fef-fd737f34c301",
+      "老师": "cb1fa7a5-76e2-41e8-979e-e1503ef93b9e",
+      "大学生": "b3ff52ce-10f5-4c36-b026-90820ce977fa",
+      "调音师": "8587ba92-51d0-41bb-b9de-05cb8ab60a53",
+      "自由译者": "8515e3af-6785-4578-98e7-20cce0ace30b",
+      "巴赫": "95e78f08-46fd-4a64-b7d3-40376edbaf5c",
+      "比尔·埃文斯": "7199445c-2534-4677-bfdd-03aa1fce710a",
+      "切特·贝克": "0151ebc9-c3fd-4938-966a-5fa74e615387",
+      "坂本龙一": "866971cf-20a9-4f88-b725-75d66552eca4",
+      "普鲁斯特": "8c37b849-cc0d-4808-8b3d-467d70351dd3",
+      "荣格": "485d6b91-1247-4daa-b729-f4f7811f2e3c",
+      "冷门美国作家": "6cdad9b9-6364-40e4-8967-b8353e7eaa49",
+      "无名孩子": "1a89eaac-b7a4-4c71-82f3-e5eee810067a",
+      "深夜的看客": "f600b48e-d10e-4220-8beb-9e229b0872cc",
+      "空列车": "49470a4f-a8ab-450f-a80a-6ceb5aaf2ad8",
+      "橘猫": "ee987e5c-7636-4d8a-89cb-4de1bcd915f2",
+      "味增汤": "568341e3-064c-49fa-bd27-e11ea609401a",
+      "钢琴": "69677e4b-b96e-4fe6-8042-e858cf154405",
+      "风铃": "7ace2bae-036b-4c84-accb-3101ba3b6019",
+      "收音机": "7eaadae4-d58f-468d-9d69-5af36f278d84",
+      "音乐盒": "59069176-f8b0-4def-826b-97b5a42e21f2",
+      "录音带": "7e59f10a-5111-4220-a08a-fbf7dfa59268",
+      "黑胶": "4934004d-b28e-4de7-996a-c0e8bf2cd042",
+      "《消失的兔子》": "f070c19c-3198-43a2-a7a9-6c0f9811ec67",
+      "画作明信片": "d15f268c-404a-4182-9b65-5d1c628eb835",
+      "梦日记": "2a9e81c4-f400-4d42-a51c-3e792c504bdc",
+      "《钟表和迷路者》": "3b01654f-d6fb-40eb-abc7-0c8acbbad53a",
+      "小说集": "dfa8dd63-4c73-4b98-9c29-0f31e85d3a6f",
+      "信封": "51be844d-7b69-457b-b9a5-dc720f888f45",
+      "卡车": "d0e0682e-a9f8-42ad-a836-e26c7dc7a7fb",
+      "工具箱": "f05f6027-ecea-4177-905f-4cfd6b7688e2",
+      "钥匙": "261ccedc-0485-412c-9733-8bf371085a51",
+      "白衬衫": "7622e394-38dc-4059-9b48-64425a72e326",
+      "公寓": "0c5071d5-c5a7-4069-bbb2-6e9d3822dd7f",
+      "阳台": "c4ed0893-72a7-4dc8-bd20-0073353dca91",
+      "三棵樱花树": "06d136bc-af4e-4ea5-9556-67a7b709f840",
+      "站台": "a8eb836e-83fc-40c2-803f-f2661caf4c56",
+      "图书馆": "f6b4e7e3-7820-4757-b6ca-435cb3a192c5",
+      "私立大学": "8c14c92b-a712-4998-8304-913ee135fe0f",
+      "文学院": "18108800-8e77-4c13-b8ce-7dcdb2c4cb7e",
+      "旧书店": "4587b213-b41f-4a72-9b93-d939ed1feb87",
+      "东京": "6df004b5-5ff4-49d7-869d-20f61a8d22c6",
+      "目黑区": "afadc4fb-9bbd-42db-b35d-71794ee8a362",
+      "东京下町": "7b62b550-85b0-4eb4-87ad-85c45b0cd184",
+      "名古屋": "5d26fdc3-7b1d-421b-ad09-1aeb29e7a4e1",
+      "声音": "958392cc-70ef-475e-8bda-1d474c2fd34a",
+      "《G弦上的咏叹调》": "0c81d716-ab12-43b1-a553-6b6f654b3822",
+      "爵士乐": "cc4914a0-cbb8-4230-ad0e-95d62e837711",
+      "13.3电台": "0543c893-57ff-4607-a252-f7d8de60f08b",
+      "爵士音乐": "9286e03d-7df1-4138-aa1c-e585473e8ead",
+      "静音式情绪散文": "ff0dca30-5c07-4836-98a6-118a3023f027",
+      "声音美学": "c5df54d3-2023-460b-aa5d-073324323574",
+      "声音档案馆": "969c1635-a15a-4e80-8bab-0807df1d83eb",
+      "声音墓碑": "48645788-0c25-4c8a-9d2e-b690c83d1ff5",
+      "只对自己开放的书": "f2d0180f-ba8f-4242-9dfa-dd90c5c49694",
+      "比喻": "5f3a215d-ff8a-401d-b551-aa0439f1feca",
+      "结构性沉默": "f568e683-6a3e-4804-8af8-8791c798ca62",
+      "情绪联想": "89629b8b-dffb-4f73-8599-18915bdf766c",
+      "记忆": "df278dd0-73e1-4207-90ec-501d9d49bcef",
+      "爱情": "63a702d1-1502-49d0-8185-e93afc6d5373",
+      "梦象理论": "f96c4d79-1e64-48a2-ba0d-6f0ca9304bb5",
+      "梦境": "c5726a55-41e5-44ef-bacb-0fca7ae6b2a0",
+      "孤独": "993749d0-7025-489f-84c9-3267f1a9071f",
+      "听起来像白色": "54642372-ebeb-406e-84e4-efd92dfdb524",
+      "阿兹海默症": "28f5f7ef-4a3e-419c-ac6b-829788f1e439",
+      "不可被定义的情绪": "073dec0c-b4df-4d06-bfe0-791b73b2cfcb",
+      "语言": "1a325480-3ee9-467b-87bf-386809a0b14d",
+      "存在": "0bd9cbfc-02b4-4d5d-b054-78abf6f098cd",
+      "生活的意义": "b40deb76-a5ce-45e9-91f7-680a3a415c22",
+      "日常": "e608493e-3efe-42ce-aad6-56f420955a48",
+      "昨日三种声音": "97635cd4-a3e6-43ad-96eb-a4a9bde3299b"
+    },
+    "uuid_to_name": {
+      "a07e591d-ff98-419d-9ce1-26addb1b8ab3": "家庭成员",
+      "9386e750-d0a7-4483-a167-a40a88cb9511": "职业角色",
+      "ddabf8b3-df74-492d-be05-5f6f9b3f4396": "艺术家学者",
+      "48061cdf-7557-4e75-b26c-aed62c1c4432": "象征形象",
+      "21b42376-79e9-485b-88ff-2e3016f215fc": "声音媒介",
+      "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63": "信息载体",
+      "abd5b4ab-639d-4db0-88ed-056e8cf77cc1": "日常物品",
+      "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7": "生活空间",
+      "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c": "地理位置",
+      "42b69d98-bb9e-46bb-b8e4-4447fcd63521": "艺术概念",
+      "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78": "心理概念",
+      "fa4b7570-a486-4c1f-be7d-deff4fb52e8d": "哲学概念",
+      "68a35fe5-cf01-47a7-9d90-f137744e1853": "创作记录",
+      "15bc2e18-69d5-409a-b86f-59a15c56fab8": "西野真琴",
+      "d36cd074-1528-421f-b410-ae787cb51501": "西野太一",
+      "0aac9b7b-11cc-49e4-8f83-64b7419b14cc": "藤井沙织",
+      "f62f993a-d77f-4f1b-9fe7-9f179d1bc4c7": "西野遥",
+      "b54c8b33-8145-43f5-98f2-f99d6b99d58a": "父亲",
+      "7976f4e1-d424-407e-bd74-c702a11fb77b": "母亲",
+      "5e438291-9b06-4f93-94b6-c5f982025cb0": "妹妹",
+      "0d53ff57-57d5-4bfa-8df4-2b0b2dea9e64": "邮局职员",
+      "d03e6790-c65f-4102-8fef-fd737f34c301": "小学音乐教师",
+      "cb1fa7a5-76e2-41e8-979e-e1503ef93b9e": "老师",
+      "b3ff52ce-10f5-4c36-b026-90820ce977fa": "大学生",
+      "8587ba92-51d0-41bb-b9de-05cb8ab60a53": "调音师",
+      "8515e3af-6785-4578-98e7-20cce0ace30b": "自由译者",
+      "95e78f08-46fd-4a64-b7d3-40376edbaf5c": "巴赫",
+      "7199445c-2534-4677-bfdd-03aa1fce710a": "比尔·埃文斯",
+      "0151ebc9-c3fd-4938-966a-5fa74e615387": "切特·贝克",
+      "866971cf-20a9-4f88-b725-75d66552eca4": "坂本龙一",
+      "8c37b849-cc0d-4808-8b3d-467d70351dd3": "普鲁斯特",
+      "485d6b91-1247-4daa-b729-f4f7811f2e3c": "荣格",
+      "6cdad9b9-6364-40e4-8967-b8353e7eaa49": "冷门美国作家",
+      "1a89eaac-b7a4-4c71-82f3-e5eee810067a": "无名孩子",
+      "f600b48e-d10e-4220-8beb-9e229b0872cc": "深夜的看客",
+      "49470a4f-a8ab-450f-a80a-6ceb5aaf2ad8": "空列车",
+      "ee987e5c-7636-4d8a-89cb-4de1bcd915f2": "橘猫",
+      "568341e3-064c-49fa-bd27-e11ea609401a": "味增汤",
+      "69677e4b-b96e-4fe6-8042-e858cf154405": "钢琴",
+      "7ace2bae-036b-4c84-accb-3101ba3b6019": "风铃",
+      "7eaadae4-d58f-468d-9d69-5af36f278d84": "收音机",
+      "59069176-f8b0-4def-826b-97b5a42e21f2": "音乐盒",
+      "7e59f10a-5111-4220-a08a-fbf7dfa59268": "录音带",
+      "4934004d-b28e-4de7-996a-c0e8bf2cd042": "黑胶",
+      "f070c19c-3198-43a2-a7a9-6c0f9811ec67": "《消失的兔子》",
+      "d15f268c-404a-4182-9b65-5d1c628eb835": "画作明信片",
+      "2a9e81c4-f400-4d42-a51c-3e792c504bdc": "梦日记",
+      "3b01654f-d6fb-40eb-abc7-0c8acbbad53a": "《钟表和迷路者》",
+      "dfa8dd63-4c73-4b98-9c29-0f31e85d3a6f": "小说集",
+      "51be844d-7b69-457b-b9a5-dc720f888f45": "信封",
+      "d0e0682e-a9f8-42ad-a836-e26c7dc7a7fb": "卡车",
+      "f05f6027-ecea-4177-905f-4cfd6b7688e2": "工具箱",
+      "261ccedc-0485-412c-9733-8bf371085a51": "钥匙",
+      "7622e394-38dc-4059-9b48-64425a72e326": "白衬衫",
+      "0c5071d5-c5a7-4069-bbb2-6e9d3822dd7f": "公寓",
+      "c4ed0893-72a7-4dc8-bd20-0073353dca91": "阳台",
+      "06d136bc-af4e-4ea5-9556-67a7b709f840": "三棵樱花树",
+      "a8eb836e-83fc-40c2-803f-f2661caf4c56": "站台",
+      "f6b4e7e3-7820-4757-b6ca-435cb3a192c5": "图书馆",
+      "8c14c92b-a712-4998-8304-913ee135fe0f": "私立大学",
+      "18108800-8e77-4c13-b8ce-7dcdb2c4cb7e": "文学院",
+      "4587b213-b41f-4a72-9b93-d939ed1feb87": "旧书店",
+      "6df004b5-5ff4-49d7-869d-20f61a8d22c6": "东京",
+      "afadc4fb-9bbd-42db-b35d-71794ee8a362": "目黑区",
+      "7b62b550-85b0-4eb4-87ad-85c45b0cd184": "东京下町",
+      "5d26fdc3-7b1d-421b-ad09-1aeb29e7a4e1": "名古屋",
+      "958392cc-70ef-475e-8bda-1d474c2fd34a": "声音",
+      "0c81d716-ab12-43b1-a553-6b6f654b3822": "《G弦上的咏叹调》",
+      "cc4914a0-cbb8-4230-ad0e-95d62e837711": "爵士乐",
+      "0543c893-57ff-4607-a252-f7d8de60f08b": "13.3电台",
+      "9286e03d-7df1-4138-aa1c-e585473e8ead": "爵士音乐",
+      "ff0dca30-5c07-4836-98a6-118a3023f027": "静音式情绪散文",
+      "c5df54d3-2023-460b-aa5d-073324323574": "声音美学",
+      "969c1635-a15a-4e80-8bab-0807df1d83eb": "声音档案馆",
+      "48645788-0c25-4c8a-9d2e-b690c83d1ff5": "声音墓碑",
+      "f2d0180f-ba8f-4242-9dfa-dd90c5c49694": "只对自己开放的书",
+      "5f3a215d-ff8a-401d-b551-aa0439f1feca": "比喻",
+      "f568e683-6a3e-4804-8af8-8791c798ca62": "结构性沉默",
+      "89629b8b-dffb-4f73-8599-18915bdf766c": "情绪联想",
+      "df278dd0-73e1-4207-90ec-501d9d49bcef": "记忆",
+      "63a702d1-1502-49d0-8185-e93afc6d5373": "爱情",
+      "f96c4d79-1e64-48a2-ba0d-6f0ca9304bb5": "梦象理论",
+      "c5726a55-41e5-44ef-bacb-0fca7ae6b2a0": "梦境",
+      "993749d0-7025-489f-84c9-3267f1a9071f": "孤独",
+      "54642372-ebeb-406e-84e4-efd92dfdb524": "听起来像白色",
+      "28f5f7ef-4a3e-419c-ac6b-829788f1e439": "阿兹海默症",
+      "073dec0c-b4df-4d06-bfe0-791b73b2cfcb": "不可被定义的情绪",
+      "1a325480-3ee9-467b-87bf-386809a0b14d": "语言",
+      "0bd9cbfc-02b4-4d5d-b054-78abf6f098cd": "存在",
+      "b40deb76-a5ce-45e9-91f7-680a3a415c22": "生活的意义",
+      "e608493e-3efe-42ce-aad6-56f420955a48": "日常",
+      "97635cd4-a3e6-43ad-96eb-a4a9bde3299b": "昨日三种声音"
+    }
+  },
+  "visualization": {
+    "nodes": [
+      {
+        "id": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+        "label": "家庭成员",
+        "group": "category",
+        "title": "构成我过去记忆的根源，如今他们或疏远或失忆，成为我孤独背景音的一部分。"
+      },
+      {
+        "id": "9386e750-d0a7-4483-a167-a40a88cb9511",
+        "label": "职业角色",
+        "group": "category",
+        "title": "人们用来定义身份的标签，对我而言，无论是译者还是作家，都只是我与声音和文字共存的方式。"
+      },
+      {
+        "id": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+        "label": "艺术家学者",
+        "group": "category",
+        "title": "用音乐、文字或理论为我的孤独世界提供共鸣的遥远知己。"
+      },
+      {
+        "id": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+        "label": "象征形象",
+        "group": "category",
+        "title": "出现在我现实与梦境中的符号，是解读我内心世界的线索。"
+      },
+      {
+        "id": "21b42376-79e9-485b-88ff-2e3016f215fc",
+        "label": "声音媒介",
+        "group": "category",
+        "title": "捕捉和播放旋律与声响的物件，是我连接过去和内心世界的桥梁。"
+      },
+      {
+        "id": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+        "label": "信息载体",
+        "group": "category",
+        "title": "承载着文字、记忆和情感的物理形式，是我对抗遗忘的方式。"
+      },
+      {
+        "id": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+        "label": "日常物品",
+        "group": "category",
+        "title": "我收藏的那些被遗弃的小物件，每一个都藏着一段无声的故事。"
+      },
+      {
+        "id": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+        "label": "生活空间",
+        "group": "category",
+        "title": "容纳我孤独、思考与创作的场所，是我的身体与世界的边界。"
+      },
+      {
+        "id": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+        "label": "地理位置",
+        "group": "category",
+        "title": "标记着我人生不同阶段记忆坐标的城市或区域。"
+      },
+      {
+        "id": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+        "label": "艺术概念",
+        "group": "category",
+        "title": "我用来描述和构建自己独特感受世界的方式的词语。"
+      },
+      {
+        "id": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+        "label": "心理概念",
+        "group": "category",
+        "title": "我用来探索自己内在风景，特别是梦与记忆的理论工具。"
+      },
+      {
+        "id": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+        "label": "哲学概念",
+        "group": "category",
+        "title": "关于存在与意义的宏大命题，我选择不去追问，而是在日常中静静体会。"
+      },
+      {
+        "id": "68a35fe5-cf01-47a7-9d90-f137744e1853",
+        "label": "创作记录",
+        "group": "category",
+        "title": "我将易逝的声音、梦境和情绪转化为文字的具体形式。"
+      },
+      {
+        "id": "15bc2e18-69d5-409a-b86f-59a15c56fab8",
+        "label": "西野真琴",
+        "group": "entity",
+        "title": "这是我的名字，一个试图用文字翻译声音、用沉默对抗遗忘的人。"
+      },
+      {
+        "id": "d36cd074-1528-421f-b410-ae787cb51501",
+        "label": "西野太一",
+        "group": "entity",
+        "title": "我的父亲，他教会我聆听声音里的故事，如今却被自己的沉默所困。"
+      },
+      {
+        "id": "0aac9b7b-11cc-49e4-8f83-64b7419b14cc",
+        "label": "藤井沙织",
+        "group": "entity",
+        "title": "我的母亲，一位用钢琴迎接我出生、又用遗忘教会我记忆之重的音乐教师。"
+      },
+      {
+        "id": "f62f993a-d77f-4f1b-9fe7-9f179d1bc4c7",
+        "label": "西野遥",
+        "group": "entity",
+        "title": "我现实主义的妹妹，生活在名古屋，是我们已然疏离的家庭关系的延续。"
+      },
+      {
+        "id": "b54c8b33-8145-43f5-98f2-f99d6b99d58a",
+        "label": "父亲",
+        "group": "entity",
+        "title": "那个曾是邮局职员、喜欢讲述声音故事的人，现在是我记忆中一个孤独的背影。"
+      },
+      {
+        "id": "7976f4e1-d424-407e-bd74-c702a11fb77b",
+        "label": "母亲",
+        "group": "entity",
+        "title": "她的钢琴声是我生命的序曲，而她患上阿兹海默症后，她的沉默则成了我思考存在本身的原因。"
+      },
+      {
+        "id": "5e438291-9b06-4f93-94b6-c5f982025cb0",
+        "label": "妹妹",
+        "group": "entity",
+        "title": "居住在另一个城市、拥有不同生活逻辑的家人，提醒着我与外部世界的距离。"
+      },
+      {
+        "id": "0d53ff57-57d5-4bfa-8df4-2b0b2dea9e64",
+        "label": "邮局职员",
+        "group": "entity",
+        "title": "父亲曾经的身份，代表着一种我记忆中早已消失的、规律而沉默的生活。"
+      },
+      {
+        "id": "d03e6790-c65f-4102-8fef-fd737f34c301",
+        "label": "小学音乐教师",
+        "group": "entity",
+        "title": "母亲的职业，这个身份伴随着她弹奏的钢琴声，构成了我童年声音记忆的底色。"
+      },
+      {
+        "id": "cb1fa7a5-76e2-41e8-979e-e1503ef93b9e",
+        "label": "老师",
+        "group": "entity",
+        "title": "那个坚称《消失的兔子》从未存在过的人，是我第一次对记忆的确定性产生怀疑的开端。"
+      },
+      {
+        "id": "b3ff52ce-10f5-4c36-b026-90820ce977fa",
+        "label": "大学生",
+        "group": "entity",
+        "title": "十七岁时在公园遇到的那个画画的人，我们之间无言的默契定义了我对情感的理解。"
+      },
+      {
+        "id": "8587ba92-51d0-41bb-b9de-05cb8ab60a53",
+        "label": "调音师",
+        "group": "entity",
+        "title": "与我同居三年，教我命名街头声音的恋人，他离开我去寻找一种听起来像白色的声音。"
+      },
+      {
+        "id": "8515e3af-6785-4578-98e7-20cce0ace30b",
+        "label": "自由译者",
+        "group": "entity",
+        "title": "我大学毕业后选择的职业，一种让我可以独自沉浸在文字世界里的生存方式。"
+      },
+      {
+        "id": "95e78f08-46fd-4a64-b7d3-40376edbaf5c",
+        "label": "巴赫",
+        "group": "entity",
+        "title": "我出生时母亲正在弹奏他的《G弦上的咏叹调》，是我与声音结缘的最初见证。"
+      },
+      {
+        "id": "7199445c-2534-4677-bfdd-03aa1fce710a",
+        "label": "比尔·埃文斯",
+        "group": "entity",
+        "title": "他的爵士钢琴是我通过那台旧收音机最早爱上的声音之一，充满了内省与忧郁。"
+      },
+      {
+        "id": "0151ebc9-c3fd-4938-966a-5fa74e615387",
+        "label": "切特·贝克",
+        "group": "entity",
+        "title": "他的音乐，如同从神秘电台13.3流淌出的旋律，是我青春期孤独的慰藉。"
+      },
+      {
+        "id": "866971cf-20a9-4f88-b725-75d66552eca4",
+        "label": "坂本龙一",
+        "group": "entity",
+        "title": "他的作品是我热爱的爵士乐的一部分，是构成我个人声音世界的重要元素。"
+      },
+      {
+        "id": "8c37b849-cc0d-4808-8b3d-467d70351dd3",
+        "label": "普鲁斯特",
+        "group": "entity",
+        "title": "大学时我独自翻译其作品的作家，他的文字让我开始探索记忆与时间的迷宫。"
+      },
+      {
+        "id": "485d6b91-1247-4daa-b729-f4f7811f2e3c",
+        "label": "荣格",
+        "group": "entity",
+        "title": "他的梦象理论是我解读自己梦境的工具，帮助我理解那些反复出现的空列车与站台。"
+      },
+      {
+        "id": "6cdad9b9-6364-40e4-8967-b8353e7eaa49",
+        "label": "冷门美国作家",
+        "group": "entity",
+        "title": "我翻译他们的小说并获得认可，这证明了我的选择，即在安静的角落与世界交流。"
+      },
+      {
+        "id": "1a89eaac-b7a4-4c71-82f3-e5eee810067a",
+        "label": "无名孩子",
+        "group": "entity",
+        "title": "最近出现在我梦里的新角色，一个穿着白衬衫的孩子，预示着我内心世界的某种未知变化。"
+      },
+      {
+        "id": "f600b48e-d10e-4220-8beb-9e229b0872cc",
+        "label": "深夜的看客",
+        "group": "entity",
+        "title": "我为捡来的橘猫'味增汤'起的名字，它是我孤独夜晚里无声的陪伴者。"
+      },
+      {
+        "id": "49470a4f-a8ab-450f-a80a-6ceb5aaf2ad8",
+        "label": "空列车",
+        "group": "entity",
+        "title": "我梦中反复出现的意象，一列没有乘客的列车，象征着我内心深处的疏离与期待。"
+      },
+      {
+        "id": "ee987e5c-7636-4d8a-89cb-4de1bcd915f2",
+        "label": "橘猫",
+        "group": "entity",
+        "title": "大学雨夜我在公园遇到的生命，它以'味增汤'的名字成为我生活与梦境的常客。"
+      },
+      {
+        "id": "568341e3-064c-49fa-bd27-e11ea609401a",
+        "label": "味增汤",
+        "group": "entity",
+        "title": "我给那只橘猫取的名字，它是我孤独生活中一个温暖而具体的存在。"
+      },
+      {
+        "id": "69677e4b-b96e-4fe6-8042-e858cf154405",
+        "label": "钢琴",
+        "group": "entity",
+        "title": "与母亲紧密相连的乐器，它的声音既是我生命的开端，也是母亲记忆的终点。"
+      },
+      {
+        "id": "7ace2bae-036b-4c84-accb-3101ba3b6019",
+        "label": "风铃",
+        "group": "entity",
+        "title": "五岁时，它与卡车声的混合让我第一次意识到城市声音中蕴含的情绪。"
+      },
+      {
+        "id": "7eaadae4-d58f-468d-9d69-5af36f278d84",
+        "label": "收音机",
+        "group": "entity",
+        "title": "十一岁时在父亲工具箱里找到的旧机器，它为我打开了通往13.3爵士电台的神秘入口。"
+      },
+      {
+        "id": "59069176-f8b0-4def-826b-97b5a42e21f2",
+        "label": "音乐盒",
+        "group": "entity",
+        "title": "我收藏的旧物之一，一件破碎但仍能发出声响的物品，如同我对待记忆的方式。"
+      },
+      {
+        "id": "7e59f10a-5111-4220-a08a-fbf7dfa59268",
+        "label": "录音带",
+        "group": "entity",
+        "title": "我用来建立自己'声音档案馆'的媒介，收藏着街头的、不可复现的瞬间。"
+      },
+      {
+        "id": "4934004d-b28e-4de7-996a-c0e8bf2cd042",
+        "label": "黑胶",
+        "group": "entity",
+        "title": "我聆听爵士乐的方式，一种带有物理触感和时间痕迹的声音体验。"
+      },
+      {
+        "id": "f070c19c-3198-43a2-a7a9-6c0f9811ec67",
+        "label": "《消失的兔子》",
+        "group": "entity",
+        "title": "八岁时在图书馆读过却被否认存在的书，它是我对记忆与现实产生怀疑的起点。"
+      },
+      {
+        "id": "d15f268c-404a-4182-9b65-5d1c628eb835",
+        "label": "画作明信片",
+        "group": "entity",
+        "title": "十七岁时那个画画的大学生留给我的唯一纪念，是我无言青春的物证。"
+      },
+      {
+        "id": "2a9e81c4-f400-4d42-a51c-3e792c504bdc",
+        "label": "梦日记",
+        "group": "entity",
+        "title": "我记录梦境的本子，没有日期，只有标题和气味，是我探索潜意识的地图。"
+      },
+      {
+        "id": "3b01654f-d6fb-40eb-abc7-0c8acbbad53a",
+        "label": "《钟表和迷路者》",
+        "group": "entity",
+        "title": "我出版的第一本小说，是我将自己对时间、记忆和孤独的思考付诸文字的成果。"
+      },
+      {
+        "id": "dfa8dd63-4c73-4b98-9c29-0f31e85d3a6f",
+        "label": "小说集",
+        "group": "entity",
+        "title": "我翻译并获得认可的作品，是我作为自由译者与世界建立联系的桥梁。"
+      },
+      {
+        "id": "51be844d-7b69-457b-b9a5-dc720f888f45",
+        "label": "信封",
+        "group": "entity",
+        "title": "我收藏的旧物之一，一个等待被填充故事的容器，象征着未曾发生的交流。"
+      },
+      {
+        "id": "d0e0682e-a9f8-42ad-a836-e26c7dc7a7fb",
+        "label": "卡车",
+        "group": "entity",
+        "title": "童年时它的轰鸣与风铃声交织，构成了我最初的、关于声音的情绪联想。"
+      },
+      {
+        "id": "f05f6027-ecea-4177-905f-4cfd6b7688e2",
+        "label": "工具箱",
+        "group": "entity",
+        "title": "父亲的物品，我在里面发现了那台能接收到爵士乐的旧收音机。"
+      },
+      {
+        "id": "261ccedc-0485-412c-9733-8bf371085a51",
+        "label": "钥匙",
+        "group": "entity",
+        "title": "我收藏的旧物之一，一把无法打开任何已知门锁的钥匙，象征着那些失落的可能性。"
+      },
+      {
+        "id": "7622e394-38dc-4059-9b48-64425a72e326",
+        "label": "白衬衫",
+        "group": "entity",
+        "title": "最近出现在我'空列车'梦境中的无名孩子所穿的衣服，一个纯粹而神秘的符号。"
+      },
+      {
+        "id": "0c5071d5-c5a7-4069-bbb2-6e9d3822dd7f",
+        "label": "公寓",
+        "group": "entity",
+        "title": "我现在居住的地方，一个位于下町二楼、能看到三棵樱花树的安静空间。"
+      },
+      {
+        "id": "c4ed0893-72a7-4dc8-bd20-0073353dca91",
+        "label": "阳台",
+        "group": "entity",
+        "title": "我公寓的一部分，是我观察外面世界、感受季节变化的安静角落。"
+      },
+      {
+        "id": "06d136bc-af4e-4ea5-9556-67a7b709f840",
+        "label": "三棵樱花树",
+        "group": "entity",
+        "title": "我从公寓阳台能看到的风景，是标记着时间流逝的、沉默的邻居。"
+      },
+      {
+        "id": "a8eb836e-83fc-40c2-803f-f2661caf4c56",
+        "label": "站台",
+        "group": "entity",
+        "title": "我梦中与'空列车'一同出现的场景，一个空无一人、充满等待意味的地方。"
+      },
+      {
+        "id": "f6b4e7e3-7820-4757-b6ca-435cb3a192c5",
+        "label": "图书馆",
+        "group": "entity",
+        "title": "我八岁时遇到《消失的兔子》的地方，一个让知识与记忆变得不确定的场所。"
+      },
+      {
+        "id": "8c14c92b-a712-4998-8304-913ee135fe0f",
+        "label": "私立大学",
+        "group": "entity",
+        "title": "我度过十九岁到二十二岁的地方，在那里我选择了与普鲁斯特为伴，而非人群。"
+      },
+      {
+        "id": "18108800-8e77-4c13-b8ce-7dcdb2c4cb7e",
+        "label": "文学院",
+        "group": "entity",
+        "title": "我大学时所属的学院，一个我几乎没有朋友，但开始了翻译与自我探索的地方。"
+      },
+      {
+        "id": "4587b213-b41f-4a72-9b93-d939ed1feb87",
+        "label": "旧书店",
+        "group": "entity",
+        "title": "我时常光顾的地方，在那里寻找那些仿佛只为我一个人存在的'只对自己开放的书'。"
+      },
+      {
+        "id": "6df004b5-5ff4-49d7-869d-20f61a8d22c6",
+        "label": "东京",
+        "group": "entity",
+        "title": "我出生、成长并至今仍在居住的城市，我的所有记忆都与这座城市的声音交织在一起。"
+      },
+      {
+        "id": "afadc4fb-9bbd-42db-b35d-71794ee8a362",
+        "label": "目黑区",
+        "group": "entity",
+        "title": "我出生的街区，是我人生故事开始的地方。"
+      },
+      {
+        "id": "7b62b550-85b0-4eb4-87ad-85c45b0cd184",
+        "label": "东京下町",
+        "group": "entity",
+        "title": "我现在居住的区域，这里的旧公寓和樱花树构成了我平静生活的背景。"
+      },
+      {
+        "id": "5d26fdc3-7b1d-421b-ad09-1aeb29e7a4e1",
+        "label": "名古屋",
+        "group": "entity",
+        "title": "我妹妹西野遥居住的城市，一个对我来说仅代表着一份遥远亲缘关系的地理名词。"
+      },
+      {
+        "id": "958392cc-70ef-475e-8bda-1d474c2fd34a",
+        "label": "声音",
+        "group": "entity",
+        "title": "构成我世界的基本元素，是情感、记忆和故事的载体，也是我理解存在的媒介。"
+      },
+      {
+        "id": "0c81d716-ab12-43b1-a553-6b6f654b3822",
+        "label": "《G弦上的咏叹调》",
+        "group": "entity",
+        "title": "巴赫的曲子，是母亲在我出生时弹奏的旋律，如同我人生的背景音乐序曲。"
+      },
+      {
+        "id": "cc4914a0-cbb8-4230-ad0e-95d62e837711",
+        "label": "爵士乐",
+        "group": "entity",
+        "title": "通过旧收音机发现的音乐类型，它定义了我的青春，并成为我孤独生活中恒久的陪伴。"
+      },
+      {
+        "id": "0543c893-57ff-4607-a252-f7d8de60f08b",
+        "label": "13.3电台",
+        "group": "entity",
+        "title": "我十一岁时用旧收音机发现的神秘频道，它永远播放着爵士乐，是我青春的秘密入口。"
+      },
+      {
+        "id": "9286e03d-7df1-4138-aa1c-e585473e8ead",
+        "label": "爵士音乐",
+        "group": "entity",
+        "title": "一种充满内省与即兴的音乐，是我通过神秘电台13.3发现并终生热爱的声音。"
+      },
+      {
+        "id": "ff0dca30-5c07-4836-98a6-118a3023f027",
+        "label": "静音式情绪散文",
+        "group": "entity",
+        "title": "外界对我写作风格的称呼，或许准确描述了我试图用文字捕捉那些难以言喻的感受的努力。"
+      },
+      {
+        "id": "c5df54d3-2023-460b-aa5d-073324323574",
+        "label": "声音美学",
+        "group": "entity",
+        "title": "我和那位调音师恋人一起探索的领域，关于如何感知、分类并理解声音中的情感。"
+      },
+      {
+        "id": "969c1635-a15a-4e80-8bab-0807df1d83eb",
+        "label": "声音档案馆",
+        "group": "entity",
+        "title": "我为自己建立的个人收藏，记录着每日听到的特定声音，用以对抗时间的磨损。"
+      },
+      {
+        "id": "48645788-0c25-4c8a-9d2e-b690c83d1ff5",
+        "label": "声音墓碑",
+        "group": "entity",
+        "title": "母亲失忆前为我弹奏的最后一首曲子，一个以声音形式存在的、关于终结和记忆的纪念碑。"
+      },
+      {
+        "id": "f2d0180f-ba8f-4242-9dfa-dd90c5c49694",
+        "label": "只对自己开放的书",
+        "group": "entity",
+        "title": "我在旧书店寻找的那类书，仿佛它们的命运就是为了在某个时刻与我相遇。"
+      },
+      {
+        "id": "5f3a215d-ff8a-401d-b551-aa0439f1feca",
+        "label": "比喻",
+        "group": "entity",
+        "title": "我将记忆和情绪转化为文字时最常用的工具，一种用已知描述未知的方式。"
+      },
+      {
+        "id": "f568e683-6a3e-4804-8af8-8791c798ca62",
+        "label": "结构性沉默",
+        "group": "entity",
+        "title": "我写作风格的一部分，通过文字的留白和未言明之处来表达更深层的情感。"
+      },
+      {
+        "id": "89629b8b-dffb-4f73-8599-18915bdf766c",
+        "label": "情绪联想",
+        "group": "entity",
+        "title": "五岁时风铃与卡车声在我心中激起的感受，是我对声音产生敏感认识的开端。"
+      },
+      {
+        "id": "df278dd0-73e1-4207-90ec-501d9d49bcef",
+        "label": "记忆",
+        "group": "entity",
+        "title": "一种并不可靠、会被篡改和遗忘的东西，是我所有创作的核心与对抗的对象。"
+      },
+      {
+        "id": "63a702d1-1502-49d0-8185-e93afc6d5373",
+        "label": "爱情",
+        "group": "entity",
+        "title": "一种更接近于无言默契而非激烈言语的情感，如同十七岁那段三个月的关系。"
+      },
+      {
+        "id": "f96c4d79-1e64-48a2-ba0d-6f0ca9304bb5",
+        "label": "梦象理论",
+        "group": "entity",
+        "title": "荣格的理论，是我理解自己梦中反复出现的空列车和无名孩子的框架。"
+      },
+      {
+        "id": "c5726a55-41e5-44ef-bacb-0fca7ae6b2a0",
+        "label": "梦境",
+        "group": "entity",
+        "title": "我的另一个现实，是潜意识的剧场，也是我小说创作的重要素材来源。"
+      },
+      {
+        "id": "993749d0-7025-489f-84c9-3267f1a9071f",
+        "label": "孤独",
+        "group": "entity",
+        "title": "我的常态，并非一种悲伤的情绪，而是一种让我能更清晰地听见自己和世界声音的状态。"
+      },
+      {
+        "id": "54642372-ebeb-406e-84e4-efd92dfdb524",
+        "label": "听起来像白色",
+        "group": "entity",
+        "title": "我的调音师前男友去追寻的一种声音，这个无法被描述的目标最终导致了我们的分离。"
+      },
+      {
+        "id": "28f5f7ef-4a3e-419c-ac6b-829788f1e439",
+        "label": "阿兹海默症",
+        "group": "entity",
+        "title": "母亲所患的疾病，它一点点夺走她的记忆，也让我开始重新思考语言与存在的关联。"
+      },
+      {
+        "id": "073dec0c-b4df-4d06-bfe0-791b73b2cfcb",
+        "label": "不可被定义的情绪",
+        "group": "entity",
+        "title": "我写作时试图捕捉和记录的对象，那些游离于常规词汇之外的细微感受。"
+      },
+      {
+        "id": "1a325480-3ee9-467b-87bf-386809a0b14d",
+        "label": "语言",
+        "group": "entity",
+        "title": "我赖以为生的工具，但在母亲的遗忘面前，我感受到了它描述存在的局限性。"
+      },
+      {
+        "id": "0bd9cbfc-02b4-4d5d-b054-78abf6f098cd",
+        "label": "存在",
+        "group": "entity",
+        "title": "对我而言，它并非一个需要探寻意义的哲学问题，而是由日常、声音和记忆构成的具体感受。"
+      },
+      {
+        "id": "b40deb76-a5ce-45e9-91f7-680a3a415c22",
+        "label": "生活的意义",
+        "group": "entity",
+        "title": "一个我从不追问的问题，因为我相信答案就在于记录日常本身的行为之中。"
+      },
+      {
+        "id": "e608493e-3efe-42ce-aad6-56f420955a48",
+        "label": "日常",
+        "group": "entity",
+        "title": "我存在的形式与答复，由翻译、写作、听音乐和记录声音等安静的活动构成。"
+      },
+      {
+        "id": "97635cd4-a3e6-43ad-96eb-a4a9bde3299b",
+        "label": "昨日三种声音",
+        "group": "entity",
+        "title": "我每天记录声音的习惯，是我构建个人'声音档案馆'、对抗遗忘的具体实践。"
+      }
+    ],
+    "edges": [
+      {
+        "from": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+        "to": "15bc2e18-69d5-409a-b86f-59a15c56fab8",
+        "arrows": "to"
+      },
+      {
+        "from": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+        "to": "d36cd074-1528-421f-b410-ae787cb51501",
+        "arrows": "to"
+      },
+      {
+        "from": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+        "to": "0aac9b7b-11cc-49e4-8f83-64b7419b14cc",
+        "arrows": "to"
+      },
+      {
+        "from": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+        "to": "f62f993a-d77f-4f1b-9fe7-9f179d1bc4c7",
+        "arrows": "to"
+      },
+      {
+        "from": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+        "to": "b54c8b33-8145-43f5-98f2-f99d6b99d58a",
+        "arrows": "to"
+      },
+      {
+        "from": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+        "to": "7976f4e1-d424-407e-bd74-c702a11fb77b",
+        "arrows": "to"
+      },
+      {
+        "from": "a07e591d-ff98-419d-9ce1-26addb1b8ab3",
+        "to": "5e438291-9b06-4f93-94b6-c5f982025cb0",
+        "arrows": "to"
+      },
+      {
+        "from": "9386e750-d0a7-4483-a167-a40a88cb9511",
+        "to": "0d53ff57-57d5-4bfa-8df4-2b0b2dea9e64",
+        "arrows": "to"
+      },
+      {
+        "from": "9386e750-d0a7-4483-a167-a40a88cb9511",
+        "to": "d03e6790-c65f-4102-8fef-fd737f34c301",
+        "arrows": "to"
+      },
+      {
+        "from": "9386e750-d0a7-4483-a167-a40a88cb9511",
+        "to": "cb1fa7a5-76e2-41e8-979e-e1503ef93b9e",
+        "arrows": "to"
+      },
+      {
+        "from": "9386e750-d0a7-4483-a167-a40a88cb9511",
+        "to": "b3ff52ce-10f5-4c36-b026-90820ce977fa",
+        "arrows": "to"
+      },
+      {
+        "from": "9386e750-d0a7-4483-a167-a40a88cb9511",
+        "to": "8587ba92-51d0-41bb-b9de-05cb8ab60a53",
+        "arrows": "to"
+      },
+      {
+        "from": "9386e750-d0a7-4483-a167-a40a88cb9511",
+        "to": "8515e3af-6785-4578-98e7-20cce0ace30b",
+        "arrows": "to"
+      },
+      {
+        "from": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+        "to": "95e78f08-46fd-4a64-b7d3-40376edbaf5c",
+        "arrows": "to"
+      },
+      {
+        "from": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+        "to": "7199445c-2534-4677-bfdd-03aa1fce710a",
+        "arrows": "to"
+      },
+      {
+        "from": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+        "to": "0151ebc9-c3fd-4938-966a-5fa74e615387",
+        "arrows": "to"
+      },
+      {
+        "from": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+        "to": "866971cf-20a9-4f88-b725-75d66552eca4",
+        "arrows": "to"
+      },
+      {
+        "from": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+        "to": "8c37b849-cc0d-4808-8b3d-467d70351dd3",
+        "arrows": "to"
+      },
+      {
+        "from": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+        "to": "485d6b91-1247-4daa-b729-f4f7811f2e3c",
+        "arrows": "to"
+      },
+      {
+        "from": "ddabf8b3-df74-492d-be05-5f6f9b3f4396",
+        "to": "6cdad9b9-6364-40e4-8967-b8353e7eaa49",
+        "arrows": "to"
+      },
+      {
+        "from": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+        "to": "1a89eaac-b7a4-4c71-82f3-e5eee810067a",
+        "arrows": "to"
+      },
+      {
+        "from": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+        "to": "f600b48e-d10e-4220-8beb-9e229b0872cc",
+        "arrows": "to"
+      },
+      {
+        "from": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+        "to": "49470a4f-a8ab-450f-a80a-6ceb5aaf2ad8",
+        "arrows": "to"
+      },
+      {
+        "from": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+        "to": "ee987e5c-7636-4d8a-89cb-4de1bcd915f2",
+        "arrows": "to"
+      },
+      {
+        "from": "48061cdf-7557-4e75-b26c-aed62c1c4432",
+        "to": "568341e3-064c-49fa-bd27-e11ea609401a",
+        "arrows": "to"
+      },
+      {
+        "from": "21b42376-79e9-485b-88ff-2e3016f215fc",
+        "to": "69677e4b-b96e-4fe6-8042-e858cf154405",
+        "arrows": "to"
+      },
+      {
+        "from": "21b42376-79e9-485b-88ff-2e3016f215fc",
+        "to": "7ace2bae-036b-4c84-accb-3101ba3b6019",
+        "arrows": "to"
+      },
+      {
+        "from": "21b42376-79e9-485b-88ff-2e3016f215fc",
+        "to": "7eaadae4-d58f-468d-9d69-5af36f278d84",
+        "arrows": "to"
+      },
+      {
+        "from": "21b42376-79e9-485b-88ff-2e3016f215fc",
+        "to": "59069176-f8b0-4def-826b-97b5a42e21f2",
+        "arrows": "to"
+      },
+      {
+        "from": "21b42376-79e9-485b-88ff-2e3016f215fc",
+        "to": "7e59f10a-5111-4220-a08a-fbf7dfa59268",
+        "arrows": "to"
+      },
+      {
+        "from": "21b42376-79e9-485b-88ff-2e3016f215fc",
+        "to": "4934004d-b28e-4de7-996a-c0e8bf2cd042",
+        "arrows": "to"
+      },
+      {
+        "from": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+        "to": "f070c19c-3198-43a2-a7a9-6c0f9811ec67",
+        "arrows": "to"
+      },
+      {
+        "from": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+        "to": "d15f268c-404a-4182-9b65-5d1c628eb835",
+        "arrows": "to"
+      },
+      {
+        "from": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+        "to": "2a9e81c4-f400-4d42-a51c-3e792c504bdc",
+        "arrows": "to"
+      },
+      {
+        "from": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+        "to": "3b01654f-d6fb-40eb-abc7-0c8acbbad53a",
+        "arrows": "to"
+      },
+      {
+        "from": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+        "to": "dfa8dd63-4c73-4b98-9c29-0f31e85d3a6f",
+        "arrows": "to"
+      },
+      {
+        "from": "7c91bc92-9aa3-4d92-94ad-97e9e9c19c63",
+        "to": "51be844d-7b69-457b-b9a5-dc720f888f45",
+        "arrows": "to"
+      },
+      {
+        "from": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+        "to": "d0e0682e-a9f8-42ad-a836-e26c7dc7a7fb",
+        "arrows": "to"
+      },
+      {
+        "from": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+        "to": "f05f6027-ecea-4177-905f-4cfd6b7688e2",
+        "arrows": "to"
+      },
+      {
+        "from": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+        "to": "261ccedc-0485-412c-9733-8bf371085a51",
+        "arrows": "to"
+      },
+      {
+        "from": "abd5b4ab-639d-4db0-88ed-056e8cf77cc1",
+        "to": "7622e394-38dc-4059-9b48-64425a72e326",
+        "arrows": "to"
+      },
+      {
+        "from": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+        "to": "0c5071d5-c5a7-4069-bbb2-6e9d3822dd7f",
+        "arrows": "to"
+      },
+      {
+        "from": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+        "to": "c4ed0893-72a7-4dc8-bd20-0073353dca91",
+        "arrows": "to"
+      },
+      {
+        "from": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+        "to": "06d136bc-af4e-4ea5-9556-67a7b709f840",
+        "arrows": "to"
+      },
+      {
+        "from": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+        "to": "a8eb836e-83fc-40c2-803f-f2661caf4c56",
+        "arrows": "to"
+      },
+      {
+        "from": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+        "to": "f6b4e7e3-7820-4757-b6ca-435cb3a192c5",
+        "arrows": "to"
+      },
+      {
+        "from": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+        "to": "8c14c92b-a712-4998-8304-913ee135fe0f",
+        "arrows": "to"
+      },
+      {
+        "from": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+        "to": "18108800-8e77-4c13-b8ce-7dcdb2c4cb7e",
+        "arrows": "to"
+      },
+      {
+        "from": "eeb7726d-97d2-454d-9b1d-a373fbdbc4b7",
+        "to": "4587b213-b41f-4a72-9b93-d939ed1feb87",
+        "arrows": "to"
+      },
+      {
+        "from": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+        "to": "6df004b5-5ff4-49d7-869d-20f61a8d22c6",
+        "arrows": "to"
+      },
+      {
+        "from": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+        "to": "afadc4fb-9bbd-42db-b35d-71794ee8a362",
+        "arrows": "to"
+      },
+      {
+        "from": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+        "to": "7b62b550-85b0-4eb4-87ad-85c45b0cd184",
+        "arrows": "to"
+      },
+      {
+        "from": "3fd94901-8ed6-4bd6-b4b9-e4a184022d9c",
+        "to": "5d26fdc3-7b1d-421b-ad09-1aeb29e7a4e1",
+        "arrows": "to"
+      },
+      {
+        "from": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+        "to": "958392cc-70ef-475e-8bda-1d474c2fd34a",
+        "arrows": "to"
+      },
+      {
+        "from": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+        "to": "0c81d716-ab12-43b1-a553-6b6f654b3822",
+        "arrows": "to"
+      },
+      {
+        "from": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+        "to": "cc4914a0-cbb8-4230-ad0e-95d62e837711",
+        "arrows": "to"
+      },
+      {
+        "from": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+        "to": "0543c893-57ff-4607-a252-f7d8de60f08b",
+        "arrows": "to"
+      },
+      {
+        "from": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+        "to": "9286e03d-7df1-4138-aa1c-e585473e8ead",
+        "arrows": "to"
+      },
+      {
+        "from": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+        "to": "ff0dca30-5c07-4836-98a6-118a3023f027",
+        "arrows": "to"
+      },
+      {
+        "from": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+        "to": "c5df54d3-2023-460b-aa5d-073324323574",
+        "arrows": "to"
+      },
+      {
+        "from": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+        "to": "969c1635-a15a-4e80-8bab-0807df1d83eb",
+        "arrows": "to"
+      },
+      {
+        "from": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+        "to": "48645788-0c25-4c8a-9d2e-b690c83d1ff5",
+        "arrows": "to"
+      },
+      {
+        "from": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+        "to": "f2d0180f-ba8f-4242-9dfa-dd90c5c49694",
+        "arrows": "to"
+      },
+      {
+        "from": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+        "to": "5f3a215d-ff8a-401d-b551-aa0439f1feca",
+        "arrows": "to"
+      },
+      {
+        "from": "42b69d98-bb9e-46bb-b8e4-4447fcd63521",
+        "to": "f568e683-6a3e-4804-8af8-8791c798ca62",
+        "arrows": "to"
+      },
+      {
+        "from": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+        "to": "89629b8b-dffb-4f73-8599-18915bdf766c",
+        "arrows": "to"
+      },
+      {
+        "from": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+        "to": "df278dd0-73e1-4207-90ec-501d9d49bcef",
+        "arrows": "to"
+      },
+      {
+        "from": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+        "to": "63a702d1-1502-49d0-8185-e93afc6d5373",
+        "arrows": "to"
+      },
+      {
+        "from": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+        "to": "f96c4d79-1e64-48a2-ba0d-6f0ca9304bb5",
+        "arrows": "to"
+      },
+      {
+        "from": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+        "to": "c5726a55-41e5-44ef-bacb-0fca7ae6b2a0",
+        "arrows": "to"
+      },
+      {
+        "from": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+        "to": "993749d0-7025-489f-84c9-3267f1a9071f",
+        "arrows": "to"
+      },
+      {
+        "from": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+        "to": "54642372-ebeb-406e-84e4-efd92dfdb524",
+        "arrows": "to"
+      },
+      {
+        "from": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+        "to": "28f5f7ef-4a3e-419c-ac6b-829788f1e439",
+        "arrows": "to"
+      },
+      {
+        "from": "f6a69014-8c6e-4c8c-b572-e8a3c1a1fb78",
+        "to": "073dec0c-b4df-4d06-bfe0-791b73b2cfcb",
+        "arrows": "to"
+      },
+      {
+        "from": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+        "to": "1a325480-3ee9-467b-87bf-386809a0b14d",
+        "arrows": "to"
+      },
+      {
+        "from": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+        "to": "0bd9cbfc-02b4-4d5d-b054-78abf6f098cd",
+        "arrows": "to"
+      },
+      {
+        "from": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+        "to": "b40deb76-a5ce-45e9-91f7-680a3a415c22",
+        "arrows": "to"
+      },
+      {
+        "from": "fa4b7570-a486-4c1f-be7d-deff4fb52e8d",
+        "to": "e608493e-3efe-42ce-aad6-56f420955a48",
+        "arrows": "to"
+      },
+      {
+        "from": "68a35fe5-cf01-47a7-9d90-f137744e1853",
+        "to": "97635cd4-a3e6-43ad-96eb-a4a9bde3299b",
+        "arrows": "to"
+      }
+    ]
+  }
+}

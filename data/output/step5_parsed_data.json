@@ -1,0 +1,46 @@
+{
+  "node_mapping": {
+    "entries": 5
+  },
+  "edges_saved": 12,
+  "user_id": "1cea5db3-0b1f-4f3d-97c9-10fc9763a051",
+  "sql_connected": true,
+  "timeline": [
+    {
+      "timestamp": "2025-06-22 16:34:03,115",
+      "event": "Step 5 Started"
+    },
+    {
+      "timestamp": "2025-06-22 16:34:03,115",
+      "event": "Node Mapping Created",
+      "details": "5 entries"
+    },
+    {
+      "timestamp": "2025-06-22 16:34:03,145",
+      "event": "SQL Connection Initialized"
+    },
+    {
+      "timestamp": "2025-06-22 16:34:03,145",
+      "event": "Save Edges Started",
+      "details": "User: 1cea5db3-0b1f-4f3d-97c9-10fc9763a051"
+    },
+    {
+      "timestamp": "2025-06-22 16:34:03,154",
+      "event": "Edges Saved",
+      "details": "12 edges saved"
+    },
+    {
+      "timestamp": "2025-06-22 16:34:03,154",
+      "event": "Edges Saved",
+      "details": "12 edges saved"
+    },
+    {
+      "timestamp": "2025-06-22 16:34:03,154",
+      "event": "Step 5 Completed"
+    },
+    {
+      "timestamp": "2025-06-22 16:34:03,154",
+      "event": "Pipeline Completed"
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+[
+    {
+        "source": "分手",
+        "target": "失落",
+        "label": "cause",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "source": "分手",
+        "target": "空虚",
+        "label": "cause",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "source": "忽视女友感受",
+        "target": "愧疚",
+        "label": "cause",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "source": "写信",
+        "target": "女友",
+        "label": "involve",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "source": "情绪分析",
+        "target": "情绪波动图",
+        "label": "use",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "source": "情绪波动图",
+        "target": "反思",
+        "label": "support",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "source": "反思",
+        "target": "改变计划",
+        "label": "support",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "source": "改变计划",
+        "target": "未来投入计划",
+        "label": "part_of",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "source": "担忧",
+        "target": "女友",
+        "label": "involve",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "source": "情绪波动图",
+        "target": "统计指标",
+        "label": "use",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "source": "统计指标",
+        "target": "预测情绪恢复时间",
+        "label": "use",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "source": "预测情绪恢复时间",
+        "target": "情绪恢复曲线",
+        "label": "support",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "source": "关键触发事件",
+        "target": "难受",
+        "label": "cause",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "source": "逐渐走出阴影",
+        "target": "心理状态",
+        "label": "reflect",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "source": "难受",
+        "target": "心理状态",
+        "label": "reflect",
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "source": "图表依赖",
+        "target": "自由度",
+        "label": "oppose",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "时间管理工具",
+        "target": "工作效率优化",
+        "label": "use",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "时间管理工具模板",
+        "target": "时间管理工具",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "番茄钟",
+        "target": "时间管理工具",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "工作效率提醒系统",
+        "target": "工作效率优化",
+        "label": "use",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "投资走势关注",
+        "target": "AAPL",
+        "label": "involve",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "投资走势关注",
+        "target": "TSLA",
+        "label": "involve",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "成交量分析",
+        "target": "投资走势关注",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "回撤风险",
+        "target": "最大回撤计算",
+        "label": "cause",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "基本面分析探索",
+        "target": "基本面分析学习",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "估值方法学习",
+        "target": "基本面分析学习",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "博客分析提纲",
+        "target": "基本面分析探索",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "P/E",
+        "target": "估值方法学习",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "PEG",
+        "target": "估值方法学习",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "雷达图绘制",
+        "target": "博客分析提纲",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "综合仪表盘设计",
+        "target": "情绪整合",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "综合仪表盘设计",
+        "target": "工作效率优化",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "综合仪表盘设计",
+        "target": "投资走势关注",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "情绪评分",
+        "target": "综合仪表盘设计",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "番茄钟完成次数",
+        "target": "综合仪表盘设计",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "股票收益率",
+        "target": "综合仪表盘设计",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "每日互动次数",
+        "target": "综合仪表盘设计",
+        "label": "part_of",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "担忧",
+        "target": "图表依赖",
+        "label": "reflect",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "犹豫",
+        "target": "图表依赖",
+        "label": "reflect",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "专注",
+        "target": "工作效率优化",
+        "label": "reflect",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "好奇",
+        "target": "投资走势关注",
+        "label": "reflect",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "满意",
+        "target": "综合仪表盘设计",
+        "label": "reflect",
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "source": "构建个人状态图",
+        "target": "设计schema",
+        "label": "support",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "Neo4j",
+        "target": "构建个人状态图",
+        "label": "use",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "FastRP",
+        "target": "节点embedding",
+        "label": "use",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "GraphSAGE",
+        "target": "节点embedding",
+        "label": "use",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "Cypher",
+        "target": "节点embedding",
+        "label": "use",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "GDS",
+        "target": "节点embedding",
+        "label": "use",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "节点embedding",
+        "target": "相似性检索",
+        "label": "support",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "调试embedding质量",
+        "target": "节点embedding",
+        "label": "reflect",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "可视化方法",
+        "target": "调试embedding质量",
+        "label": "use",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "Cypher查询",
+        "target": "相似性检索",
+        "label": "use",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "标记节点",
+        "target": "HighVariance",
+        "label": "support",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "波动值大于1.5",
+        "target": "HighVariance",
+        "label": "cause",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "社群检测",
+        "target": "相似性检索",
+        "label": "support",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "社群检测",
+        "target": "社区数量统计的Cypher脚本",
+        "label": "use",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "关系预测",
+        "target": "构建个人状态图",
+        "label": "support",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "完整投影到执行pipeline的Cypher流程",
+        "target": "关系预测",
+        "label": "use",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "增加weather_score属性",
+        "target": "构建个人状态图",
+        "label": "support",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "关系类型统一",
+        "target": "节点embedding",
+        "label": "support",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "HashGNN",
+        "target": "节点embedding",
+        "label": "use",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "可视化前端工具栈",
+        "target": "构建个人状态图",
+        "label": "support",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "Python client示例",
+        "target": "聚类分析",
+        "label": "use",
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "source": "Graph ML项目案例",
+        "target": "构建个人状态图",
+        "label": "support",
+        "source_file": "chat_simu_3.json"
+    }
+]

@@ -1,0 +1,82 @@
+[
+    {
+        "schemas": [
+            {
+                "schema": "Emotional Recovery Process"
+            },
+            {
+                "schema": "Interpersonal Communication Strategies"
+            },
+            {
+                "schema": "Self-Reflection and Analysis"
+            },
+            {
+                "schema": "Behavioral Change Planning"
+            },
+            {
+                "schema": "Event Logging and Tracking"
+            }
+        ],
+        "source_file": "chat_simu_1.json"
+    },
+    {
+        "schemas": [
+            {
+                "schema": "Dependency on Tools"
+            },
+            {
+                "schema": "Time Management Strategies"
+            },
+            {
+                "schema": "Efficiency Analysis"
+            },
+            {
+                "schema": "Investment Analysis"
+            },
+            {
+                "schema": "Data Visualization Techniques"
+            }
+        ],
+        "source_file": "chat_simu_2.json"
+    },
+    {
+        "schemas": [
+            {
+                "schema": "Data Visualization Techniques"
+            },
+            {
+                "schema": "Graph Embedding Methods"
+            },
+            {
+                "schema": "Community Detection Strategies"
+            },
+            {
+                "schema": "Link Prediction Approaches"
+            },
+            {
+                "schema": "Data Integration and Analysis"
+            }
+        ],
+        "source_file": "chat_simu_3.json"
+    },
+    {
+        "schemas": [
+            {
+                "schema": "Emotional Connection"
+            },
+            {
+                "schema": "Dependency and Trust"
+            },
+            {
+                "schema": "Imagined Relationships"
+            },
+            {
+                "schema": "Loneliness and Sensitivity"
+            },
+            {
+                "schema": "Memory and Impact"
+            }
+        ],
+        "source_file": "chat_simu_4.json"
+    }
+]

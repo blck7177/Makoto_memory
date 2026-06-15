@@ -1,0 +1,505 @@
+{
+  "entity_payloads": {
+    "韩立": {
+      "id": "18e28c1c-2ebd-4167-9923-db57936b90ab",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "韩立",
+        "entity_type": "Person",
+        "perception": [],
+        "frequency": 4,
+        "first_mention": "2025-09-16T03:39:17.581270",
+        "last_mention": "2025-09-16T03:39:17.581270",
+        "created_at": "2025-09-16T03:39:17.581284",
+        "updated_at": "2025-09-16T03:39:17.581286"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "关键阶段": {
+      "id": "e59bb756-d304-4495-a68d-fcff1779bdb5",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "关键阶段",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:18.017254",
+        "last_mention": "2025-09-16T03:39:18.017254",
+        "created_at": "2025-09-16T03:39:18.017270",
+        "updated_at": "2025-09-16T03:39:18.017273"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "Makoto": {
+      "id": "6e88850a-83b7-459b-8613-b3b0691d553b",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "Makoto",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 2,
+        "first_mention": "2025-09-16T03:39:18.446421",
+        "last_mention": "2025-09-16T03:39:18.446421",
+        "created_at": "2025-09-16T03:39:18.446432",
+        "updated_at": "2025-09-16T03:39:18.446433"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "英雄": {
+      "id": "1cd6971f-dbcc-41ef-9e97-4cf693242759",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "英雄",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 3,
+        "first_mention": "2025-09-16T03:39:18.872849",
+        "last_mention": "2025-09-16T03:39:18.872849",
+        "created_at": "2025-09-16T03:39:18.872864",
+        "updated_at": "2025-09-16T03:39:18.872867"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "电视剧": {
+      "id": "d3e27953-2467-404e-b09e-eeceff8d0e4a",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "电视剧",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 2,
+        "first_mention": "2025-09-16T03:39:19.297656",
+        "last_mention": "2025-09-16T03:39:19.297656",
+        "created_at": "2025-09-16T03:39:19.297672",
+        "updated_at": "2025-09-16T03:39:19.297674"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "修仙世界": {
+      "id": "26366b7c-9f7b-4b0e-9b97-8fd6a2f2a081",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "修仙世界",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:19.726821",
+        "last_mention": "2025-09-16T03:39:19.726821",
+        "created_at": "2025-09-16T03:39:19.726839",
+        "updated_at": "2025-09-16T03:39:19.726841"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "记忆能力": {
+      "id": "29046f58-c365-4840-8c60-9217b75c9c8c",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "记忆能力",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:20.153958",
+        "last_mention": "2025-09-16T03:39:20.153958",
+        "created_at": "2025-09-16T03:39:20.153978",
+        "updated_at": "2025-09-16T03:39:20.153981"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "特效": {
+      "id": "3ccd9882-01be-4e9b-87a6-b701a37dbf1b",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "特效",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:20.582995",
+        "last_mention": "2025-09-16T03:39:20.582995",
+        "created_at": "2025-09-16T03:39:20.583011",
+        "updated_at": "2025-09-16T03:39:20.583012"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "漫威电影": {
+      "id": "b2f5642a-5ceb-4d18-95fc-75d99ba74236",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "漫威电影",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 2,
+        "first_mention": "2025-09-16T03:39:21.014868",
+        "last_mention": "2025-09-16T03:39:21.014868",
+        "created_at": "2025-09-16T03:39:21.014885",
+        "updated_at": "2025-09-16T03:39:21.014887"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "飞剑": {
+      "id": "80b945c0-0dce-4036-af0b-2c3cc6ae1410",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "飞剑",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:21.438340",
+        "last_mention": "2025-09-16T03:39:21.438340",
+        "created_at": "2025-09-16T03:39:21.438351",
+        "updated_at": "2025-09-16T03:39:21.438352"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "主观人格": {
+      "id": "ba43b449-5a26-456c-b8fb-d2f8ffeff288",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "主观人格",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:21.865427",
+        "last_mention": "2025-09-16T03:39:21.865427",
+        "created_at": "2025-09-16T03:39:21.865439",
+        "updated_at": "2025-09-16T03:39:21.865440"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "市场产品": {
+      "id": "c93b852e-a924-456e-aa71-4ecb97664df4",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "市场产品",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:22.296522",
+        "last_mention": "2025-09-16T03:39:22.296522",
+        "created_at": "2025-09-16T03:39:22.296540",
+        "updated_at": "2025-09-16T03:39:22.296543"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "凡人修仙传": {
+      "id": "74650e59-ceff-4b4b-8377-91c9205fc3a9",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "凡人修仙传",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 4,
+        "first_mention": "2025-09-16T03:39:22.727235",
+        "last_mention": "2025-09-16T03:39:22.727235",
+        "created_at": "2025-09-16T03:39:22.727247",
+        "updated_at": "2025-09-16T03:39:22.727249"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "漫威系列电影": {
+      "id": "47ca5776-ffef-473c-a186-2896855aaa5e",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "漫威系列电影",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:23.160105",
+        "last_mention": "2025-09-16T03:39:23.160105",
+        "created_at": "2025-09-16T03:39:23.160122",
+        "updated_at": "2025-09-16T03:39:23.160124"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "Makoto项目": {
+      "id": "fcd502e9-3969-4f36-b219-375b480e544d",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "Makoto项目",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 2,
+        "first_mention": "2025-09-16T03:39:23.609258",
+        "last_mention": "2025-09-16T03:39:23.609258",
+        "created_at": "2025-09-16T03:39:23.609272",
+        "updated_at": "2025-09-16T03:39:23.609274"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "国产动漫": {
+      "id": "2e4121e3-24ea-49f6-861f-46f1db8710be",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "国产动漫",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:24.037884",
+        "last_mention": "2025-09-16T03:39:24.037884",
+        "created_at": "2025-09-16T03:39:24.037896",
+        "updated_at": "2025-09-16T03:39:24.037898"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "智能聊天机器人": {
+      "id": "04d6d891-e421-48ec-834f-2cb592583d9a",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "智能聊天机器人",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:24.464271",
+        "last_mention": "2025-09-16T03:39:24.464271",
+        "created_at": "2025-09-16T03:39:24.464287",
+        "updated_at": "2025-09-16T03:39:24.464288"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "部署准备": {
+      "id": "78e32f66-561d-4a0a-9f0b-1823e9195b85",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "部署准备",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:24.897697",
+        "last_mention": "2025-09-16T03:39:24.897697",
+        "created_at": "2025-09-16T03:39:24.897713",
+        "updated_at": "2025-09-16T03:39:24.897715"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "复仇者联盟4：终局之战": {
+      "id": "0e1e3f83-6f0a-4957-bae0-039d63f118f1",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "复仇者联盟4：终局之战",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:25.329703",
+        "last_mention": "2025-09-16T03:39:25.329703",
+        "created_at": "2025-09-16T03:39:25.329724",
+        "updated_at": "2025-09-16T03:39:25.329726"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "细节微调": {
+      "id": "761b7670-67ba-4dc7-8c33-e2f277c48bb8",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "细节微调",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:25.761397",
+        "last_mention": "2025-09-16T03:39:25.761397",
+        "created_at": "2025-09-16T03:39:25.761433",
+        "updated_at": "2025-09-16T03:39:25.761435"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "工作量": {
+      "id": "4d4b68fe-bbd3-4aca-8675-b4bfe070eda8",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "工作量",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:26.194984",
+        "last_mention": "2025-09-16T03:39:26.194984",
+        "created_at": "2025-09-16T03:39:26.194995",
+        "updated_at": "2025-09-16T03:39:26.194996"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "行事风格": {
+      "id": "87352ce8-ed54-4721-9030-2158b5db2d8e",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "行事风格",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:26.620445",
+        "last_mention": "2025-09-16T03:39:26.620445",
+        "created_at": "2025-09-16T03:39:26.620457",
+        "updated_at": "2025-09-16T03:39:26.620458"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "小说原著": {
+      "id": "2d25e960-ca97-4d0a-bd14-4cff39c0ad3d",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "小说原著",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:27.047176",
+        "last_mention": "2025-09-16T03:39:27.047176",
+        "created_at": "2025-09-16T03:39:27.047192",
+        "updated_at": "2025-09-16T03:39:27.047194"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "轻松话题": {
+      "id": "ccc21f17-a906-4f40-b537-11be3ea83310",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "轻松话题",
+        "entity_type": "Concept",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:27.479740",
+        "last_mention": "2025-09-16T03:39:27.479740",
+        "created_at": "2025-09-16T03:39:27.479757",
+        "updated_at": "2025-09-16T03:39:27.479759"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "LLM": {
+      "id": "fbaa7a3c-4c17-4ae8-8f2a-7fdc029f2354",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "LLM",
+        "entity_type": "Tool",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:27.911848",
+        "last_mention": "2025-09-16T03:39:27.911848",
+        "created_at": "2025-09-16T03:39:27.911867",
+        "updated_at": "2025-09-16T03:39:27.911869"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "server": {
+      "id": "da5e5cb3-f21a-48a6-af90-1fe725afb172",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "server",
+        "entity_type": "Tool",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:28.354508",
+        "last_mention": "2025-09-16T03:39:28.354508",
+        "created_at": "2025-09-16T03:39:28.354523",
+        "updated_at": "2025-09-16T03:39:28.354525"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "broker": {
+      "id": "440c5b26-f442-438c-ad86-c852d49e7e5e",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "broker",
+        "entity_type": "Tool",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:28.784758",
+        "last_mention": "2025-09-16T03:39:28.784758",
+        "created_at": "2025-09-16T03:39:28.784770",
+        "updated_at": "2025-09-16T03:39:28.784771"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "agent": {
+      "id": "bd46db3e-233c-443e-a471-c211bca4e8ec",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "agent",
+        "entity_type": "Tool",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:29.208436",
+        "last_mention": "2025-09-16T03:39:29.208436",
+        "created_at": "2025-09-16T03:39:29.208446",
+        "updated_at": "2025-09-16T03:39:29.208447"
+      },
+      "remapped_to": null,
+      "existing": false
+    },
+    "client": {
+      "id": "7456c92f-cbac-45ab-a855-bcf59f4043aa",
+      "action": "create",
+      "payload": {
+        "record_type": "entity",
+        "label": "client",
+        "entity_type": "Tool",
+        "perception": [],
+        "frequency": 1,
+        "first_mention": "2025-09-16T03:39:29.640898",
+        "last_mention": "2025-09-16T03:39:29.640898",
+        "created_at": "2025-09-16T03:39:29.640912",
+        "updated_at": "2025-09-16T03:39:29.640913"
+      },
+      "remapped_to": null,
+      "existing": false
+    }
+  },
+  "entity_remapping": {},
+  "statistics": {
+    "total_entities_checked": 29,
+    "new_entities": 29,
+    "existing_entities": 0,
+    "entities_remapped": 0,
+    "duration": 12.925536
+  }
+}

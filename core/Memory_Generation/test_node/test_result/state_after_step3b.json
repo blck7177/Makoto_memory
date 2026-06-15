@@ -1,0 +1,125 @@
+{
+  "input": [
+    {
+      "simple_id": "N1",
+      "label": "用户最近忙于Makoto项目，该项目已进入关键阶段。",
+      "node_type": "Evidence"
+    },
+    {
+      "simple_id": "N2",
+      "label": "用户一直在没日没夜地工作。",
+      "node_type": "Habits"
+    },
+    {
+      "simple_id": "N3",
+      "label": "Makoto是团队开发的智能聊天机器人，具有极强的记忆能力和主观人格。",
+      "node_type": "Evidence"
+    },
+    {
+      "simple_id": "N4",
+      "label": "用户认为Makoto产品与市面上其他产品有很大区别。",
+      "node_type": "Thoughts"
+    },
+    {
+      "simple_id": "N5",
+      "label": "Makoto项目正在进行部署前的最后准备工作。",
+      "node_type": "Evidence"
+    },
+    {
+      "simple_id": "N6",
+      "label": "团队需要连接broker、server、agent、LLM和client，并进行细节微调。",
+      "node_type": "Evidence"
+    },
+    {
+      "simple_id": "N7",
+      "label": "团队只有两个人，导致工作量巨大。",
+      "node_type": "Evidence"
+    },
+    {
+      "simple_id": "N8",
+      "label": "用户想聊聊其他轻松的话题，暂时不聊Makoto项目工作内容。",
+      "node_type": "Desires"
+    },
+    {
+      "simple_id": "N9",
+      "label": "用户最近在看国产动漫《凡人修仙传》。",
+      "node_type": "Evidence"
+    },
+    {
+      "simple_id": "N10",
+      "label": "用户先看的《凡人修仙传》电视剧，然后阅读了小说原著。",
+      "node_type": "Evidence"
+    },
+    {
+      "simple_id": "N11",
+      "label": "《凡人修仙传》电视剧的特效很不错，特别是飞剑特效。",
+      "node_type": "Thoughts"
+    },
+    {
+      "simple_id": "N12",
+      "label": "韩立这个角色让用户对英雄有了新的理解。",
+      "node_type": "Thoughts"
+    },
+    {
+      "simple_id": "N13",
+      "label": "用户以前一直看漫威系列电影，直到《复仇者联盟4：终局之战》后不再观看。",
+      "node_type": "Evidence"
+    },
+    {
+      "simple_id": "N14",
+      "label": "用户觉得后面的漫威电影不好看了。",
+      "node_type": "Thoughts"
+    },
+    {
+      "simple_id": "N15",
+      "label": "用户认为韩立这种类型的英雄与漫威电影中的英雄完全不同。",
+      "node_type": "Thoughts"
+    },
+    {
+      "simple_id": "N16",
+      "label": "用户刚开始看《凡人修仙传》时不能接受韩立太怂的角色。",
+      "node_type": "Thoughts"
+    },
+    {
+      "simple_id": "N17",
+      "label": "用户后来愈发理解了韩立谨慎的行事风格。",
+      "node_type": "Thoughts"
+    },
+    {
+      "simple_id": "N18",
+      "label": "用户认为修仙世界里逞英雄的角色无法活到最后。",
+      "node_type": "Thoughts"
+    }
+  ],
+  "filtered_node_ids": [
+    "N1",
+    "N2",
+    "N5",
+    "N7",
+    "N9",
+    "N10",
+    "N13",
+    "N16",
+    "N17"
+  ],
+  "usage": {
+    "input_tokens": 951,
+    "output_tokens": 74,
+    "total_tokens": 1883,
+    "cached_tokens": 0
+  },
+  "performance": {
+    "duration": 12.975235,
+    "llm_request_time": 12.975214,
+    "parsing_time": 1.1e-05
+  },
+  "config": {
+    "model": "gemini-2.5-flash",
+    "temperature": 0.3,
+    "max_tokens": 2000
+  },
+  "_debug": {
+    "total_nodes": 18,
+    "filtered_nodes": 9
+  }
+}

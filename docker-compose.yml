@@ -1,0 +1,603 @@
+version: '3.8'
+
+services:
+  # =============================================================================
+  # FastAPI Main Application - 唯一的对外通讯接口
+  # =============================================================================
+  fastapi:
+    build:
+      context: .
+      dockerfile: FastAPI/Dockerfile
+    container_name: memory-fastapi
+    ports:
+      - 9000:8000
+    environment:
+      # 服务标识
+      - SERVICE_NAME=fastapi
+      
+      # 核心配置
+      - ENVIRONMENT=${ENVIRONMENT:-development}
+      - DEBUG=${DEBUG:-true}
+      - SECRET_KEY=${SECRET_KEY}
+      - JWT_SECRET=${JWT_SECRET}
+      - TZ=${TZ:-Asia/Shanghai}
+      
+      # LLM配置 - 两个核心功能
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - OPENAI_API_TYPE=openai
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY}
+      - AZURE_OPENAI_API_KEY=${AZURE_OPENAI_API_KEY}
+      - AZURE_OPENAI_ENDPOINT=${AZURE_OPENAI_ENDPOINT}
+      - LOCAL_LLM_BASE_URL=${LOCAL_LLM_BASE_URL}
+      
+      # Embedding配置 (文本向量化)
+      - EMBEDDING_PROVIDER=${EMBEDDING_PROVIDER:-OPENAI}
+      - EMBEDDING_MODEL=${EMBEDDING_MODEL:-text-embedding-3-small}
+      - EMBEDDING_DIMENSIONS=${EMBEDDING_DIMENSIONS:-1536}
+      
+      # Summary Generator配置 (记忆摘要生成)
+      - SUMMARY_PROVIDER=${SUMMARY_PROVIDER:-OPENAI}
+      - SUMMARY_MODEL=${SUMMARY_MODEL:-gpt-4o-mini}
+      - SUMMARY_MAX_TOKENS=${SUMMARY_MAX_TOKENS:-2000}
+      - SUMMARY_TEMPERATURE=${SUMMARY_TEMPERATURE:-0.2}
+      - SUMMARY_TOP_P=${SUMMARY_TOP_P:-0.9}
+      - SUMMARY_TIMEOUT=${SUMMARY_TIMEOUT:-60}
+      - SUMMARY_RETRY_ATTEMPTS=${SUMMARY_RETRY_ATTEMPTS:-3}
+      
+      # 数据库配置
+      - POSTGRES_CONVERSATION_HOST=postgres-conversation
+      - POSTGRES_CONVERSATION_PORT=5432
+      - POSTGRES_CONVERSATION_USER=${POSTGRES_CONVERSATION_USER:-postgres}
+      - POSTGRES_CONVERSATION_PASSWORD=${POSTGRES_CONVERSATION_PASSWORD}
+      - POSTGRES_CONVERSATION_DB=${POSTGRES_CONVERSATION_DB:-conversation_db}
+      - QDRANT_HOST=qdrant
+      - QDRANT_HTTP_PORT=6333
+      - QDRANT_GRPC_PORT=6334
+      - QDRANT_API_KEY=${QDRANT_API_KEY}
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+      - REDIS_DB=${REDIS_DB:-0}
+      - MONGODB_HOST=mongodb
+      - MONGODB_PORT=27017
+      - MONGODB_USERNAME=
+      - MONGODB_PASSWORD=
+      - MONGODB_DATABASE=${MONGODB_DATABASE:-memory_db}
+      
+      # API密钥配置
+      - API_KEY_1=${API_KEY_1}
+      - API_KEY_2=${API_KEY_2}
+      
+      # 应用配置
+      - FASTAPI_HOST=${FASTAPI_HOST:-0.0.0.0}
+      - FASTAPI_PORT=${FASTAPI_PORT:-8000}
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      - CORS_ORIGINS=${CORS_ORIGINS:-http://localhost:3000,http://localhost:8080}
+      
+      # 功能开关
+      - CONVERSATION_POLLING_ENABLED=${CONVERSATION_POLLING_ENABLED:-true}
+      - MEMORY_GENERATION_ENABLED=${MEMORY_GENERATION_ENABLED:-true}
+      - SEARCH_FUNCTIONALITY_ENABLED=${SEARCH_FUNCTIONALITY_ENABLED:-true}
+      - HEALTH_CHECK_ENABLED=${HEALTH_CHECK_ENABLED:-true}
+      - RATE_LIMIT_ENABLED=${RATE_LIMIT_ENABLED:-true}
+      - RATE_LIMIT_REQUESTS_PER_MINUTE=${RATE_LIMIT_REQUESTS_PER_MINUTE:-60}
+      
+      # Broker连接配置 (全局报告系统)
+      - CONTAINER_BROKER_URL=${CONTAINER_BROKER_URL:-http://host.docker.internal:8080}
+      - BROKER_REGISTRATION_ENABLED=${BROKER_REGISTRATION_ENABLED:-true}
+      - CONTAINER_IP=${CONTAINER_IP:-localhost}
+      - CONTAINER_PORT=${CONTAINER_PORT:-8000}
+      - CONTAINER_ID=${CONTAINER_ID:-memory-container-fastapi}
+      - CONTAINER_NAME=${CONTAINER_NAME:-Memory Container FastAPI}
+      - CONTAINER_DESCRIPTION=${CONTAINER_DESCRIPTION:-Memory Management Container FastAPI Instance}
+      - ECS_ID=${ECS_ID:-ECS-Instance-1}
+      - BROKER_REGISTRATION_TIMEOUT=${BROKER_REGISTRATION_TIMEOUT:-10}
+      - BROKER_REGISTRATION_RETRIES=${BROKER_REGISTRATION_RETRIES:-3}
+      - BROKER_REPORTING_INTERVAL=${BROKER_REPORTING_INTERVAL:-60}
+      - BROKER_REPORTING_ENABLED=${BROKER_REPORTING_ENABLED:-true}
+    volumes:
+      - app_data:/app/data
+      - shared_logs:/app/logs
+    depends_on:
+      - qdrant
+      - postgres-conversation
+      - redis
+      - mongodb
+    networks:
+      - memory-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+  # =============================================================================
+  # Qdrant Vector Database - 向量存储和语义搜索
+  # =============================================================================
+  qdrant:
+    image: qdrant/qdrant:v1.7.4
+    container_name: memory-qdrant
+    #expose:
+    #  - "6333"
+    #  - "6334"
+    ports:
+      - "6333:6333"
+      - "6334:6334"
+    environment:
+      - QDRANT__SERVICE__HTTP_PORT=${QDRANT_HTTP_PORT:-6333}
+      - QDRANT__SERVICE__GRPC_PORT=${QDRANT_GRPC_PORT:-6334}
+      - QDRANT__LOG_LEVEL=${LOG_LEVEL:-INFO}
+    volumes:
+      - qdrant_data:/qdrant/storage
+    networks:
+      - memory-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:6333/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+
+  # =============================================================================
+  # PostgreSQL Conversation Record - 对话记录数据库
+  # =============================================================================
+  postgres-conversation:
+    image: postgres:15-alpine
+    container_name: memory-postgres-conversation
+    expose:
+      - "5432"
+    environment:
+      - POSTGRES_DB=${POSTGRES_CONVERSATION_DB:-conversation_db}
+      - POSTGRES_USER=${POSTGRES_CONVERSATION_USER:-postgres}
+      - POSTGRES_HOST_AUTH_METHOD=trust
+      - POSTGRES_INITDB_ARGS=--encoding=UTF-8 --lc-collate=C --lc-ctype=C
+    volumes:
+      - postgres_conversation_data:/var/lib/postgresql/data
+      - ./database/init-scripts/conversation-db-init.sql:/docker-entrypoint-initdb.d/01-init.sql
+    networks:
+      - memory-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d conversation_db"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+  # =============================================================================
+  # Redis - Celery Broker for 异步任务处理
+  # =============================================================================
+  redis:
+    image: redis:7-alpine
+    container_name: memory-redis
+    expose:
+      - "6379"
+    command: redis-server --appendonly yes --port ${REDIS_PORT:-6379} ${REDIS_PASSWORD:+--requirepass $REDIS_PASSWORD}
+    volumes:
+      - redis_data:/data
+    networks:
+      - memory-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+
+  # =============================================================================
+  # MongoDB - 任务状态和结果存储
+  # =============================================================================
+  mongodb:
+    image: mongo:7.0
+    container_name: memory-mongodb
+    expose:
+      - "27017"
+    ports:
+      - "27017:27017"  # 开发环境暴露端口，生产环境可以注释掉
+    environment:
+      # No authentication for simplicity
+      - MONGO_INITDB_DATABASE=${MONGODB_DATABASE:-memory_db}
+    volumes:
+      - mongodb_data:/data/db
+      - mongodb_config:/data/configdb
+      # Init script disabled when no auth
+      # - ./database/init-scripts/mongodb-init.js:/docker-entrypoint-initdb.d/01-init.js:ro
+    networks:
+      - memory-network
+    restart: unless-stopped
+    healthcheck:
+      test: echo 'db.runCommand("ping").ok' | mongosh localhost:27017/makoto_tasks --quiet
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 30s
+
+  # =============================================================================
+  # Celery Worker - 后台任务处理
+  # =============================================================================
+  celery-worker:
+    build:
+      context: .
+      dockerfile: FastAPI/Dockerfile
+    container_name: memory-celery-worker
+    command: celery -A FastAPI.celery_app worker --loglevel=${LOG_LEVEL:-info} --concurrency=${CELERY_WORKER_CONCURRENCY:-4} --queues=default,conversation_queue
+    environment:
+      # 核心配置
+      - ENVIRONMENT=${ENVIRONMENT:-development}
+      - DEBUG=${DEBUG:-true}
+      - SECRET_KEY=${SECRET_KEY}
+      - JWT_SECRET=${JWT_SECRET}
+      - TZ=${TZ:-Asia/Shanghai}
+      
+      # LLM配置 - 两个核心功能
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - OPENAI_API_TYPE=openai
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY}
+      - AZURE_OPENAI_API_KEY=${AZURE_OPENAI_API_KEY}
+      - AZURE_OPENAI_ENDPOINT=${AZURE_OPENAI_ENDPOINT}
+      - LOCAL_LLM_BASE_URL=${LOCAL_LLM_BASE_URL}
+      
+      # Embedding配置 (文本向量化)
+      - EMBEDDING_PROVIDER=${EMBEDDING_PROVIDER:-OPENAI}
+      - EMBEDDING_MODEL=${EMBEDDING_MODEL:-text-embedding-3-small}
+      - EMBEDDING_DIMENSIONS=${EMBEDDING_DIMENSIONS:-1536}
+      
+      # Summary Generator配置 (记忆摘要生成)
+      - SUMMARY_PROVIDER=${SUMMARY_PROVIDER:-OPENAI}
+      - SUMMARY_MODEL=${SUMMARY_MODEL:-gpt-4o-mini}
+      - SUMMARY_MAX_TOKENS=${SUMMARY_MAX_TOKENS:-2000}
+      - SUMMARY_TEMPERATURE=${SUMMARY_TEMPERATURE:-0.2}
+      - SUMMARY_TOP_P=${SUMMARY_TOP_P:-0.9}
+      - SUMMARY_TIMEOUT=${SUMMARY_TIMEOUT:-60}
+      - SUMMARY_RETRY_ATTEMPTS=${SUMMARY_RETRY_ATTEMPTS:-3}
+      
+      # 数据库配置
+      - POSTGRES_CONVERSATION_HOST=postgres-conversation
+      - POSTGRES_CONVERSATION_PORT=5432
+      - POSTGRES_CONVERSATION_USER=${POSTGRES_CONVERSATION_USER:-postgres}
+      - POSTGRES_CONVERSATION_PASSWORD=${POSTGRES_CONVERSATION_PASSWORD}
+      - POSTGRES_CONVERSATION_DB=${POSTGRES_CONVERSATION_DB:-conversation_db}
+      - QDRANT_HOST=qdrant
+      - QDRANT_HTTP_PORT=6333
+      - QDRANT_GRPC_PORT=6334
+      - QDRANT_API_KEY=${QDRANT_API_KEY}
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+      - REDIS_DB=${REDIS_DB:-0}
+      
+      # Celery配置
+      - CELERY_BROKER_URL=${CELERY_BROKER_URL:-redis://redis:6379/0}
+      - CELERY_RESULT_BACKEND=${CELERY_RESULT_BACKEND:-redis://redis:6379/0}
+      - CELERY_WORKER_CONCURRENCY=${CELERY_WORKER_CONCURRENCY:-4}
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      
+      # Broker连接配置 (全局报告系统)
+      - CONTAINER_BROKER_URL=${CONTAINER_BROKER_URL:-http://host.docker.internal:8080}
+      - BROKER_REGISTRATION_ENABLED=false
+      - CONTAINER_IP=${CONTAINER_IP:-localhost}
+      - CONTAINER_PORT=${CONTAINER_PORT:-8000}
+      - CONTAINER_ID=${CONTAINER_ID:-memory-container-celery-worker}
+      - CONTAINER_NAME=${CONTAINER_NAME:-Memory Container Celery Worker}
+      - CONTAINER_DESCRIPTION=${CONTAINER_DESCRIPTION:-Memory Management Container Celery Worker Instance}
+      - ECS_ID=${ECS_ID:-ECS-Instance-1}
+      - BROKER_REGISTRATION_TIMEOUT=${BROKER_REGISTRATION_TIMEOUT:-10}
+      - BROKER_REGISTRATION_RETRIES=${BROKER_REGISTRATION_RETRIES:-3}
+      - BROKER_REPORTING_INTERVAL=${BROKER_REPORTING_INTERVAL:-60}
+      - BROKER_REPORTING_ENABLED=${BROKER_REPORTING_ENABLED:-true}
+    volumes:
+      - app_data:/app/data
+      - shared_logs:/app/logs
+    depends_on:
+      - redis
+      - qdrant
+      - postgres-conversation
+    networks:
+      - memory-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "celery", "-A", "FastAPI.celery_app", "inspect", "ping"]
+      interval: 60s
+      timeout: 30s
+      retries: 3
+      start_period: 30s
+
+  # =============================================================================
+  # Celery Search Worker - 专门处理搜索任务的高优先级 Worker
+  # =============================================================================
+  celery-search-worker:
+    build:
+      context: .
+      dockerfile: FastAPI/Dockerfile
+    container_name: memory-celery-search-worker
+    command: celery -A FastAPI.celery_app worker --loglevel=${LOG_LEVEL:-info} --concurrency=2 --queues=search_queue
+    environment:
+      # 核心配置
+      - ENVIRONMENT=${ENVIRONMENT:-development}
+      - DEBUG=${DEBUG:-true}
+      - SECRET_KEY=${SECRET_KEY}
+      - JWT_SECRET=${JWT_SECRET}
+      - TZ=${TZ:-Asia/Shanghai}
+      
+      # LLM配置 - 搜索需要用到 OpenAI API
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - OPENAI_API_TYPE=openai
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY}
+      - AZURE_OPENAI_API_KEY=${AZURE_OPENAI_API_KEY}
+      - AZURE_OPENAI_ENDPOINT=${AZURE_OPENAI_ENDPOINT}
+      - LOCAL_LLM_BASE_URL=${LOCAL_LLM_BASE_URL}
+      
+      # Embedding配置 (搜索需要生成向量)
+      - EMBEDDING_PROVIDER=${EMBEDDING_PROVIDER:-OPENAI}
+      - EMBEDDING_MODEL=${EMBEDDING_MODEL:-text-embedding-3-small}
+      - EMBEDDING_DIMENSIONS=${EMBEDDING_DIMENSIONS:-1536}
+      
+      # 数据库配置
+      - POSTGRES_CONVERSATION_HOST=postgres-conversation
+      - POSTGRES_CONVERSATION_PORT=5432
+      - POSTGRES_CONVERSATION_USER=${POSTGRES_CONVERSATION_USER:-postgres}
+      - POSTGRES_CONVERSATION_PASSWORD=${POSTGRES_CONVERSATION_PASSWORD}
+      - POSTGRES_CONVERSATION_DB=${POSTGRES_CONVERSATION_DB:-conversation_db}
+      - QDRANT_HOST=qdrant
+      - QDRANT_HTTP_PORT=6333
+      - QDRANT_GRPC_PORT=6334
+      - QDRANT_API_KEY=${QDRANT_API_KEY}
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+      - REDIS_DB=${REDIS_DB:-0}
+      
+      # 搜索相关阈值配置
+      - NODE_SIMILARITY_THRESHOLD=${NODE_SIMILARITY_THRESHOLD:-0.85}
+      - ENTITY_SIMILARITY_THRESHOLD=${ENTITY_SIMILARITY_THRESHOLD:-0.85}
+      - TOPIC_SIMILARITY_THRESHOLD=${TOPIC_SIMILARITY_THRESHOLD:-0.85}
+      - SCHEMA_SIMILARITY_THRESHOLD=${SCHEMA_SIMILARITY_THRESHOLD:-0.85}
+      
+      # Celery配置
+      - CELERY_BROKER_URL=${CELERY_BROKER_URL:-redis://redis:6379/0}
+      - CELERY_RESULT_BACKEND=${CELERY_RESULT_BACKEND:-redis://redis:6379/0}
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      
+      # Broker连接配置 (全局报告系统)
+      - CONTAINER_BROKER_URL=${CONTAINER_BROKER_URL:-http://host.docker.internal:8080}
+      - BROKER_REGISTRATION_ENABLED=false
+      - CONTAINER_IP=${CONTAINER_IP:-localhost}
+      - CONTAINER_PORT=${CONTAINER_PORT:-8000}
+      - CONTAINER_ID=${CONTAINER_ID:-memory-container-celery-search-worker}
+      - CONTAINER_NAME=${CONTAINER_NAME:-Memory Container Celery Search Worker}
+      - CONTAINER_DESCRIPTION=${CONTAINER_DESCRIPTION:-Memory Management Container Search Worker Instance}
+      - ECS_ID=${ECS_ID:-ECS-Instance-1}
+      - BROKER_REGISTRATION_TIMEOUT=${BROKER_REGISTRATION_TIMEOUT:-10}
+      - BROKER_REGISTRATION_RETRIES=${BROKER_REGISTRATION_RETRIES:-3}
+      - BROKER_REPORTING_INTERVAL=${BROKER_REPORTING_INTERVAL:-60}
+      - BROKER_REPORTING_ENABLED=${BROKER_REPORTING_ENABLED:-true}
+    volumes:
+      - app_data:/app/data
+      - shared_logs:/app/logs
+    depends_on:
+      - redis
+      - qdrant
+      - postgres-conversation
+    networks:
+      - memory-network
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "celery", "-A", "FastAPI.celery_app", "inspect", "ping"]
+      interval: 60s
+      timeout: 30s
+      retries: 3
+      start_period: 30s
+
+  # =============================================================================
+  # Celery Monitoring Worker - 专门处理监控任务
+  # =============================================================================
+  celery-monitoring-worker:
+    build:
+      context: .
+      dockerfile: FastAPI/Dockerfile
+    container_name: memory-celery-monitoring-worker
+    command: celery -A FastAPI.celery_app worker --loglevel=info --concurrency=1 --queues=monitoring_queue
+    environment:
+      # 核心配置
+      - ENVIRONMENT=${ENVIRONMENT:-development}
+      - DEBUG=${DEBUG:-true}
+      - SECRET_KEY=${SECRET_KEY}
+      - JWT_SECRET=${JWT_SECRET}
+      - TZ=${TZ:-Asia/Shanghai}
+      
+      # 数据库配置 - 监控任务需要
+      - POSTGRES_CONVERSATION_HOST=postgres-conversation
+      - POSTGRES_CONVERSATION_PORT=5432
+      - POSTGRES_CONVERSATION_USER=${POSTGRES_CONVERSATION_USER:-postgres}
+      - POSTGRES_CONVERSATION_PASSWORD=${POSTGRES_CONVERSATION_PASSWORD}
+      - POSTGRES_CONVERSATION_DB=${POSTGRES_CONVERSATION_DB:-conversation_db}
+      - QDRANT_HOST=qdrant
+      - QDRANT_HTTP_PORT=6333
+      - QDRANT_GRPC_PORT=6334
+      - QDRANT_API_KEY=${QDRANT_API_KEY}
+      
+      # Redis配置
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+      - REDIS_DB=0
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/0
+      
+      # API配置
+      - API_BASE_URL=${API_BASE_URL:-http://fastapi:9000}
+      - API_KEYS=${API_KEYS}
+      - API_KEY_1=${API_KEY_1}
+      - API_KEY_2=${API_KEY_2}
+      
+      # 其他监控配置
+      - PROFILE_FACT_THRESHOLD=${PROFILE_FACT_THRESHOLD:-10}
+      - PROFILE_AUTO_TRIGGER_ENABLED=${PROFILE_AUTO_TRIGGER_ENABLED:-true}
+    volumes:
+      - shared_logs:/app/logs
+      - ./FastAPI:/app/FastAPI
+      - ./utils:/app/utils
+      - ./core:/app/core
+      - ./database:/app/database
+    depends_on:
+      - redis
+      - postgres-conversation
+      - qdrant
+    networks:
+      - memory-network
+    restart: unless-stopped
+    deploy:
+      resources:
+        limits:
+          cpus: '0.5'
+          memory: 512M
+        reservations:
+          cpus: '0.25'
+          memory: 256M
+
+  # =============================================================================
+  # Celery Beat - 定时任务调度器
+  # =============================================================================
+  celery-beat:
+    build:
+      context: .
+      dockerfile: FastAPI/Dockerfile
+    container_name: memory-celery-beat
+    command: celery -A FastAPI.celery_app beat --loglevel=${LOG_LEVEL:-info} --schedule=/app/celerybeat-schedule/celerybeat-schedule.db
+    environment:
+      # 核心配置
+      - ENVIRONMENT=${ENVIRONMENT:-development}
+      - DEBUG=${DEBUG:-true}
+      - SECRET_KEY=${SECRET_KEY}
+      - JWT_SECRET=${JWT_SECRET}
+      - TZ=${TZ:-Asia/Shanghai}
+      
+      # LLM配置 - 两个核心功能（Beat可能需要用于某些定时任务）
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+      - OPENAI_API_TYPE=openai
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - DEEPSEEK_API_KEY=${DEEPSEEK_API_KEY}
+      
+      # Embedding配置 (文本向量化)
+      - EMBEDDING_PROVIDER=${EMBEDDING_PROVIDER:-OPENAI}
+      - EMBEDDING_MODEL=${EMBEDDING_MODEL:-text-embedding-3-small}
+      - EMBEDDING_DIMENSIONS=${EMBEDDING_DIMENSIONS:-1536}
+      
+      # Summary Generator配置 (记忆摘要生成)
+      - SUMMARY_PROVIDER=${SUMMARY_PROVIDER:-OPENAI}
+      - SUMMARY_MODEL=${SUMMARY_MODEL:-gpt-4o-mini}
+      - SUMMARY_MAX_TOKENS=${SUMMARY_MAX_TOKENS:-2000}
+      - SUMMARY_TEMPERATURE=${SUMMARY_TEMPERATURE:-0.2}
+      - SUMMARY_TOP_P=${SUMMARY_TOP_P:-0.9}
+      - SUMMARY_TIMEOUT=${SUMMARY_TIMEOUT:-60}
+      - SUMMARY_RETRY_ATTEMPTS=${SUMMARY_RETRY_ATTEMPTS:-3}
+      
+      # 数据库配置
+      - POSTGRES_CONVERSATION_HOST=postgres-conversation
+      - POSTGRES_CONVERSATION_PORT=5432
+      - POSTGRES_CONVERSATION_USER=${POSTGRES_CONVERSATION_USER:-postgres}
+      - POSTGRES_CONVERSATION_PASSWORD=${POSTGRES_CONVERSATION_PASSWORD}
+      - POSTGRES_CONVERSATION_DB=${POSTGRES_CONVERSATION_DB:-conversation_db}
+      - QDRANT_HOST=qdrant
+      - QDRANT_HTTP_PORT=6333
+      - QDRANT_GRPC_PORT=6334
+      - REDIS_HOST=redis
+      - REDIS_PORT=6379
+      - REDIS_PASSWORD=${REDIS_PASSWORD}
+      - REDIS_DB=${REDIS_DB:-0}
+      
+      # Celery配置
+      - CELERY_BROKER_URL=${CELERY_BROKER_URL:-redis://redis:6379/0}
+      - CELERY_RESULT_BACKEND=${CELERY_RESULT_BACKEND:-redis://redis:6379/0}
+      - LOG_LEVEL=${LOG_LEVEL:-INFO}
+      
+      # Broker连接配置 (全局报告系统)
+      - CONTAINER_BROKER_URL=${CONTAINER_BROKER_URL:-http://host.docker.internal:8080}
+      - BROKER_REGISTRATION_ENABLED=false
+      - CONTAINER_IP=${CONTAINER_IP:-localhost}
+      - CONTAINER_PORT=${CONTAINER_PORT:-8000}
+      - CONTAINER_ID=${CONTAINER_ID:-memory-container-celery-beat}
+      - CONTAINER_NAME=${CONTAINER_NAME:-Memory Container Celery Beat}
+      - CONTAINER_DESCRIPTION=${CONTAINER_DESCRIPTION:-Memory Management Container Beat Scheduler Instance}
+      - ECS_ID=${ECS_ID:-ECS-Instance-1}
+      - BROKER_REGISTRATION_TIMEOUT=${BROKER_REGISTRATION_TIMEOUT:-10}
+      - BROKER_REGISTRATION_RETRIES=${BROKER_REGISTRATION_RETRIES:-3}
+      - BROKER_REPORTING_INTERVAL=${BROKER_REPORTING_INTERVAL:-60}
+      - BROKER_REPORTING_ENABLED=${BROKER_REPORTING_ENABLED:-true}
+    volumes:
+      - app_data:/app/data
+      - shared_logs:/app/logs
+      - celery_beat_data:/app/celerybeat-schedule
+    depends_on:
+      - redis
+    networks:
+      - memory-network
+    restart: unless-stopped
+
+  # =============================================================================
+  # Flower - Celery 监控面板 (可选)
+  # =============================================================================
+  flower:
+    build:
+      context: .
+      dockerfile: FastAPI/Dockerfile
+    container_name: memory-flower
+    command: celery -A FastAPI.celery_app flower --port=5555
+    expose:
+      - 5555
+    environment:
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/0
+      - FLOWER_BASIC_AUTH=${FLOWER_USER:-admin}:${FLOWER_PASSWORD:-admin}
+    depends_on:
+      - redis
+    networks:
+      - memory-network
+    restart: unless-stopped
+    profiles:
+      - monitoring
+
+# =============================================================================
+# Networks
+# =============================================================================
+networks:
+  memory-network:
+    driver: bridge
+    name: memory-network
+
+# =============================================================================
+# Volumes
+# =============================================================================
+volumes:
+  qdrant_data:
+    driver: local
+    name: memory-qdrant-data
+  postgres_conversation_data:
+    driver: local
+    name: memory-postgres-conversation-data
+  redis_data:
+    driver: local
+    name: memory-redis-data
+  mongodb_data:
+    driver: local
+    name: memory-mongodb-data
+  mongodb_config:
+    driver: local
+    name: memory-mongodb-config
+  celery_beat_data:
+    driver: local
+    name: memory-celery-beat-data
+  app_data:
+    driver: local
+    name: memory-app-data
+  shared_logs:
+    driver: local
+    name: memory-shared-logs 

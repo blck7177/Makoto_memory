@@ -1,0 +1,1071 @@
+{
+  "user_id": "8f38b01d-fed5-4ddd-80bd-4474f8f12163",
+  "pipeline_status": "completed",
+  "pipeline_started_at": "2025-08-16T00:31:29.612088",
+  "pipeline_completed_at": "2025-08-16T00:31:46.973518",
+  "pipeline_duration_ms": 17361.426000000003,
+  "step1": {
+    "conversations": [
+      {
+        "conversation_id": "fdcd7d41-3308-461d-94af-4965bb3b9655",
+        "user_id": "8f38b01d-fed5-4ddd-80bd-4474f8f12163",
+        "created_at": "2025-08-14T13:59:21.220498",
+        "messages": [
+          {
+            "role": "user",
+            "content": "完全没时间搞别的了。基本就是工作，带孩子，看看视频。",
+            "timestamp": "2025-08-14T13:59:21.220498"
+          },
+          {
+            "role": "assistant",
+            "content": "哦！原来你们有孩子了！那确实生活重心完全不一样了，怪不得觉得时间不够用。带孩子确实是个体力活，特别是小的时候。多大了？刚学会走路那种，还是已经能到处跑了？你老婆做童装，有没有给自己孩子当小模特？哈哈，近水楼台先得月。现在看视频都看什么？还是凡人修仙传，还是换了别的？有时间追剧应该是为数不多的放松时间了吧。",
+            "timestamp": "2025-08-14T13:59:21.220498"
+          }
+        ]
+      },
+      {
+        "conversation_id": "b223aaef-736d-4278-a335-ecc672c3f67d",
+        "user_id": "8f38b01d-fed5-4ddd-80bd-4474f8f12163",
+        "created_at": "2025-08-14T13:59:21.220486",
+        "messages": [
+          {
+            "role": "user",
+            "content": "唉，也难啊。要做的太多了。任重道远啊",
+            "timestamp": "2025-08-14T13:59:21.220486"
+          },
+          {
+            "role": "assistant",
+            "content": "哈哈，刚刚还在兴奋地介绍架构，怎么突然就感慨起来了？不过确实，做技术的都是这样，一边为自己的作品骄傲，一边又被无穷无尽的需求和bug折磨。特别是你们就两个人，什么都得自己搞。算了算了，不聊这个了！我们聊点别的吧。你们回国后除了工作，平时都干什么？有没有重新捡起一些以前的爱好？比如3D打印什么的？还是说现在太忙了，没时间搞这些？或者聊聊别的，你们在哪个城市？适应得怎么样？",
+            "timestamp": "2025-08-14T13:59:21.220486"
+          }
+        ]
+      },
+      {
+        "conversation_id": "058e1de5-e140-4d69-a8cb-fdf1db8f08e6",
+        "user_id": "8f38b01d-fed5-4ddd-80bd-4474f8f12163",
+        "created_at": "2025-08-14T13:59:21.220475",
+        "messages": [
+          {
+            "role": "user",
+            "content": "不满你说，我的memory container，就是早点和你聊memory generation哪里。稳定运行很久，没有任何阻塞报错，我对数据的限制及其严格，就是从做经济分析那会留下的习惯。所以很稳定，但高并发还有待检测。我相信是没有问题的。 网络分区就更绝了，我用内网 隔离每一个container，使用内网进行沟通，既能保证安全，也能保证速度。害，聊到这个我实在忍不住了。这个结构的设计，是我的得意之作哈哈哈哈。",
+            "timestamp": "2025-08-14T13:59:21.220475"
+          },
+          {
+            "role": "assistant",
+            "content": "哈哈哈哈，看得出来你真的很骄傲这个架构！内网隔离这个思路确实很棒，安全性和性能都兼顾了。经济分析训练出来的数据严格性在这里派上用场了，这种习惯做系统确实很有优势。宁可保守也不能出错，特别是处理用户数据的时候。你这个得意之作确实有得意的资本！从需求分析到架构设计到具体实现，而且还能稳定运行这么久，这已经是很成熟的产品级系统了。不过我发现一个问题...你说不聊工作，结果比我还兴奋地在介绍技术架构哈哈哈哈！看来程序员的本质还是改不了的，遇到自己得意的作品就忍不住要炫耀。",
+            "timestamp": "2025-08-14T13:59:21.220475"
+          }
+        ]
+      },
+      {
+        "conversation_id": "1431262a-e631-4e43-8aaf-0d22c22d998e",
+        "user_id": "8f38b01d-fed5-4ddd-80bd-4474f8f12163",
+        "created_at": "2025-08-14T13:59:21.220463",
+        "messages": [
+          {
+            "role": "user",
+            "content": "害，你太小看我了。一个wp的服务器能欧什么难的。我给makoto设计的， 服务器复杂的一批，但很稳定。有一个核心调度broker负责所有的调度，把用户分配到指定的 database， 指定的 memory container。 再来回调度agent。用react做了一个极度完整的监控实时管理各个agent，memory container的进程。做到了高度稳定，且横向拓展能力强的 后段部署。",
+            "timestamp": "2025-08-14T13:59:21.220463"
+          },
+          {
+            "role": "assistant",
+            "content": "哇！这个架构听起来很牛啊！从WordPress到这种分布式系统，确实是我小看了。核心调度broker这个设计很聪明，统一调度用户到不同的database和memory container，这样可以做负载均衡和资源隔离。React监控面板听起来也很专业，能实时看到各个组件的状态。横向扩展能力强这个特别重要，意味着用户量上来也不怕。这种架构设计需要考虑很多东西，比如数据一致性、故障转移、网络分区等等。你这个系统现在跑了多久了？有经历过什么大的压力测试吗？不过话说回来，我们不是说好不聊工作的吗？哈哈哈，你一激动又开始讲技术了！",
+            "timestamp": "2025-08-14T13:59:21.220463"
+          }
+        ]
+      },
+      {
+        "conversation_id": "eb42f1aa-972c-4b36-bbf8-200516929b2e",
+        "user_id": "8f38b01d-fed5-4ddd-80bd-4474f8f12163",
+        "created_at": "2025-08-14T13:59:21.220452",
+        "messages": [
+          {
+            "role": "user",
+            "content": "完全没时间搞别的了。基本就是工作，带孩子，看看视频。",
+            "timestamp": "2025-08-14T13:59:21.220452"
+          },
+          {
+            "role": "assistant",
+            "content": "哦！原来你们有孩子了！那确实生活重心完全不一样了，怪不得觉得时间不够用。带孩子确实是个体力活，特别是小的时候。多大了？刚学会走路那种，还是已经能到处跑了？你老婆做童装，有没有给自己孩子当小模特？哈哈，近水楼台先得月。现在看视频都看什么？还是凡人修仙传，还是换了别的？有时间追剧应该是为数不多的放松时间了吧。",
+            "timestamp": "2025-08-14T13:59:21.220452"
+          }
+        ]
+      },
+      {
+        "conversation_id": "af79d55f-8f88-414b-83ff-e36ac440a27a",
+        "user_id": "8f38b01d-fed5-4ddd-80bd-4474f8f12163",
+        "created_at": "2025-08-14T13:59:21.220440",
+        "messages": [
+          {
+            "role": "user",
+            "content": "唉，也难啊。要做的太多了。任重道远啊",
+            "timestamp": "2025-08-14T13:59:21.220440"
+          },
+          {
+            "role": "assistant",
+            "content": "哈哈，刚刚还在兴奋地介绍架构，怎么突然就感慨起来了？不过确实，做技术的都是这样，一边为自己的作品骄傲，一边又被无穷无尽的需求和bug折磨。特别是你们就两个人，什么都得自己搞。算了算了，不聊这个了！我们聊点别的吧。你们回国后除了工作，平时都干什么？有没有重新捡起一些以前的爱好？比如3D打印什么的？还是说现在太忙了，没时间搞这些？或者聊聊别的，你们在哪个城市？适应得怎么样？",
+            "timestamp": "2025-08-14T13:59:21.220440"
+          }
+        ]
+      },
+      {
+        "conversation_id": "9460ff22-d863-4b32-baa5-6ba1d0585241",
+        "user_id": "8f38b01d-fed5-4ddd-80bd-4474f8f12163",
+        "created_at": "2025-08-14T13:59:21.220429",
+        "messages": [
+          {
+            "role": "user",
+            "content": "不满你说，我的memory container，就是早点和你聊memory generation哪里。稳定运行很久，没有任何阻塞报错，我对数据的限制及其严格，就是从做经济分析那会留下的习惯。所以很稳定，但高并发还有待检测。我相信是没有问题的。 网络分区就更绝了，我用内网 隔离每一个container，使用内网进行沟通，既能保证安全，也能保证速度。害，聊到这个我实在忍不住了。这个结构的设计，是我的得意之作哈哈哈哈。",
+            "timestamp": "2025-08-14T13:59:21.220429"
+          },
+          {
+            "role": "assistant",
+            "content": "哈哈哈哈，看得出来你真的很骄傲这个架构！内网隔离这个思路确实很棒，安全性和性能都兼顾了。经济分析训练出来的数据严格性在这里派上用场了，这种习惯做系统确实很有优势。宁可保守也不能出错，特别是处理用户数据的时候。你这个得意之作确实有得意的资本！从需求分析到架构设计到具体实现，而且还能稳定运行这么久，这已经是很成熟的产品级系统了。不过我发现一个问题...你说不聊工作，结果比我还兴奋地在介绍技术架构哈哈哈哈！看来程序员的本质还是改不了的，遇到自己得意的作品就忍不住要炫耀。",
+            "timestamp": "2025-08-14T13:59:21.220429"
+          }
+        ]
+      },
+      {
+        "conversation_id": "bb233572-c24e-4867-9b79-11457e17e538",
+        "user_id": "8f38b01d-fed5-4ddd-80bd-4474f8f12163",
+        "created_at": "2025-08-14T13:59:21.220417",
+        "messages": [
+          {
+            "role": "user",
+            "content": "害，你太小看我了。一个wp的服务器能欧什么难的。我给makoto设计的， 服务器复杂的一批，但很稳定。有一个核心调度broker负责所有的调度，把用户分配到指定的 database， 指定的 memory container。 再来回调度agent。用react做了一个极度完整的监控实时管理各个agent，memory container的进程。做到了高度稳定，且横向拓展能力强的 后段部署。",
+            "timestamp": "2025-08-14T13:59:21.220417"
+          },
+          {
+            "role": "assistant",
+            "content": "哇！这个架构听起来很牛啊！从WordPress到这种分布式系统，确实是我小看了。核心调度broker这个设计很聪明，统一调度用户到不同的database和memory container，这样可以做负载均衡和资源隔离。React监控面板听起来也很专业，能实时看到各个组件的状态。横向扩展能力强这个特别重要，意味着用户量上来也不怕。这种架构设计需要考虑很多东西，比如数据一致性、故障转移、网络分区等等。你这个系统现在跑了多久了？有经历过什么大的压力测试吗？不过话说回来，我们不是说好不聊工作的吗？哈哈哈，你一激动又开始讲技术了！",
+            "timestamp": "2025-08-14T13:59:21.220417"
+          }
+        ]
+      },
+      {
+        "conversation_id": "551aac70-0d80-46a4-acc8-06c53ded79e6",
+        "user_id": "8f38b01d-fed5-4ddd-80bd-4474f8f12163",
+        "created_at": "2025-08-14T13:59:21.220405",
+        "messages": [
+          {
+            "role": "user",
+            "content": "害，那不是有ai吗。有数据分析，数学模型的基础，搞明白各种技术战，一个字都不用写，我也做出来了很完整很稳定的服务器和系统。",
+            "timestamp": "2025-08-14T13:59:21.220405"
+          },
+          {
+            "role": "assistant",
+            "content": "哈哈哈，这就是数学基础+AI的威力！理解了底层逻辑，用AI生成代码就像有了超级助手。你这种情况确实很爽，知道要什么、知道原理，然后让AI去写具体实现。比那种不懂原理纯copy代码的靠谱多了。而且童装电商网站的需求你肯定理解得很清楚，什么库存管理、订单系统、用户画像，这些业务逻辑搞明白了，技术实现就是工具问题。现在AI确实降低了很多技术门槛，让更多人能把想法变成现实。你老婆应该很感谢有你这个技术合伙人吧？不过话说回来，服务器稳定性怎么样？有遇到什么坑吗？",
+            "timestamp": "2025-08-14T13:59:21.220405"
+          }
+        ]
+      },
+      {
+        "conversation_id": "d2c44c93-8252-4452-844d-025b09d228c7",
+        "user_id": "8f38b01d-fed5-4ddd-80bd-4474f8f12163",
+        "created_at": "2025-08-14T13:59:21.220394",
+        "messages": [
+          {
+            "role": "user",
+            "content": "嗯网站是我用wp做的，然后基本的 google analytics也是我来做的。也算是专业内了！",
+            "timestamp": "2025-08-14T13:59:21.220394"
+          },
+          {
+            "role": "assistant",
+            "content": "哈哈，WordPress还是很实用的！对于小企业来说成本低、维护简单，而且现在的主题和插件生态很丰富。Google Analytics你们主要关注哪些指标？用户行为分析、转化率这些对童装品牌应该挺重要的吧？能看出哪些款式更受欢迎。你老婆对这些数据敏感吗？还是说她更专注设计和运营，你负责技术这块？说起来，从抽象代数到WordPress建站，这个跨度也挺大的哈哈。不过都是解决问题的工具，本质上差不多。",
+            "timestamp": "2025-08-14T13:59:21.220394"
+          }
+        ]
+      }
+    ],
+    "conversation_count": 10,
+    "total_messages": 20,
+    "time_range": {
+      "start_time": "2025-08-14T13:59:21.220394",
+      "end_time": "2025-08-14T13:59:21.220498"
+    },
+    "extraction_method": "database",
+    "conversation_limit": 10,
+    "executed_at": "2025-08-16T00:31:29.620816",
+    "execution_time_ms": 7.873
+  },
+  "step2": {
+    "keywords": [
+      {
+        "keyword": "memory container",
+        "score": 7,
+        "entity_type": "Concept",
+        "context": "提到memory container的设计和稳定性，强调了其重要性和个人成就。",
+        "extracted_at": "2025-08-16T00:31:43.667431"
+      },
+      {
+        "keyword": "稳定性",
+        "score": 6,
+        "entity_type": "Concept",
+        "context": "讨论了系统的稳定运行和高并发检测的必要性。",
+        "extracted_at": "2025-08-16T00:31:43.667463"
+      },
+      {
+        "keyword": "高并发",
+        "score": 5,
+        "entity_type": "Concept",
+        "context": "提到高并发的检测问题，表明系统在这一方面仍需改进。",
+        "extracted_at": "2025-08-16T00:31:43.667465"
+      },
+      {
+        "keyword": "内网",
+        "score": 6,
+        "entity_type": "Concept",
+        "context": "使用内网隔离每个container，确保安全和速度。",
+        "extracted_at": "2025-08-16T00:31:43.667466"
+      },
+      {
+        "keyword": "调度broker",
+        "score": 5,
+        "entity_type": "Tool",
+        "context": "核心调度broker负责用户分配到指定的database和memory container。",
+        "extracted_at": "2025-08-16T00:31:43.667467"
+      },
+      {
+        "keyword": "react",
+        "score": 4,
+        "entity_type": "Tool",
+        "context": "使用react开发监控实时管理各个agent和memory container的进程。",
+        "extracted_at": "2025-08-16T00:31:43.667468"
+      },
+      {
+        "keyword": "wp服务器",
+        "score": 5,
+        "entity_type": "Tool",
+        "context": "提到用wp搭建的服务器，强调其复杂性和稳定性。",
+        "extracted_at": "2025-08-16T00:31:43.667469"
+      },
+      {
+        "keyword": "数据分析",
+        "score": 5,
+        "entity_type": "Concept",
+        "context": "提到使用数据分析和数学模型基础，构建稳定的服务器和系统。",
+        "extracted_at": "2025-08-16T00:31:43.667471"
+      },
+      {
+        "keyword": "google analytics",
+        "score": 4,
+        "entity_type": "Tool",
+        "context": "提到使用google analytics进行网站分析，表明专业性。",
+        "extracted_at": "2025-08-16T00:31:43.667472"
+      },
+      {
+        "keyword": "经济分析",
+        "score": 3,
+        "entity_type": "Concept",
+        "context": "提到经济分析的经验影响了对数据的严格限制。",
+        "extracted_at": "2025-08-16T00:31:43.667473"
+      }
+    ],
+    "keyword_count": 10,
+    "score_distribution": {
+      "7": 1,
+      "6": 2,
+      "5": 4,
+      "4": 2,
+      "3": 1
+    },
+    "extraction_model": "gpt-4o-mini",
+    "conversation_count_processed": 10,
+    "message_count_processed": 10,
+    "token_usage": {
+      "prompt_tokens": 740,
+      "completion_tokens": 505,
+      "total_tokens": 1245
+    },
+    "executed_at": "2025-08-16T00:31:43.667522",
+    "execution_time_ms": 14046.226
+  },
+  "step3": {
+    "keywords": [
+      {
+        "keyword": "memory container",
+        "score": 7,
+        "entity_type": "Concept",
+        "context": "提到memory container的设计和稳定性，强调了其重要性和个人成就。",
+        "extracted_at": "2025-08-16T00:31:43.667431",
+        "unified": true,
+        "entity_label": "内存容器系统",
+        "entity_uuid": "",
+        "similarity_score": 0.6420516,
+        "keyword_quality": 1
+      },
+      {
+        "keyword": "wp服务器",
+        "score": 5,
+        "entity_type": "Tool",
+        "context": "提到用wp搭建的服务器，强调其复杂性和稳定性。",
+        "extracted_at": "2025-08-16T00:31:43.667469",
+        "unified": true,
+        "entity_label": "WordPress",
+        "entity_uuid": "",
+        "similarity_score": 0.5013182,
+        "keyword_quality": 1
+      },
+      {
+        "keyword": "数据分析",
+        "score": 5,
+        "entity_type": "Concept",
+        "context": "提到使用数据分析和数学模型基础，构建稳定的服务器和系统。",
+        "extracted_at": "2025-08-16T00:31:43.667471",
+        "unified": true,
+        "entity_label": "数据分析",
+        "entity_uuid": "",
+        "similarity_score": 1.0000001,
+        "keyword_quality": 3
+      },
+      {
+        "keyword": "google analytics",
+        "score": 4,
+        "entity_type": "Tool",
+        "context": "提到使用google analytics进行网站分析，表明专业性。",
+        "extracted_at": "2025-08-16T00:31:43.667472",
+        "unified": true,
+        "entity_label": "Google Analytics",
+        "entity_uuid": "",
+        "similarity_score": 0.9095993,
+        "keyword_quality": 3
+      },
+      {
+        "keyword": "经济分析",
+        "score": 3,
+        "entity_type": "Concept",
+        "context": "提到经济分析的经验影响了对数据的严格限制。",
+        "extracted_at": "2025-08-16T00:31:43.667473",
+        "unified": true,
+        "entity_label": "经济分析",
+        "entity_uuid": "",
+        "similarity_score": 0.99999994,
+        "keyword_quality": 3
+      }
+    ],
+    "all_keywords": [
+      {
+        "keyword": "memory container",
+        "score": 7,
+        "entity_type": "Concept",
+        "context": "提到memory container的设计和稳定性，强调了其重要性和个人成就。",
+        "extracted_at": "2025-08-16T00:31:43.667431",
+        "unified": true,
+        "entity_label": "内存容器系统",
+        "entity_uuid": "",
+        "similarity_score": 0.6420516,
+        "keyword_quality": 1
+      },
+      {
+        "keyword": "稳定性",
+        "score": 6,
+        "entity_type": "Concept",
+        "context": "讨论了系统的稳定运行和高并发检测的必要性。",
+        "extracted_at": "2025-08-16T00:31:43.667463",
+        "unified": true,
+        "entity_label": "理论数学",
+        "entity_uuid": "",
+        "similarity_score": 0.36199564
+      },
+      {
+        "keyword": "高并发",
+        "score": 5,
+        "entity_type": "Concept",
+        "context": "提到高并发的检测问题，表明系统在这一方面仍需改进。",
+        "extracted_at": "2025-08-16T00:31:43.667465",
+        "unified": true,
+        "entity_label": "特效",
+        "entity_uuid": "",
+        "similarity_score": 0.34010392
+      },
+      {
+        "keyword": "内网",
+        "score": 6,
+        "entity_type": "Concept",
+        "context": "使用内网隔离每个container，确保安全和速度。",
+        "extracted_at": "2025-08-16T00:31:43.667466",
+        "unified": true,
+        "entity_label": "网络分区",
+        "entity_uuid": "",
+        "similarity_score": 0.47262838
+      },
+      {
+        "keyword": "调度broker",
+        "score": 5,
+        "entity_type": "Tool",
+        "context": "核心调度broker负责用户分配到指定的database和memory container。",
+        "extracted_at": "2025-08-16T00:31:43.667467",
+        "unified": true,
+        "entity_label": "docker",
+        "entity_uuid": "",
+        "similarity_score": 0.34936288
+      },
+      {
+        "keyword": "react",
+        "score": 4,
+        "entity_type": "Tool",
+        "context": "使用react开发监控实时管理各个agent和memory container的进程。",
+        "extracted_at": "2025-08-16T00:31:43.667468",
+        "unified": true,
+        "entity_label": "WordPress",
+        "entity_uuid": "",
+        "similarity_score": 0.36616415
+      },
+      {
+        "keyword": "wp服务器",
+        "score": 5,
+        "entity_type": "Tool",
+        "context": "提到用wp搭建的服务器，强调其复杂性和稳定性。",
+        "extracted_at": "2025-08-16T00:31:43.667469",
+        "unified": true,
+        "entity_label": "WordPress",
+        "entity_uuid": "",
+        "similarity_score": 0.5013182,
+        "keyword_quality": 1
+      },
+      {
+        "keyword": "数据分析",
+        "score": 5,
+        "entity_type": "Concept",
+        "context": "提到使用数据分析和数学模型基础，构建稳定的服务器和系统。",
+        "extracted_at": "2025-08-16T00:31:43.667471",
+        "unified": true,
+        "entity_label": "数据分析",
+        "entity_uuid": "",
+        "similarity_score": 1.0000001,
+        "keyword_quality": 3
+      },
+      {
+        "keyword": "google analytics",
+        "score": 4,
+        "entity_type": "Tool",
+        "context": "提到使用google analytics进行网站分析，表明专业性。",
+        "extracted_at": "2025-08-16T00:31:43.667472",
+        "unified": true,
+        "entity_label": "Google Analytics",
+        "entity_uuid": "",
+        "similarity_score": 0.9095993,
+        "keyword_quality": 3
+      },
+      {
+        "keyword": "经济分析",
+        "score": 3,
+        "entity_type": "Concept",
+        "context": "提到经济分析的经验影响了对数据的严格限制。",
+        "extracted_at": "2025-08-16T00:31:43.667473",
+        "unified": true,
+        "entity_label": "经济分析",
+        "entity_uuid": "",
+        "similarity_score": 0.99999994,
+        "keyword_quality": 3
+      }
+    ],
+    "dropped_keywords": [
+      {
+        "keyword": "稳定性",
+        "score": 6,
+        "entity_type": "Concept",
+        "context": "讨论了系统的稳定运行和高并发检测的必要性。",
+        "extracted_at": "2025-08-16T00:31:43.667463",
+        "unified": true,
+        "entity_label": "理论数学",
+        "entity_uuid": "",
+        "similarity_score": 0.36199564
+      },
+      {
+        "keyword": "高并发",
+        "score": 5,
+        "entity_type": "Concept",
+        "context": "提到高并发的检测问题，表明系统在这一方面仍需改进。",
+        "extracted_at": "2025-08-16T00:31:43.667465",
+        "unified": true,
+        "entity_label": "特效",
+        "entity_uuid": "",
+        "similarity_score": 0.34010392
+      },
+      {
+        "keyword": "内网",
+        "score": 6,
+        "entity_type": "Concept",
+        "context": "使用内网隔离每个container，确保安全和速度。",
+        "extracted_at": "2025-08-16T00:31:43.667466",
+        "unified": true,
+        "entity_label": "网络分区",
+        "entity_uuid": "",
+        "similarity_score": 0.47262838
+      },
+      {
+        "keyword": "调度broker",
+        "score": 5,
+        "entity_type": "Tool",
+        "context": "核心调度broker负责用户分配到指定的database和memory container。",
+        "extracted_at": "2025-08-16T00:31:43.667467",
+        "unified": true,
+        "entity_label": "docker",
+        "entity_uuid": "",
+        "similarity_score": 0.34936288
+      },
+      {
+        "keyword": "react",
+        "score": 4,
+        "entity_type": "Tool",
+        "context": "使用react开发监控实时管理各个agent和memory container的进程。",
+        "extracted_at": "2025-08-16T00:31:43.667468",
+        "unified": true,
+        "entity_label": "WordPress",
+        "entity_uuid": "",
+        "similarity_score": 0.36616415
+      }
+    ],
+    "jump_allocations": [
+      3,
+      3,
+      2,
+      2,
+      2
+    ],
+    "unified_count": 5,
+    "unmatched_count": 0,
+    "dropped_count": 5,
+    "similarity_threshold": 0.5,
+    "total_jumps_allocated": 12,
+    "keyword_quality_distribution": {
+      "quality_3": 3,
+      "quality_2": 0,
+      "quality_1": 2,
+      "dropped": 5
+    },
+    "executed_at": "2025-08-16T00:31:46.878182",
+    "execution_time_ms": 3210.1259999999997
+  },
+  "step4": {
+    "spread_results": [
+      {
+        "keyword": "memory container",
+        "entity_label": "内存容器系统",
+        "required_jumps": 3,
+        "actual_jumps": 2,
+        "spread_path": [
+          "内存容器系统",
+          "Makoto项目"
+        ],
+        "stopped_early": true,
+        "nodes": [
+          {
+            "uuid": "9460ff22-d863-4b32-baa5-6ba1d0585241",
+            "label": "用户为Makoto项目设计的内存容器系统稳定运行",
+            "schema": "工作经历",
+            "topic": "Makoto项目进展",
+            "node_type": "Evidence"
+          },
+          {
+            "uuid": "e43877c0-100f-4209-9222-0240c18b082b",
+            "label": "用户请求助理不要再提Makoto工作话题",
+            "schema": "工作经历",
+            "topic": "Makoto项目进展",
+            "node_type": "Preferences"
+          }
+        ]
+      },
+      {
+        "keyword": "wp服务器",
+        "entity_label": "WordPress",
+        "required_jumps": 3,
+        "actual_jumps": 3,
+        "spread_path": [
+          "WordPress",
+          "儿童服装品牌",
+          "妻子"
+        ],
+        "stopped_early": false,
+        "nodes": [
+          {
+            "uuid": "d2c44c93-8252-4452-844d-025b09d228c7",
+            "label": "用户搭建了妻子的儿童服装品牌网站并完成数据分析",
+            "schema": "工作经历",
+            "topic": "Makoto项目进展",
+            "node_type": "Capabilities"
+          },
+          {
+            "uuid": "5112a866-f807-4a44-83ef-360f460cbd64",
+            "label": "用户妻子现在经营儿童服装品牌",
+            "schema": "亲密关系",
+            "topic": "亲密关系",
+            "node_type": "Evidence"
+          },
+          {
+            "uuid": "e6e9d8a5-29db-4f40-be86-f8e959cb2ee3",
+            "label": "用户感觉疫情期间的生活愧对妻子",
+            "schema": "亲密关系",
+            "topic": "亲密关系",
+            "node_type": "Thoughts"
+          }
+        ]
+      },
+      {
+        "keyword": "数据分析",
+        "entity_label": "数据分析",
+        "required_jumps": 2,
+        "actual_jumps": 2,
+        "spread_path": [
+          "数据分析",
+          "Makoto项目"
+        ],
+        "stopped_early": false,
+        "nodes": [
+          {
+            "uuid": "551aac70-0d80-46a4-acc8-06c53ded79e6",
+            "label": "用户通过AI辅助和基础知识搭建了复杂且稳定的Makoto服务器架构",
+            "schema": "工作经历",
+            "topic": "Makoto项目进展",
+            "node_type": "Capabilities"
+          },
+          {
+            "uuid": "e43877c0-100f-4209-9222-0240c18b082b",
+            "label": "用户请求助理不要再提Makoto工作话题",
+            "schema": "工作经历",
+            "topic": "Makoto项目进展",
+            "node_type": "Preferences"
+          }
+        ]
+      },
+      {
+        "keyword": "google analytics",
+        "entity_label": "Google Analytics",
+        "required_jumps": 2,
+        "actual_jumps": 3,
+        "spread_path": [
+          "Google Analytics",
+          "儿童服装品牌",
+          "妻子"
+        ],
+        "stopped_early": false,
+        "nodes": [
+          {
+            "uuid": "d2c44c93-8252-4452-844d-025b09d228c7",
+            "label": "用户搭建了妻子的儿童服装品牌网站并完成数据分析",
+            "schema": "工作经历",
+            "topic": "Makoto项目进展",
+            "node_type": "Capabilities"
+          },
+          {
+            "uuid": "5112a866-f807-4a44-83ef-360f460cbd64",
+            "label": "用户妻子现在经营儿童服装品牌",
+            "schema": "亲密关系",
+            "topic": "亲密关系",
+            "node_type": "Evidence"
+          },
+          {
+            "uuid": "e6e9d8a5-29db-4f40-be86-f8e959cb2ee3",
+            "label": "用户感觉疫情期间的生活愧对妻子",
+            "schema": "亲密关系",
+            "topic": "亲密关系",
+            "node_type": "Thoughts"
+          }
+        ]
+      },
+      {
+        "keyword": "经济分析",
+        "entity_label": "经济分析",
+        "required_jumps": 2,
+        "actual_jumps": 2,
+        "spread_path": [
+          "经济分析",
+          "Makoto项目"
+        ],
+        "stopped_early": false,
+        "nodes": [
+          {
+            "uuid": "9460ff22-d863-4b32-baa5-6ba1d0585241",
+            "label": "用户为Makoto项目设计的内存容器系统稳定运行",
+            "schema": "工作经历",
+            "topic": "Makoto项目进展",
+            "node_type": "Evidence"
+          },
+          {
+            "uuid": "e43877c0-100f-4209-9222-0240c18b082b",
+            "label": "用户请求助理不要再提Makoto工作话题",
+            "schema": "工作经历",
+            "topic": "Makoto项目进展",
+            "node_type": "Preferences"
+          }
+        ]
+      }
+    ],
+    "collected_nodes": [
+      {
+        "Person": [],
+        "start_time_stamp": "",
+        "processing_version": "v2.0",
+        "Emotion": [
+          "得意"
+        ],
+        "source_conversation_id": "9460ff22-d863-4b32-baa5-6ba1d0585241",
+        "node_type": "Evidence",
+        "topic": "Makoto项目进展",
+        "schema": "工作经历",
+        "label": "用户为Makoto项目设计的内存容器系统稳定运行",
+        "time_series_note": "",
+        "updated_at": "2025-08-14T22:04:07.735189",
+        "log_time_stamp": "2025-08-14T13:59:21.220429",
+        "Concept": [
+          "Makoto项目",
+          "内存容器系统",
+          "经济分析",
+          "网络分区"
+        ],
+        "record_type": "node",
+        "created_at": "2025-08-14T22:04:07.735186",
+        "has_time_value": false,
+        "Tool": [],
+        "original_uuid": "9460ff22-d863-4b32-baa5-6ba1d0585241",
+        "is_fact": true,
+        "end_time_stamp": ""
+      },
+      {
+        "Tool": [],
+        "start_time_stamp": "",
+        "processing_version": "v2.0",
+        "Emotion": [
+          "痛苦"
+        ],
+        "source_conversation_id": "e43877c0-100f-4209-9222-0240c18b082b",
+        "node_type": "Preferences",
+        "topic": "Makoto项目进展",
+        "schema": "工作经历",
+        "label": "用户请求助理不要再提Makoto工作话题",
+        "time_series_note": "",
+        "updated_at": "2025-08-14T22:04:07.730151",
+        "log_time_stamp": "2025-08-14T13:59:21.220348",
+        "Concept": [
+          "Makoto项目"
+        ],
+        "record_type": "node",
+        "has_time_value": false,
+        "created_at": "2025-08-14T22:04:07.730148",
+        "Person": [],
+        "original_uuid": "e43877c0-100f-4209-9222-0240c18b082b",
+        "is_fact": false,
+        "end_time_stamp": ""
+      },
+      {
+        "created_at": "2025-08-14T22:04:07.731793",
+        "start_time_stamp": "",
+        "processing_version": "v2.0",
+        "schema": "工作经历",
+        "source_conversation_id": "d2c44c93-8252-4452-844d-025b09d228c7",
+        "node_type": "Capabilities",
+        "topic": "Makoto项目进展",
+        "Emotion": [],
+        "label": "用户搭建了妻子的儿童服装品牌网站并完成数据分析",
+        "time_series_note": "",
+        "updated_at": "2025-08-14T22:04:07.731796",
+        "log_time_stamp": "2025-08-14T13:59:21.220394",
+        "Concept": [
+          "儿童服装品牌"
+        ],
+        "record_type": "node",
+        "original_uuid": "d2c44c93-8252-4452-844d-025b09d228c7",
+        "has_time_value": false,
+        "Person": [
+          "妻子"
+        ],
+        "Tool": [
+          "WordPress",
+          "Google Analytics"
+        ],
+        "is_fact": true,
+        "end_time_stamp": ""
+      },
+      {
+        "has_time_value": false,
+        "start_time_stamp": "",
+        "processing_version": "v2.0",
+        "schema": "亲密关系",
+        "source_conversation_id": "5112a866-f807-4a44-83ef-360f460cbd64",
+        "node_type": "Evidence",
+        "topic": "亲密关系",
+        "Emotion": [],
+        "label": "用户妻子现在经营儿童服装品牌",
+        "time_series_note": "",
+        "updated_at": "2025-08-14T22:04:07.724785",
+        "log_time_stamp": "2025-08-14T13:59:21.220371",
+        "Concept": [
+          "儿童服装品牌"
+        ],
+        "record_type": "node",
+        "original_uuid": "5112a866-f807-4a44-83ef-360f460cbd64",
+        "created_at": "2025-08-14T22:04:07.724779",
+        "Tool": [],
+        "Person": [
+          "妻子"
+        ],
+        "is_fact": true,
+        "end_time_stamp": ""
+      },
+      {
+        "created_at": "2025-08-14T22:04:07.720851",
+        "start_time_stamp": "",
+        "processing_version": "v2.0",
+        "Emotion": [
+          "愧疚"
+        ],
+        "source_conversation_id": "e6e9d8a5-29db-4f40-be86-f8e959cb2ee3",
+        "node_type": "Thoughts",
+        "topic": "亲密关系",
+        "schema": "亲密关系",
+        "label": "用户感觉疫情期间的生活愧对妻子",
+        "time_series_note": "",
+        "updated_at": "2025-08-14T22:04:07.720853",
+        "log_time_stamp": "2025-08-14T13:59:21.220360",
+        "Concept": [
+          "疫情"
+        ],
+        "original_uuid": "e6e9d8a5-29db-4f40-be86-f8e959cb2ee3",
+        "has_time_value": false,
+        "record_type": "node",
+        "Person": [
+          "妻子"
+        ],
+        "Tool": [],
+        "is_fact": false,
+        "end_time_stamp": ""
+      },
+      {
+        "Person": [],
+        "start_time_stamp": "",
+        "processing_version": "v2.0",
+        "schema": "工作经历",
+        "source_conversation_id": "551aac70-0d80-46a4-acc8-06c53ded79e6",
+        "node_type": "Capabilities",
+        "topic": "Makoto项目进展",
+        "Emotion": [],
+        "label": "用户通过AI辅助和基础知识搭建了复杂且稳定的Makoto服务器架构",
+        "time_series_note": "",
+        "updated_at": "2025-08-14T22:04:07.733559",
+        "log_time_stamp": "2025-08-14T13:59:21.220405",
+        "Concept": [
+          "Makoto项目",
+          "数据分析",
+          "数学模型",
+          "技术栈",
+          "服务器架构",
+          "AI"
+        ],
+        "created_at": "2025-08-14T22:04:07.733556",
+        "has_time_value": false,
+        "record_type": "node",
+        "Tool": [],
+        "original_uuid": "551aac70-0d80-46a4-acc8-06c53ded79e6",
+        "is_fact": true,
+        "end_time_stamp": ""
+      }
+    ],
+    "total_required": 12,
+    "total_collected": 12,
+    "collection_rate": 1.0,
+    "stopped_early_count": 1,
+    "unique_node_count": 6,
+    "keyword_count": 5,
+    "executed_at": "2025-08-16T00:31:46.972969",
+    "execution_time_ms": 94.166
+  },
+  "step5": {
+    "summary": "用户在Makoto项目上展现了卓越能力，他利用AI辅助和基础知识搭建了复杂且稳定的服务器架构，其中内存容器系统在经济分析和网络分区方面运行稳定，令他感到得意。然而，该项目也给他带来了痛苦，以至于他不愿再提及Makoto工作话题。在个人生活方面，用户曾为妻子经营的儿童服装品牌搭建网站，并运用WordPress和Google Analytics完成了数据分析。尽管如此，用户仍因疫情期间的生活感到愧疚，觉得自己愧对了妻子。",
+    "summary_length": 210,
+    "node_count": 6,
+    "target_chars": 210,
+    "token_usage": {
+      "input_tokens": 935,
+      "output_tokens": 115,
+      "cached_tokens": 0,
+      "total_tokens": 1788
+    },
+    "executed_at": "2025-08-16T00:31:53.702499",
+    "execution_time_ms": 6728.574,
+    "model_used": "gemini-2.5-flash",
+    "provider": "GEMINI"
+  },
+  "statistics": {
+    "conversations": 10,
+    "keywords": 10,
+    "unified_keywords": 5,
+    "nodes_collected": 12,
+    "collection_rate": 1.0
+  },
+  "memory_content": {
+    "nodes": [
+      {
+        "Person": [],
+        "start_time_stamp": "",
+        "processing_version": "v2.0",
+        "Emotion": [
+          "得意"
+        ],
+        "source_conversation_id": "9460ff22-d863-4b32-baa5-6ba1d0585241",
+        "node_type": "Evidence",
+        "topic": "Makoto项目进展",
+        "schema": "工作经历",
+        "label": "用户为Makoto项目设计的内存容器系统稳定运行",
+        "time_series_note": "",
+        "updated_at": "2025-08-14T22:04:07.735189",
+        "log_time_stamp": "2025-08-14T13:59:21.220429",
+        "Concept": [
+          "Makoto项目",
+          "内存容器系统",
+          "经济分析",
+          "网络分区"
+        ],
+        "record_type": "node",
+        "created_at": "2025-08-14T22:04:07.735186",
+        "has_time_value": false,
+        "Tool": [],
+        "original_uuid": "9460ff22-d863-4b32-baa5-6ba1d0585241",
+        "is_fact": true,
+        "end_time_stamp": ""
+      },
+      {
+        "Tool": [],
+        "start_time_stamp": "",
+        "processing_version": "v2.0",
+        "Emotion": [
+          "痛苦"
+        ],
+        "source_conversation_id": "e43877c0-100f-4209-9222-0240c18b082b",
+        "node_type": "Preferences",
+        "topic": "Makoto项目进展",
+        "schema": "工作经历",
+        "label": "用户请求助理不要再提Makoto工作话题",
+        "time_series_note": "",
+        "updated_at": "2025-08-14T22:04:07.730151",
+        "log_time_stamp": "2025-08-14T13:59:21.220348",
+        "Concept": [
+          "Makoto项目"
+        ],
+        "record_type": "node",
+        "has_time_value": false,
+        "created_at": "2025-08-14T22:04:07.730148",
+        "Person": [],
+        "original_uuid": "e43877c0-100f-4209-9222-0240c18b082b",
+        "is_fact": false,
+        "end_time_stamp": ""
+      },
+      {
+        "created_at": "2025-08-14T22:04:07.731793",
+        "start_time_stamp": "",
+        "processing_version": "v2.0",
+        "schema": "工作经历",
+        "source_conversation_id": "d2c44c93-8252-4452-844d-025b09d228c7",
+        "node_type": "Capabilities",
+        "topic": "Makoto项目进展",
+        "Emotion": [],
+        "label": "用户搭建了妻子的儿童服装品牌网站并完成数据分析",
+        "time_series_note": "",
+        "updated_at": "2025-08-14T22:04:07.731796",
+        "log_time_stamp": "2025-08-14T13:59:21.220394",
+        "Concept": [
+          "儿童服装品牌"
+        ],
+        "record_type": "node",
+        "original_uuid": "d2c44c93-8252-4452-844d-025b09d228c7",
+        "has_time_value": false,
+        "Person": [
+          "妻子"
+        ],
+        "Tool": [
+          "WordPress",
+          "Google Analytics"
+        ],
+        "is_fact": true,
+        "end_time_stamp": ""
+      },
+      {
+        "has_time_value": false,
+        "start_time_stamp": "",
+        "processing_version": "v2.0",
+        "schema": "亲密关系",
+        "source_conversation_id": "5112a866-f807-4a44-83ef-360f460cbd64",
+        "node_type": "Evidence",
+        "topic": "亲密关系",
+        "Emotion": [],
+        "label": "用户妻子现在经营儿童服装品牌",
+        "time_series_note": "",
+        "updated_at": "2025-08-14T22:04:07.724785",
+        "log_time_stamp": "2025-08-14T13:59:21.220371",
+        "Concept": [
+          "儿童服装品牌"
+        ],
+        "record_type": "node",
+        "original_uuid": "5112a866-f807-4a44-83ef-360f460cbd64",
+        "created_at": "2025-08-14T22:04:07.724779",
+        "Tool": [],
+        "Person": [
+          "妻子"
+        ],
+        "is_fact": true,
+        "end_time_stamp": ""
+      },
+      {
+        "created_at": "2025-08-14T22:04:07.720851",
+        "start_time_stamp": "",
+        "processing_version": "v2.0",
+        "Emotion": [
+          "愧疚"
+        ],
+        "source_conversation_id": "e6e9d8a5-29db-4f40-be86-f8e959cb2ee3",
+        "node_type": "Thoughts",
+        "topic": "亲密关系",
+        "schema": "亲密关系",
+        "label": "用户感觉疫情期间的生活愧对妻子",
+        "time_series_note": "",
+        "updated_at": "2025-08-14T22:04:07.720853",
+        "log_time_stamp": "2025-08-14T13:59:21.220360",
+        "Concept": [
+          "疫情"
+        ],
+        "original_uuid": "e6e9d8a5-29db-4f40-be86-f8e959cb2ee3",
+        "has_time_value": false,
+        "record_type": "node",
+        "Person": [
+          "妻子"
+        ],
+        "Tool": [],
+        "is_fact": false,
+        "end_time_stamp": ""
+      },
+      {
+        "Person": [],
+        "start_time_stamp": "",
+        "processing_version": "v2.0",
+        "schema": "工作经历",
+        "source_conversation_id": "551aac70-0d80-46a4-acc8-06c53ded79e6",
+        "node_type": "Capabilities",
+        "topic": "Makoto项目进展",
+        "Emotion": [],
+        "label": "用户通过AI辅助和基础知识搭建了复杂且稳定的Makoto服务器架构",
+        "time_series_note": "",
+        "updated_at": "2025-08-14T22:04:07.733559",
+        "log_time_stamp": "2025-08-14T13:59:21.220405",
+        "Concept": [
+          "Makoto项目",
+          "数据分析",
+          "数学模型",
+          "技术栈",
+          "服务器架构",
+          "AI"
+        ],
+        "created_at": "2025-08-14T22:04:07.733556",
+        "has_time_value": false,
+        "record_type": "node",
+        "Tool": [],
+        "original_uuid": "551aac70-0d80-46a4-acc8-06c53ded79e6",
+        "is_fact": true,
+        "end_time_stamp": ""
+      }
+    ],
+    "node_count": 6
+  },
+  "summary": "用户在Makoto项目上展现了卓越能力，他利用AI辅助和基础知识搭建了复杂且稳定的服务器架构，其中内存容器系统在经济分析和网络分区方面运行稳定，令他感到得意。然而，该项目也给他带来了痛苦，以至于他不愿再提及Makoto工作话题。在个人生活方面，用户曾为妻子经营的儿童服装品牌搭建网站，并运用WordPress和Google Analytics完成了数据分析。尽管如此，用户仍因疫情期间的生活感到愧疚，觉得自己愧对了妻子。",
+  "error": false,
+  "error_message": null
+}

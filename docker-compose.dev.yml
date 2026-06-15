@@ -1,0 +1,186 @@
+version: '3.8'
+
+# 开发环境 Docker Compose 配置
+# 使用方法: docker-compose -f docker-compose.yml -f docker-compose.dev.yml up
+
+services:
+  # =============================================================================
+  # FastAPI - 开发环境配置
+  # =============================================================================
+  fastapi:
+    build:
+      context: .
+      dockerfile: FastAPI/Dockerfile.dev
+      target: development
+    volumes:
+      - ./FastAPI:/app/FastAPI
+      - ./core:/app/core
+      - ./utils:/app/utils
+      - ./database:/app/database
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      - ENVIRONMENT=development
+      - DEBUG=true
+      - FASTAPI_RELOAD=true
+      - LOG_LEVEL=DEBUG
+      - PYTHONPATH=/app
+    command: uvicorn FastAPI.main:app --host 0.0.0.0 --port 8000 --reload --log-level debug
+    stdin_open: true
+    tty: true
+    
+  # =============================================================================
+  # Qdrant - 开发环境配置
+  # =============================================================================
+  qdrant:
+    environment:
+      - QDRANT__LOG_LEVEL=DEBUG
+      - QDRANT__SERVICE__ENABLE_CORS=true
+    expose:
+      - 6333
+      - 6334
+    
+  # =============================================================================
+  # PostgreSQL Conversation Record - 开发环境配置
+  # =============================================================================
+  postgres-conversation:
+    environment:
+      - POSTGRES_DB=conversation_db
+      - POSTGRES_USER=postgres
+      - POSTGRES_HOST_AUTH_METHOD=trust
+    volumes:
+      - postgres_conversation_dev_data:/var/lib/postgresql/data
+      - ./database/init-scripts/conversation-db-init.sql:/docker-entrypoint-initdb.d/01-init.sql
+      - ./database/init-scripts/dev-conversation-data.sql:/docker-entrypoint-initdb.d/02-dev-data.sql
+    expose:
+      - 5433
+    
+  # =============================================================================
+  # Redis - 开发环境配置
+  # =============================================================================
+  redis:
+    command: redis-server --appendonly yes --loglevel verbose
+    expose:
+      - 6379
+    
+  # =============================================================================
+  # Celery Worker - 开发环境配置
+  # =============================================================================
+  celery-worker:
+    build:
+      context: .
+      dockerfile: FastAPI/Dockerfile.dev
+      target: development
+    volumes:
+      - ./FastAPI:/app/FastAPI
+      - ./core:/app/core
+      - ./utils:/app/utils
+      - ./database:/app/database
+      - ./data:/app/data
+      - ./logs:/app/logs
+    environment:
+      - ENVIRONMENT=development
+      - DEBUG=true
+      - LOG_LEVEL=DEBUG
+      - PYTHONPATH=/app
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/0
+    command: celery -A FastAPI.celery_app worker --loglevel=debug --concurrency=2 --logfile=/app/logs/celery_worker.log
+    
+  # =============================================================================
+  # Celery Beat - 开发环境配置
+  # =============================================================================
+  celery-beat:
+    build:
+      context: .
+      dockerfile: FastAPI/Dockerfile.dev
+      target: development
+    volumes:
+      - ./FastAPI:/app/FastAPI
+      - ./core:/app/core
+      - ./utils:/app/utils
+      - ./database:/app/database
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - celery_beat_dev_data:/app/celerybeat-data
+    environment:
+      - ENVIRONMENT=development
+      - DEBUG=true
+      - LOG_LEVEL=DEBUG
+      - PYTHONPATH=/app
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/0
+    command: celery -A FastAPI.celery_app beat --loglevel=debug --schedule=/app/celerybeat-data/celerybeat-schedule --logfile=/app/logs/celery_beat.log
+    
+  # =============================================================================
+  # Flower - 开发环境监控面板
+  # =============================================================================
+  flower:
+    build:
+      context: .
+      dockerfile: FastAPI/Dockerfile.dev
+      target: development
+    expose:
+      - 5555
+    environment:
+      - CELERY_BROKER_URL=redis://redis:6379/0
+      - CELERY_RESULT_BACKEND=redis://redis:6379/0
+      - FLOWER_BASIC_AUTH=admin:admin
+    command: celery -A FastAPI.celery_app flower --port=5555 --debug
+    profiles: []  # 开发环境默认启用
+
+  # =============================================================================
+  # 开发工具 - PostgreSQL 管理界面
+  # =============================================================================
+  pgadmin:
+    image: dpage/pgadmin4:latest
+    container_name: memory-pgadmin
+    environment:
+      - PGADMIN_DEFAULT_EMAIL=admin@memory.local
+      - PGADMIN_DEFAULT_PASSWORD=admin
+      - PGADMIN_LISTEN_PORT=5050
+    expose:
+      - 5050
+    volumes:
+      - pgadmin_data:/var/lib/pgadmin
+    depends_on:
+      - postgres-conversation
+    networks:
+      - memory-network
+    restart: unless-stopped
+    profiles:
+      - tools
+    
+  # =============================================================================
+  # 开发工具 - Redis 管理界面
+  # =============================================================================
+  redis-commander:
+    image: rediscommander/redis-commander:latest
+    container_name: memory-redis-commander
+    environment:
+      - REDIS_HOSTS=local:redis:6379
+      - HTTP_USER=admin
+      - HTTP_PASSWORD=admin
+    expose:
+      - 8081
+    depends_on:
+      - redis
+    networks:
+      - memory-network
+    restart: unless-stopped
+    profiles:
+      - tools
+
+# =============================================================================
+# 开发环境专用 Volumes
+# =============================================================================
+volumes:
+  postgres_conversation_dev_data:
+    driver: local
+    name: memory-postgres-conversation-dev-data
+  celery_beat_dev_data:
+    driver: local
+    name: memory-celery-beat-dev-data
+  pgadmin_data:
+    driver: local
+    name: memory-pgadmin-data 

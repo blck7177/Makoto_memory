@@ -1,0 +1,28 @@
+[
+    {
+        "timeline": [
+            {
+                "actual-time-stamp": "2025-04-25",
+                "log-time-stamp": "2025-04-28 11:15:00",
+                "events": [
+                    "吵架难受"
+                ]
+            },
+            {
+                "actual-time-stamp": "2025-04-27",
+                "log-time-stamp": "2025-04-28 11:15:00",
+                "events": [
+                    "分手通话崩溃"
+                ]
+            },
+            {
+                "actual-time-stamp": "2025-04-29",
+                "log-time-stamp": "2025-04-28 11:15:00",
+                "events": [
+                    "第一次一个人看电影也难过"
+                ]
+            }
+        ],
+        "source_file": "chat_simu_1.json"
+    }
+]

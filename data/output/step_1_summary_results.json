@@ -1,0 +1,238 @@
+[
+    {
+        "schema": "情感处理与恢复",
+        "topic": [
+            {
+                "topic-name": "分手后的情感反应",
+                "situation": [
+                    {
+                        "situation-label": "与女友分手后的失落和空虚感",
+                        "log-time-stamp": "2025-04-28 10:00:00",
+                        "actual-time-stamp": "",
+                        "Person": [
+                            "女友"
+                        ],
+                        "Emotion": [
+                            "失落",
+                            "空虚"
+                        ],
+                        "Concept": [
+                            "分手"
+                        ],
+                        "Tool": []
+                    },
+                    {
+                        "situation-label": "对自己忙碌忽视女友感到愧疚",
+                        "log-time-stamp": "2025-04-28 10:01:00",
+                        "actual-time-stamp": "",
+                        "Person": [
+                            "女友"
+                        ],
+                        "Emotion": [
+                            "愧疚"
+                        ],
+                        "Concept": [
+                            "忙碌",
+                            "忽视"
+                        ],
+                        "Tool": []
+                    },
+                    {
+                        "situation-label": "担心女友是否接受自己的改变",
+                        "log-time-stamp": "2025-04-28 11:07:00",
+                        "actual-time-stamp": "",
+                        "Person": [
+                            "女友"
+                        ],
+                        "Emotion": [
+                            "担心"
+                        ],
+                        "Concept": [
+                            "接受",
+                            "改变"
+                        ],
+                        "Tool": []
+                    },
+                    {
+                        "situation-label": "情绪波动大，想了解情绪恢复时间",
+                        "log-time-stamp": "2025-04-28 11:12:00",
+                        "actual-time-stamp": "",
+                        "Person": [],
+                        "Emotion": [
+                            "波动"
+                        ],
+                        "Concept": [
+                            "情绪恢复"
+                        ],
+                        "Tool": []
+                    },
+                    {
+                        "situation-label": "开始走出情感低谷但偶尔难受",
+                        "log-time-stamp": "2025-04-28 11:16:00",
+                        "actual-time-stamp": "",
+                        "Person": [],
+                        "Emotion": [
+                            "难受"
+                        ],
+                        "Concept": [
+                            "走出低谷"
+                        ],
+                        "Tool": []
+                    }
+                ],
+                "event": [
+                    {
+                        "event-label": "吵架难受",
+                        "log-time-stamp": "2025-04-28 11:15:00",
+                        "actual-time-stamp": "2025-04-25",
+                        "Person": [
+                            "女友"
+                        ],
+                        "Emotion": [
+                            "难受"
+                        ],
+                        "Concept": [
+                            "吵架"
+                        ],
+                        "Tool": []
+                    },
+                    {
+                        "event-label": "分手通话崩溃",
+                        "log-time-stamp": "2025-04-28 11:15:00",
+                        "actual-time-stamp": "2025-04-27",
+                        "Person": [
+                            "女友"
+                        ],
+                        "Emotion": [
+                            "崩溃"
+                        ],
+                        "Concept": [
+                            "分手"
+                        ],
+                        "Tool": []
+                    },
+                    {
+                        "event-label": "第一次一个人看电影也难过",
+                        "log-time-stamp": "2025-04-28 11:15:00",
+                        "actual-time-stamp": "2025-04-29",
+                        "Person": [],
+                        "Emotion": [
+                            "难过"
+                        ],
+                        "Concept": [
+                            "一个人"
+                        ],
+                        "Tool": []
+                    }
+                ]
+            },
+            {
+                "topic-name": "情感表达与修复",
+                "situation": [
+                    {
+                        "situation-label": "计划写信表达歉意和未来计划",
+                        "log-time-stamp": "2025-04-28 10:02:00",
+                        "actual-time-stamp": "",
+                        "Person": [
+                            "女友"
+                        ],
+                        "Emotion": [
+                            "歉意"
+                        ],
+                        "Concept": [
+                            "写信",
+                            "未来计划"
+                        ],
+                        "Tool": []
+                    },
+                    {
+                        "situation-label": "制作对比图展示过去与未来的时间投入",
+                        "log-time-stamp": "2025-04-28 11:06:00",
+                        "actual-time-stamp": "",
+                        "Person": [
+                            "女友"
+                        ],
+                        "Emotion": [],
+                        "Concept": [
+                            "时间投入"
+                        ],
+                        "Tool": [
+                            "对比图"
+                        ]
+                    }
+                ],
+                "event": []
+            },
+            {
+                "topic-name": "自我情绪管理",
+                "situation": [
+                    {
+                        "situation-label": "生成情绪波动图以分析情绪起伏",
+                        "log-time-stamp": "2025-04-28 11:09:00",
+                        "actual-time-stamp": "",
+                        "Person": [],
+                        "Emotion": [],
+                        "Concept": [
+                            "情绪波动"
+                        ],
+                        "Tool": [
+                            "情绪波动图"
+                        ]
+                    },
+                    {
+                        "situation-label": "对比分手前后情绪波动差异",
+                        "log-time-stamp": "2025-04-28 11:11:00",
+                        "actual-time-stamp": "",
+                        "Person": [],
+                        "Emotion": [],
+                        "Concept": [
+                            "情绪波动",
+                            "差异"
+                        ],
+                        "Tool": []
+                    },
+                    {
+                        "situation-label": "预测情绪恢复到平均水平的时间",
+                        "log-time-stamp": "2025-04-28 11:13:00",
+                        "actual-time-stamp": "",
+                        "Person": [],
+                        "Emotion": [],
+                        "Concept": [
+                            "情绪恢复"
+                        ],
+                        "Tool": [
+                            "线性回归"
+                        ]
+                    },
+                    {
+                        "situation-label": "记录关键触发事件以整理情绪日志",
+                        "log-time-stamp": "2025-04-28 11:15:00",
+                        "actual-time-stamp": "",
+                        "Person": [],
+                        "Emotion": [],
+                        "Concept": [
+                            "触发事件",
+                            "情绪日志"
+                        ],
+                        "Tool": []
+                    },
+                    {
+                        "situation-label": "设计情绪追踪仪表盘整合情绪与活动",
+                        "log-time-stamp": "2025-04-28 11:19:00",
+                        "actual-time-stamp": "",
+                        "Person": [],
+                        "Emotion": [],
+                        "Concept": [
+                            "情绪追踪"
+                        ],
+                        "Tool": [
+                            "仪表盘"
+                        ]
+                    }
+                ],
+                "event": []
+            }
+        ],
+        "source_file": "chat_simu_1.json"
+    }
+]
