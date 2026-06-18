@@ -1,0 +1,87 @@
+[CONVERT] Entry 0: {"phoneme":"a","start":0,"end":0.26,"viseme":"A","word":"嗯","pinyin":"n2","tone":2} → {"Type":"Aa","Time":260,"max":"0.60"}
+VideoChatAvatar.tsx:565 [CONVERT] Entry 1: {"phoneme":"sil","start":0.26,"end":1.18,"viseme":"E","word":"","pinyin":"silence","tone":5} → {"Type":"Ee","Time":920,"max":"0.60"}
+VideoChatAvatar.tsx:565 [CONVERT] Entry 2: {"phoneme":"e","start":1.18,"end":1.36,"viseme":"E","word":"这","pinyin":"zhe4","tone":4} → {"Type":"Ee","Time":180,"max":"0.60"}
+VideoChatAvatar.tsx:580 [CONVERT] Added final close mouth frame: 300ms, weight 0.12
+VideoChatAvatar.tsx:583 [CONVERT] Converted 54 frames from 53 entries (including final close)
+VideoChatAvatar.tsx:697 [TEST] Converted lip sync sequence: {original: 53, converted: 54}
+LipSyncController.ts:287 [LipSync] Starting smooth lip sync with JSON sequence (54 frames)
+LipSyncController.ts:300 [LipSync] Total sequence duration: 12340ms with smooth transitions
+VideoChatAvatar.tsx:711 [TEST] 🎬 Using UnifiedAnimationManager for scheduling: (2) [{…}, {…}]
+UnifiedAnimationManager.ts:127 [UnifiedAnimationManager] Scheduling 2 animations
+UnifiedAnimationManager.ts:136   [anim_1759710083364_0] acknowledging at +2500ms (delay: 2500ms)
+UnifiedAnimationManager.ts:136   [anim_1759710083365_1] lengthy-head-nod at +7500ms (delay: 7500ms)
+VideoChatAvatar.tsx:733 [TEST] 🎵 Playing audio + lip sync + animations
+10UnifiedAnimationManager.ts:589 [UnifiedAnimationManager] 👁️ Blinking
+UnifiedAnimationManager.ts:225 [UnifiedAnimationManager] 🎬 Triggering "acknowledging" (drift: 1ms)
+UnifiedAnimationManager.ts:564 [UnifiedAnimationManager] ⏸️ Stopping Idle
+UnifiedAnimationManager.ts:263   ⬇️⬆️ Separate fade: fadeOut 0.4s, fadeIn 0.4s (parallel)
+VRMAUniversalLoader.ts:339 
+[VRMAUniversalLoader] ▶️ Playing: acknowledging
+VRMAUniversalLoader.ts:340   Previous: idle-1
+VRMAUniversalLoader.ts:341   Options: {loop: true, fadeIn: 0.4, fadeOut: 0.4, timeScale: 1, crossFade: false}
+VRMAUniversalLoader.ts:369   ⬇️⬆️ Separate fade transition
+VRMAUniversalLoader.ts:372      Fading out "idle-1" over 0.4s
+VRMAUniversalLoader.ts:389   Loop: Yes
+VRMAUniversalLoader.ts:393   TimeScale: 1x
+VRMAUniversalLoader.ts:400   ⬆️ Fading in over 0.4s
+VRMAUniversalLoader.ts:405   ✅ Animation playing
+
+UnifiedAnimationManager.ts:284 [UnifiedAnimationManager] ⏰ Will return to Idle in 1140.0000000000002ms (duration: 1.54s, fadeOut: 0.4s)
+UnifiedAnimationManager.ts:288 [UnifiedAnimationManager] ⏰ Animation ending soon, preparing to return to Idle
+UnifiedAnimationManager.ts:296 [UnifiedAnimationManager] More animations queued, skipping Idle return
+UnifiedAnimationManager.ts:335 [UnifiedAnimationManager] ✅ Animation anim_1759710083364_0 complete
+UnifiedAnimationManager.ts:340 [UnifiedAnimationManager] Remaining animations in queue: 1
+10UnifiedAnimationManager.ts:589 [UnifiedAnimationManager] 👁️ Blinking
+UnifiedAnimationManager.ts:225 [UnifiedAnimationManager] 🎬 Triggering "lengthy-head-nod" (drift: 1ms)
+UnifiedAnimationManager.ts:263   ⬇️⬆️ Separate fade: fadeOut 0.4s, fadeIn 0.4s (parallel)
+VRMAUniversalLoader.ts:339 
+[VRMAUniversalLoader] ▶️ Playing: lengthy-head-nod
+VRMAUniversalLoader.ts:340   Previous: acknowledging
+VRMAUniversalLoader.ts:341   Options: {loop: true, fadeIn: 0.4, fadeOut: 0.4, timeScale: 1, crossFade: false}
+VRMAUniversalLoader.ts:369   ⬇️⬆️ Separate fade transition
+VRMAUniversalLoader.ts:372      Fading out "acknowledging" over 0.4s
+VRMAUniversalLoader.ts:389   Loop: Yes
+VRMAUniversalLoader.ts:393   TimeScale: 1x
+VRMAUniversalLoader.ts:400   ⬆️ Fading in over 0.4s
+VRMAUniversalLoader.ts:405   ✅ Animation playing
+
+UnifiedAnimationManager.ts:284 [UnifiedAnimationManager] ⏰ Will return to Idle in 1310ms (duration: 1.71s, fadeOut: 0.4s)
+UnifiedAnimationManager.ts:288 [UnifiedAnimationManager] ⏰ Animation ending soon, preparing to return to Idle
+UnifiedAnimationManager.ts:291 [UnifiedAnimationManager] 🔄 Starting Idle transition (parallel with fadeOut)
+UnifiedAnimationManager.ts:433 [UnifiedAnimationManager] 🔄 Starting Idle: rest
+VRMAUniversalLoader.ts:339 
+[VRMAUniversalLoader] ▶️ Playing: rest
+VRMAUniversalLoader.ts:340   Previous: lengthy-head-nod
+VRMAUniversalLoader.ts:341   Options: {loop: true, fadeIn: 0.4, fadeOut: 0.4, timeScale: 1, crossFade: false}
+VRMAUniversalLoader.ts:369   ⬇️⬆️ Separate fade transition
+VRMAUniversalLoader.ts:372      Fading out "lengthy-head-nod" over 0.4s
+VRMAUniversalLoader.ts:389   Loop: Yes
+VRMAUniversalLoader.ts:393   TimeScale: 1x
+VRMAUniversalLoader.ts:400   ⬆️ Fading in over 0.4s
+VRMAUniversalLoader.ts:405   ✅ Animation playing
+
+UnifiedAnimationManager.ts:475 [UnifiedAnimationManager] ⏰ Will switch Idle in 14.04172774078756s (total: 14.44172774078756s, fadeOut: 0.4s)
+UnifiedAnimationManager.ts:335 [UnifiedAnimationManager] ✅ Animation anim_1759710083365_1 complete
+UnifiedAnimationManager.ts:340 [UnifiedAnimationManager] Remaining animations in queue: 0
+UnifiedAnimationManager.ts:512 [UnifiedAnimationManager] 🔄 Switching Idle: rest → weight-shift
+VRMAUniversalLoader.ts:339 
+[VRMAUniversalLoader] ▶️ Playing: weight-shift
+VRMAUniversalLoader.ts:340   Previous: rest
+VRMAUniversalLoader.ts:341   Options: {loop: true, fadeIn: 0.4, fadeOut: 0.4, timeScale: 1, crossFade: false}
+VRMAUniversalLoader.ts:369   ⬇️⬆️ Separate fade transition
+VRMAUniversalLoader.ts:372      Fading out "rest" over 0.4s
+VRMAUniversalLoader.ts:389   Loop: Yes
+VRMAUniversalLoader.ts:393   TimeScale: 1x
+VRMAUniversalLoader.ts:400   ⬆️ Fading in over 0.4s
+VRMAUniversalLoader.ts:405   ✅ Animation playing
+
+UnifiedAnimationManager.ts:549 [UnifiedAnimationManager] ⏰ Next Idle switch in 14.225764463494626s
+7UnifiedAnimationManager.ts:589 [UnifiedAnimationManager] 👁️ Blinking
+LipSyncController.ts:628 [LipSync] Apply viseme directly ih: weight=0.12 * 0.60 = 0.07
+UnifiedAnimationManager.ts:589 [UnifiedAnimationManager] 👁️ Blinking
+LipSyncController.ts:628 [LipSync] Apply viseme directly ih: weight=0.12 * 0.60 = 0.07
+UnifiedAnimationManager.ts:589 [UnifiedAnimationManager] 👁️ Blinking
+LipSyncController.ts:628 [LipSync] Apply viseme directly ih: weight=0.12 * 0.60 = 0.07
+UnifiedAnimationManager.ts:589 [UnifiedAnimationManager] 👁️ Blinking
+6LipSyncController.ts:628 [LipSync] Apply viseme directly ih: weight=0.12 * 0.60 = 0.07
+LipSyncController.ts:304 [LipSync] Sequence complete, stopping

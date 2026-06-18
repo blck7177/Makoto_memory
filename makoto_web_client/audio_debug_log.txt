@@ -1,0 +1,1078 @@
+[WS 11:34:01.985] 📥 EVENT: audio_init
+websocketClient.ts:147 
+================================================================================
+websocketClient.ts:148 [WS AUDIO] 🔊 检测到音频事件: audio_init
+websocketClient.ts:149 [WS AUDIO] ⏰ 时间戳: 11:34:01.985
+websocketClient.ts:150 [WS AUDIO] 📦 完整事件结构:
+websocketClient.ts:151 {
+  "type": "audio_init",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 0,
+  "response_id": "response_410304",
+  "fmt": "wav",
+  "sample_rate": 24000,
+  "timestamp": "2025-09-30T11:34:01.971266",
+  "_routed_from": "agent",
+  "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+}
+websocketClient.ts:155 
+[WS AUDIO] 📋 提取的数据字段:
+websocketClient.ts:156   - type: audio_init
+websocketClient.ts:157   - idx: N/A
+websocketClient.ts:158   - format/fmt: wav
+websocketClient.ts:159   - sample_rate: 24000
+websocketClient.ts:160   - response_id: response_410304
+websocketClient.ts:161   - sentence_index: N/A
+websocketClient.ts:162   - duration_ms: N/A
+websocketClient.ts:174 
+[WS AUDIO] 🔍 数据嵌套检查:
+websocketClient.ts:175   - 有 data 字段: false
+websocketClient.ts:176   - 有 content 字段: false
+websocketClient.ts:177   - 顶层字段: type, user_id, execution_id, idx, response_id, fmt, sample_rate, timestamp, _routed_from, _user_id
+websocketClient.ts:184 ================================================================================
+
+websocketClient.ts:289 [WS] Routing unknown type as chat-event: audio_init
+makotoApi.ts:154 
+[API 11:34:01.990] 📨 Event #87: audio_init
+makotoApi.ts:193 
+********************************************************************************
+makotoApi.ts:194 [API AUDIO] 🎵 API层捕获音频事件: audio_init
+makotoApi.ts:195 [API AUDIO] 📦 MakotoEvent 结构:
+makotoApi.ts:196 {
+  "type": "audio_init",
+  "data": {
+    "type": "audio_init",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 0,
+    "response_id": "response_410304",
+    "fmt": "wav",
+    "sample_rate": 24000,
+    "timestamp": "2025-09-30T11:34:01.971266",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "response_id": "response_410304",
+  "idx": 0,
+  "_raw": {
+    "type": "audio_init",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 0,
+    "response_id": "response_410304",
+    "fmt": "wav",
+    "sample_rate": 24000,
+    "timestamp": "2025-09-30T11:34:01.971266",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  }
+}
+makotoApi.ts:197 [API AUDIO] 📊 原始 data 对象:
+makotoApi.ts:198 {
+  "type": "audio_init",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 0,
+  "response_id": "response_410304",
+  "fmt": "wav",
+  "sample_rate": 24000,
+  "timestamp": "2025-09-30T11:34:01.971266",
+  "_routed_from": "agent",
+  "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+}
+makotoApi.ts:201 
+[API AUDIO] 📈 队列状态:
+makotoApi.ts:202   - 队列长度: 1
+makotoApi.ts:203   - 期待音频: true
+makotoApi.ts:204   - 音频已接收: false
+makotoApi.ts:205   - 所有音频完成: false
+makotoApi.ts:206   - 音频响应ID集合: []
+makotoApi.ts:209 
+[API AUDIO] 🔍 字段详情:
+makotoApi.ts:210   - event.type: audio_init
+makotoApi.ts:211   - event.response_id: response_410304
+makotoApi.ts:212   - event.idx: N/A
+makotoApi.ts:213   - data.response_id: response_410304
+makotoApi.ts:214   - data.sentence_index: N/A
+makotoApi.ts:215   - data.idx: N/A
+makotoApi.ts:227 ********************************************************************************
+
+makotoApi.ts:259 [API] ⚠️ 检测到 V4 音频事件: audio_init - 这不应该出现!
+ChatPage.tsx:413 
+[UI 11:34:01.991] 📥 Event #87: audio_init
+ChatPage.tsx:936 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ChatPage.tsx:937 [UI AUDIO] ❌ 检测到 V4 音频事件: audio_init
+ChatPage.tsx:938 [UI AUDIO] 这不应该出现! 完整事件:
+ChatPage.tsx:939 {
+  "type": "audio_init",
+  "data": {
+    "type": "audio_init",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 0,
+    "response_id": "response_410304",
+    "fmt": "wav",
+    "sample_rate": 24000,
+    "timestamp": "2025-09-30T11:34:01.971266",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "response_id": "response_410304",
+  "idx": 0,
+  "_raw": {
+    "type": "audio_init",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 0,
+    "response_id": "response_410304",
+    "fmt": "wav",
+    "sample_rate": 24000,
+    "timestamp": "2025-09-30T11:34:01.971266",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "_id": "aaeb07f1-54f9-4cb2-aafc-d742e6ac6e4b"
+}
+ChatPage.tsx:940 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+websocketClient.ts:143 
+[WS 11:34:01.992] 📥 EVENT: audio_chunk
+websocketClient.ts:147 
+================================================================================
+websocketClient.ts:148 [WS AUDIO] 🔊 检测到音频事件: audio_chunk
+websocketClient.ts:149 [WS AUDIO] ⏰ 时间戳: 11:34:01.992
+websocketClient.ts:150 [WS AUDIO] 📦 完整事件结构:
+websocketClient.ts:151 {
+  "type": "audio_chunk",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 0,
+  "response_id": "response_410304",
+  "data": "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///
+websocketClient.ts:155 
+[WS AUDIO] 📋 提取的数据字段:
+websocketClient.ts:156   - type: audio_chunk
+websocketClient.ts:157   - idx: N/A
+websocketClient.ts:158   - format/fmt: N/A
+websocketClient.ts:159   - sample_rate: N/A
+websocketClient.ts:160   - response_id: response_410304
+websocketClient.ts:161   - sentence_index: N/A
+websocketClient.ts:162   - duration_ms: N/A
+websocketClient.ts:167   - audio_data length: 75420 字符
+websocketClient.ts:168   - audio_data preview: SUQzBAAAAAAAIlRTU0UAAAAOAAADTGF2ZjYxLjcuMTAwAAAAAA...
+websocketClient.ts:174 
+[WS AUDIO] 🔍 数据嵌套检查:
+websocketClient.ts:175   - 有 data 字段: true
+websocketClient.ts:176   - 有 content 字段: false
+websocketClient.ts:177   - 顶层字段: type, user_id, execution_id, idx, response_id, data, timestamp, _routed_from, _user_id
+websocketClient.ts:179   - data 内字段: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 821, 822, 823, 824, 825, 826, 827, 828, 829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841, 842, 843, 844, 845, 846, 847, 848, 849, 850, 851, 852, 853, 854, 855, 856, 857, 858, 859, 860, 861, 862, 863, 864, 865, 866, 867, 868, 869, 870, 871, 872, 873, 874, 875, 876, 877, 878, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 889, 890, 891, 892, 893, 894, 895, 896, 897, 898, 899, 900, 901, 902, 903, 904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920, 921, 922, 923, 924, 925, 926, 927, 928, 929, 930, 931, 932, 933, 934, 935, 936, 937, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 965, 966, 967, 968, 969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, 996, 997, 998, 999, 1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 
+websocketClient.ts:184 ================================================================================
+
+websocketClient.ts:289 [WS] Routing unknown type as chat-event: audio_chunk
+makotoApi.ts:154 
+[API 11:34:02.008] 📨 Event #88: audio_chunk
+makotoApi.ts:193 
+********************************************************************************
+makotoApi.ts:194 [API AUDIO] 🎵 API层捕获音频事件: audio_chunk
+makotoApi.ts:195 [API AUDIO] 📦 MakotoEvent 结构:
+makotoApi.ts:196 {
+  "type": "audio_chunk",
+  "data": "SUQzBAAAAAAAIlRTU0UAAAAOAAADTGF2ZjYxLjcuMTAwAAAAAAAAAAAAAAD/+7jAAAAAAAAAAAAAAAAAAAAAAABYaW5nAAAADwAAAGwAANzIAAkNEBQXGh0fISMlKC0vMjQ2OTs+QENGSE1PUlVXWlxeYGJlZ2lvcnV3enx/gYOFh4qPkpSWmZueoaOmqKuus7S2ubu9wMLEx8nM0dTX2t7g4+Xn6evu8PX3+fr6+/z8/f7+/wAAAABMYXZjNjEuMTkAAAAAAAAAAAAAAAAkBkAAAAAAAADcyIRBi/oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/+5jEAAAEwAL8AIAAAdqQ4rSTDTly/fW84GKJd977ZyQ/ret8QOQJ5eoa/8vW9xw///8p8v/////o6Ii20ZUE2k42J9gRnDCMgMMk/d3D0lyF2IRTvTJekL8bDtNAhup9/tu/OKOlFn6CHfAYMEfd7x4lmx+dXDHS2cuzXzNGFCJIMgG1mdLifeOID3cc0JYEv8Ti8xJ7nWw5zrXu/f9/zP+qdlZ2+e8//d9j1nv/3fzapEdqcSzhRbZXl4STic5picD0DEQxD10gRDyTt7n0g4tkrW5Xm2xkrQvbmyVMBGD4LYDEM8uYWgiQMtB1zEBUiJCtyrC+6w6EtXd6YiE7F4Ak1yMOAyhIhMsvGv5Oi7TxJgjkRGXKYIvPBzA+Zk9CPFhgsjZaWQ3Xkt9YwcGB5Ttxpg82938rW9r3f+k/O3bXvvuYZ/6+5pYZnZEi1JK/ZLXpHLV2qp/fPn/upy3Nj/XaYvLL4zfOfZX1BDzK74Of7WBj9u0ldSQLQ2L+v06FKosHAkwaByYBUZlYhGLAcqe0YpBIVAjEACCy1KsQGAgFA7IwIDkhSUEFYAQQmAwGg8WAeyowGFzEYLMQiMxiaxJKmBAYZkKhlItmnxyCQOa5HJsixGwCobJL5iBSGdBQZQbQsvWToWiIJmEQMQkIz0jjRRoHiCYMDBgMRmGw6OiAWGhixaHNocFHecdX4UH5ssWiAWmRRjLTGwcBhYNQEIyqWTNzOMvFEySYTB4sEA5MmDs0iUzKToOeUI2UHDT/+5jExwAYJQsZp+GWjkjEozXNJ8wKHMJlIzwjDVRuGh+YzJpg0QA0fgYpGUDoZaCwCAGQEEIZBRjBbAwqMzZ81YA52A9mQ/dk141JNPEAhzGoQcCKhc05UdAuGicaxIYoElaLIzBBDMHA6GYocPAEyDKCkxF7iQItA08kEIUPwhmWTfpu8ugBxJM4aMoGBQGH0vKFQ97T4bkslK8fBn917OE0o5cI0rnqXjidP1iSeGaT3NbbjuK+5KvXbTassz8qkl0lIISiUFJ5OVKHInKlbcaK741CUMgszOpostxVANyXbN9BLbN0gtK9gdVubTm6I5CgOGBysiwLkqAzD4t8yRIdxlogoAtL0LaMBnQcEAUCFgAcAlegATMRDwYILpEA2sYWHDBwMoDzBTIqEaYxjAQDiww4cNiVSE/NNXzHJIGBQoWGtEhmJcawMGPHIuVFboCjg9vTDyEqkhlCwb0rHdFp76ybmUGXCI4+nN45hAYPSZn0aZPmSYliaafBeYwEobnMwctoabTnOZxwSYiJcZ1oeZKMEaCD+EHcZqC0QFYZ6G8YgEAYKg4Y4DAcVMEgad2RgBIM5VzOxcwwxM1ITDMQwqgOyHDlsY15ECp6ZgoGEBBhAEYSTGcHBtR4AggxByFqkzFnOXewUWmXgoYoAUhM6NgKHCNJMfGAM0GBpppoWpWYyCmNARmAkFzkFAxcEt8zgwgCMIBAMHojFoEJCV4WCEeWYLRDgB93/QlrHpHbsYWMKtypeyvY56wyxyv/+7jEsoA16ichrfd8BYhE5X2tm5z/S2K1S5+VPy7zdzVu5rVTmsK+F+/n3nLdS5j+sM91am87+NikldT8N3MLlNlXpP3y5rPCb7/N5/W+vlu7U/GrXp+YUu9XuV6lTK4OTYVMgAAABnIswiLJop6KnXU+yC7iuy+EShDw0DyShUyu4EeeVvk3k/E3Ht7giDY9ebmgcnOXRHQQIEsVLhmMLCQNU5ZoBAghEhLUvEYYSGgJMZkihUpuGOEDjWFxcGYhuaogTKDHFwNEIt5khZ1VBqTZx05j0BrgYlzM8+Ctcyag6Ww6w4QyzLmYxUMNZQzTSY0RlOWUwkVHEgKSppYSZeGmKmpvEITkhqBSY4DGbEhjg8YybGUi4XHjYxcYExoLMtLTCAY1s1EB0YYHmHBxoYABAFPEKCSTYcJkQAKj5j4iYONhhWYOWkyUVkScgAIlUQcMGSmbjNQC4UnKGC6JxIPGMAKJBhozGHyk8UXAjw76cNO/9fUiYcnLwDAcWkU/DeGVSZw33//n////////7TVHbzW5mP2/7zlZ+/tpx3l79RjrSOz+epTo9i1JInmtJXajtqeW5FOKD59OjXd2gqqpdTRDQgAAAAvEpQhDI8kApSxMlnq0HpbC4TnyFtmWtZizjsHk7hQ3JJRDEsh2ekMgpImsO39tQIiLiwIv8YEerUwAt8lyYIYUOUNDHnWlmVHiggtuaElAhrlSAARBknBkwZZUcIcOFzBGxyWGKTgEzxFA8McUEcdKbcUZV0Z4+aQca8UF8x4TpuaQwWjGqSM8qgUBJiyNkJOMEk83iYDkBKGQyaFBpgRcmjhGIEOYSLZlwIg5YmUBeYNGBkogGAi0ZDG4yKjLg6M+C00SCRkAGFh0YUQBnIwjJIMSjsyKGzAI+BAMMOAFAeChICBEEDNM4WHxQkVYTFIWCgKMEhIFDUSCaMJZUIBSQxAFhGCFvmJQYFAaIQcFgEwlKZnC9mqEgTIQW3VNtg8EM/pFKqf3MhMDfQwPc1yx////////////Xq3ala0ovB4mStaH+s1TLcr9A7Xb6fOEZ3aZG112+kdXAdz4Pys723i+jzTNlzEf4ounamZCMwIzkKmlMsbo4qNrOY4xBYV2sZawyBLLpuzeYy77/PJGXylUpsT/+6jEzwDugiUr7XDc5bnEZXmdj2U7J3CmFaF3xdAWCQGAgkdUg9QVkAs5BUrXKCkGEojcFMMgsiYSiAMKHCEsCYAZU/nTb7HcA5AeINXRjQRk2eHmTDAMztKLfmehpjwiAggyk7McVwqYGVJpjLCbktGVPoUtjXOE4cpNtHCUwPC2jYFc7EHNVpTmB43IqMTlDSQcxoZMlRjNws2QGTVDqw3MkEbgbi0mLpZuKAYACkBsSmpvkiYwJG0Cxt5KCB8kLjGkozwkMNGTIS80oSM6HDAAMyokDlMCmphA8YQ5g4nMRGzBAYxE4IosxAdJk9PUzQpRaFk0qAgXBVDk3EkACGL9QFNKQfQcgYvgoIlq3J5k3nPaTKJc+VNW3Yxw5//////////54IywhEHEoQJgMfIGzbmO4o3s83PN3M8BNgo/6iWgYIBEIRRZKHIfkVXTUl+h4gYYhEIVhnh1VCEAAAALyZHYeN9lnUi6BgE2FLJ4nin5KxuENOarYfV4nZiskpovH5uX6iTwPO574CwFxG1RmYmEAwgI1JMEaGxcxwFv0A44NLdBQWGHjRky0ACNGGTgVcFV5lgBoVxkzYoUBwo2Rc3zUiJmrLGZHiGqYOgcECApRq2pn+JujBkaJryRkwvGSROYJSZi4xHB3YaWA5lo4mmVaKKcaMxmpDAAiG0zoayD5m4mmQhoQio0cVDMo5MgkwxucTNhYEIPAAGM9GQGIsBI41cuDK5XMOqAy6NjIh4M/lEwgJTIADEI6AIUMLhoAisMLxCDzD4tMfgsCiQwoDDNgvAhNMOAcGDkw6BVBAANQqSRUrGDQABBOYaA5gQSmFiEEAgLAkwMC1bZeYKBRasQAVCJK1U7ttxTTSWSVTqbq6KwT/u/fxl9TWe///////////aNpLGfXutcsgTqvjznxz8R/nO7ve/0cgq22blW908agY7YeZe6Q+v/+7jEuwDwEicr7XDc5d/E5XmuG5xe6Va+x2wbvxfOepVUkzMgDL6GTYIk1t93+YU5UAS1c0vh+C4NisrikdbnBVHK41GIY0+0pgSI6g
+makotoApi.ts:197 [API AUDIO] 📊 原始 data 对象:
+makotoApi.ts:198 {
+  "type": "audio_chunk",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 0,
+  "response_id": "response_410304",
+  "data": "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///
+makotoApi.ts:201 
+[API AUDIO] 📈 队列状态:
+makotoApi.ts:202   - 队列长度: 1
+makotoApi.ts:203   - 期待音频: true
+makotoApi.ts:204   - 音频已接收: false
+makotoApi.ts:205   - 所有音频完成: false
+makotoApi.ts:206   - 音频响应ID集合: []
+makotoApi.ts:209 
+[API AUDIO] 🔍 字段详情:
+makotoApi.ts:210   - event.type: audio_chunk
+makotoApi.ts:211   - event.response_id: response_410304
+makotoApi.ts:212   - event.idx: N/A
+makotoApi.ts:213   - data.response_id: response_410304
+makotoApi.ts:214   - data.sentence_index: N/A
+makotoApi.ts:215   - data.idx: N/A
+makotoApi.ts:220   - 音频数据长度: 75420
+makotoApi.ts:221   - 音频数据预览: SUQzBAAAAAAAIlRTU0UAAAAOAAADTGF2ZjYxLjcuMTAwAAAAAA...
+makotoApi.ts:227 ********************************************************************************
+
+makotoApi.ts:259 [API] ⚠️ 检测到 V4 音频事件: audio_chunk - 这不应该出现!
+websocketClient.ts:143 
+[WS 11:34:02.012] 📥 EVENT: audio_end
+websocketClient.ts:147 
+================================================================================
+websocketClient.ts:148 [WS AUDIO] 🔊 检测到音频事件: audio_end
+websocketClient.ts:149 [WS AUDIO] ⏰ 时间戳: 11:34:02.012
+websocketClient.ts:150 [WS AUDIO] 📦 完整事件结构:
+websocketClient.ts:151 {
+  "type": "audio_end",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 0,
+  "response_id": "response_410304",
+  "duration_ms": 2777.947876995313,
+  "timestamp": "2025-09-30T11:34:01.971266",
+  "_routed_from": "agent",
+  "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+}
+websocketClient.ts:155 
+[WS AUDIO] 📋 提取的数据字段:
+websocketClient.ts:156   - type: audio_end
+websocketClient.ts:157   - idx: N/A
+websocketClient.ts:158   - format/fmt: N/A
+websocketClient.ts:159   - sample_rate: N/A
+websocketClient.ts:160   - response_id: response_410304
+websocketClient.ts:161   - sentence_index: N/A
+websocketClient.ts:162   - duration_ms: 2777.947876995313
+websocketClient.ts:174 
+[WS AUDIO] 🔍 数据嵌套检查:
+websocketClient.ts:175   - 有 data 字段: false
+websocketClient.ts:176   - 有 content 字段: false
+websocketClient.ts:177   - 顶层字段: type, user_id, execution_id, idx, response_id, duration_ms, timestamp, _routed_from, _user_id
+websocketClient.ts:184 ================================================================================
+
+websocketClient.ts:289 [WS] Routing unknown type as chat-event: audio_end
+makotoApi.ts:154 
+[API 11:34:02.013] 📨 Event #89: audio_end
+makotoApi.ts:193 
+********************************************************************************
+makotoApi.ts:194 [API AUDIO] 🎵 API层捕获音频事件: audio_end
+makotoApi.ts:195 [API AUDIO] 📦 MakotoEvent 结构:
+makotoApi.ts:196 {
+  "type": "audio_end",
+  "data": {
+    "type": "audio_end",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 0,
+    "response_id": "response_410304",
+    "duration_ms": 2777.947876995313,
+    "timestamp": "2025-09-30T11:34:01.971266",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "response_id": "response_410304",
+  "idx": 0,
+  "_raw": {
+    "type": "audio_end",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 0,
+    "response_id": "response_410304",
+    "duration_ms": 2777.947876995313,
+    "timestamp": "2025-09-30T11:34:01.971266",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  }
+}
+makotoApi.ts:197 [API AUDIO] 📊 原始 data 对象:
+makotoApi.ts:198 {
+  "type": "audio_end",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 0,
+  "response_id": "response_410304",
+  "duration_ms": 2777.947876995313,
+  "timestamp": "2025-09-30T11:34:01.971266",
+  "_routed_from": "agent",
+  "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+}
+makotoApi.ts:201 
+[API AUDIO] 📈 队列状态:
+makotoApi.ts:202   - 队列长度: 2
+makotoApi.ts:203   - 期待音频: true
+makotoApi.ts:204   - 音频已接收: false
+makotoApi.ts:205   - 所有音频完成: false
+makotoApi.ts:206   - 音频响应ID集合: []
+makotoApi.ts:209 
+[API AUDIO] 🔍 字段详情:
+makotoApi.ts:210   - event.type: audio_end
+makotoApi.ts:211   - event.response_id: response_410304
+makotoApi.ts:212   - event.idx: N/A
+makotoApi.ts:213   - data.response_id: response_410304
+makotoApi.ts:214   - data.sentence_index: N/A
+makotoApi.ts:215   - data.idx: N/A
+makotoApi.ts:227 ********************************************************************************
+
+makotoApi.ts:259 [API] ⚠️ 检测到 V4 音频事件: audio_end - 这不应该出现!
+ChatPage.tsx:413 
+[UI 11:34:02.014] 📥 Event #88: audio_chunk
+ChatPage.tsx:936 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ChatPage.tsx:937 [UI AUDIO] ❌ 检测到 V4 音频事件: audio_chunk
+ChatPage.tsx:938 [UI AUDIO] 这不应该出现! 完整事件:
+ChatPage.tsx:939 {
+  "type": "audio_chunk",
+  "data": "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
+ChatPage.tsx:940 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+ChatPage.tsx:413 
+[UI 11:34:02.015] 📥 Event #89: audio_end
+ChatPage.tsx:936 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ChatPage.tsx:937 [UI AUDIO] ❌ 检测到 V4 音频事件: audio_end
+ChatPage.tsx:938 [UI AUDIO] 这不应该出现! 完整事件:
+ChatPage.tsx:939 {
+  "type": "audio_end",
+  "data": {
+    "type": "audio_end",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 0,
+    "response_id": "response_410304",
+    "duration_ms": 2777.947876995313,
+    "timestamp": "2025-09-30T11:34:01.971266",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "response_id": "response_410304",
+  "idx": 0,
+  "_raw": {
+    "type": "audio_end",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 0,
+    "response_id": "response_410304",
+    "duration_ms": 2777.947876995313,
+    "timestamp": "2025-09-30T11:34:01.971266",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "_id": "0293d754-71aa-47bc-935e-e832fe905004"
+}
+ChatPage.tsx:940 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+websocketClient.ts:143 
+[WS 11:34:03.484] 📥 EVENT: audio_init
+websocketClient.ts:147 
+================================================================================
+websocketClient.ts:148 [WS AUDIO] 🔊 检测到音频事件: audio_init
+websocketClient.ts:149 [WS AUDIO] ⏰ 时间戳: 11:34:03.484
+websocketClient.ts:150 [WS AUDIO] 📦 完整事件结构:
+websocketClient.ts:151 {
+  "type": "audio_init",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 1,
+  "response_id": "response_410304",
+  "fmt": "wav",
+  "sample_rate": 24000,
+  "timestamp": "2025-09-30T11:34:03.457574",
+  "_routed_from": "agent",
+  "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+}
+websocketClient.ts:155 
+[WS AUDIO] 📋 提取的数据字段:
+websocketClient.ts:156   - type: audio_init
+websocketClient.ts:157   - idx: 1
+websocketClient.ts:158   - format/fmt: wav
+websocketClient.ts:159   - sample_rate: 24000
+websocketClient.ts:160   - response_id: response_410304
+websocketClient.ts:161   - sentence_index: N/A
+websocketClient.ts:162   - duration_ms: N/A
+websocketClient.ts:174 
+[WS AUDIO] 🔍 数据嵌套检查:
+websocketClient.ts:175   - 有 data 字段: false
+websocketClient.ts:176   - 有 content 字段: false
+websocketClient.ts:177   - 顶层字段: type, user_id, execution_id, idx, response_id, fmt, sample_rate, timestamp, _routed_from, _user_id
+websocketClient.ts:184 ================================================================================
+
+websocketClient.ts:289 [WS] Routing unknown type as chat-event: audio_init
+makotoApi.ts:154 
+[API 11:34:03.485] 📨 Event #90: audio_init
+makotoApi.ts:193 
+********************************************************************************
+makotoApi.ts:194 [API AUDIO] 🎵 API层捕获音频事件: audio_init
+makotoApi.ts:195 [API AUDIO] 📦 MakotoEvent 结构:
+makotoApi.ts:196 {
+  "type": "audio_init",
+  "data": {
+    "type": "audio_init",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 1,
+    "response_id": "response_410304",
+    "fmt": "wav",
+    "sample_rate": 24000,
+    "timestamp": "2025-09-30T11:34:03.457574",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "response_id": "response_410304",
+  "idx": 1,
+  "_raw": {
+    "type": "audio_init",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 1,
+    "response_id": "response_410304",
+    "fmt": "wav",
+    "sample_rate": 24000,
+    "timestamp": "2025-09-30T11:34:03.457574",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  }
+}
+makotoApi.ts:197 [API AUDIO] 📊 原始 data 对象:
+makotoApi.ts:198 {
+  "type": "audio_init",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 1,
+  "response_id": "response_410304",
+  "fmt": "wav",
+  "sample_rate": 24000,
+  "timestamp": "2025-09-30T11:34:03.457574",
+  "_routed_from": "agent",
+  "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+}
+makotoApi.ts:201 
+[API AUDIO] 📈 队列状态:
+makotoApi.ts:202   - 队列长度: 1
+makotoApi.ts:203   - 期待音频: true
+makotoApi.ts:204   - 音频已接收: false
+makotoApi.ts:205   - 所有音频完成: false
+makotoApi.ts:206   - 音频响应ID集合: []
+makotoApi.ts:209 
+[API AUDIO] 🔍 字段详情:
+makotoApi.ts:210   - event.type: audio_init
+makotoApi.ts:211   - event.response_id: response_410304
+makotoApi.ts:212   - event.idx: 1
+makotoApi.ts:213   - data.response_id: response_410304
+makotoApi.ts:214   - data.sentence_index: N/A
+makotoApi.ts:215   - data.idx: 1
+makotoApi.ts:227 ********************************************************************************
+
+makotoApi.ts:259 [API] ⚠️ 检测到 V4 音频事件: audio_init - 这不应该出现!
+ChatPage.tsx:413 
+[UI 11:34:03.492] 📥 Event #90: audio_init
+ChatPage.tsx:936 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ChatPage.tsx:937 [UI AUDIO] ❌ 检测到 V4 音频事件: audio_init
+ChatPage.tsx:938 [UI AUDIO] 这不应该出现! 完整事件:
+ChatPage.tsx:939 {
+  "type": "audio_init",
+  "data": {
+    "type": "audio_init",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 1,
+    "response_id": "response_410304",
+    "fmt": "wav",
+    "sample_rate": 24000,
+    "timestamp": "2025-09-30T11:34:03.457574",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "response_id": "response_410304",
+  "idx": 1,
+  "_raw": {
+    "type": "audio_init",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 1,
+    "response_id": "response_410304",
+    "fmt": "wav",
+    "sample_rate": 24000,
+    "timestamp": "2025-09-30T11:34:03.457574",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "_id": "dd2e3748-6e63-454d-92fe-670b2d0f8255"
+}
+ChatPage.tsx:940 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+websocketClient.ts:143 
+[WS 11:34:03.497] 📥 EVENT: audio_chunk
+websocketClient.ts:147 
+================================================================================
+websocketClient.ts:148 [WS AUDIO] 🔊 检测到音频事件: audio_chunk
+websocketClient.ts:149 [WS AUDIO] ⏰ 时间戳: 11:34:03.497
+websocketClient.ts:150 [WS AUDIO] 📦 完整事件结构:
+websocketClient.ts:151 {
+  "type": "audio_chunk",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 1,
+  "response_id": "response_410304",
+  "data": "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
+websocketClient.ts:155 
+[WS AUDIO] 📋 提取的数据字段:
+websocketClient.ts:156   - type: audio_chunk
+websocketClient.ts:157   - idx: 1
+websocketClient.ts:158   - format/fmt: N/A
+websocketClient.ts:159   - sample_rate: N/A
+websocketClient.ts:160   - response_id: response_410304
+websocketClient.ts:161   - sentence_index: N/A
+websocketClient.ts:162   - duration_ms: N/A
+websocketClient.ts:167   - audio_data length: 163356 字符
+websocketClient.ts:168   - audio_data preview: SUQzBAAAAAAAIlRTU0UAAAAOAAADTGF2ZjYxLjcuMTAwAAAAAA...
+websocketClient.ts:174 
+[WS AUDIO] 🔍 数据嵌套检查:
+websocketClient.ts:175   - 有 data 字段: true
+websocketClient.ts:176   - 有 content 字段: false
+websocketClient.ts:177   - 顶层字段: type, user_id, execution_id, idx, response_id, data, timestamp, _routed_from, _user_id
+websocketClient.ts:179   - data 内字段: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 821, 822, 823, 824, 825, 826, 827, 828, 829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841, 842, 843, 844, 845, 846, 847, 848, 849, 850, 851, 852, 853, 854, 855, 856, 857, 858, 859, 860, 861, 862, 863, 864, 865, 866, 867, 868, 869, 870, 871, 872, 873, 874, 875, 876, 877, 878, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 889, 890, 891, 892, 893, 894, 895, 896, 897, 898, 899, 900, 901, 902, 903, 904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920, 921, 922, 923, 924, 925, 926, 927, 928, 929, 930, 931, 932, 933, 934, 935, 936, 937, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 965, 966, 967, 968, 969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, 996, 997, 998, 999, 1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 
+websocketClient.ts:184 ================================================================================
+
+websocketClient.ts:289 [WS] Routing unknown type as chat-event: audio_chunk
+makotoApi.ts:154 
+[API 11:34:03.527] 📨 Event #91: audio_chunk
+makotoApi.ts:193 
+********************************************************************************
+makotoApi.ts:194 [API AUDIO] 🎵 API层捕获音频事件: audio_chunk
+makotoApi.ts:195 [API AUDIO] 📦 MakotoEvent 结构:
+makotoApi.ts:196 {
+  "type": "audio_chunk",
+  "data": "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
+makotoApi.ts:197 [API AUDIO] 📊 原始 data 对象:
+makotoApi.ts:198 {
+  "type": "audio_chunk",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 1,
+  "response_id": "response_410304",
+  "data": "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
+makotoApi.ts:201 
+[API AUDIO] 📈 队列状态:
+makotoApi.ts:202   - 队列长度: 1
+makotoApi.ts:203   - 期待音频: true
+makotoApi.ts:204   - 音频已接收: false
+makotoApi.ts:205   - 所有音频完成: false
+makotoApi.ts:206   - 音频响应ID集合: []
+makotoApi.ts:209 
+[API AUDIO] 🔍 字段详情:
+makotoApi.ts:210   - event.type: audio_chunk
+makotoApi.ts:211   - event.response_id: response_410304
+makotoApi.ts:212   - event.idx: 1
+makotoApi.ts:213   - data.response_id: response_410304
+makotoApi.ts:214   - data.sentence_index: N/A
+makotoApi.ts:215   - data.idx: 1
+makotoApi.ts:220   - 音频数据长度: 163356
+makotoApi.ts:221   - 音频数据预览: SUQzBAAAAAAAIlRTU0UAAAAOAAADTGF2ZjYxLjcuMTAwAAAAAA...
+makotoApi.ts:227 ********************************************************************************
+
+makotoApi.ts:259 [API] ⚠️ 检测到 V4 音频事件: audio_chunk - 这不应该出现!
+websocketClient.ts:143 
+[WS 11:34:03.530] 📥 EVENT: audio_end
+websocketClient.ts:147 
+================================================================================
+websocketClient.ts:148 [WS AUDIO] 🔊 检测到音频事件: audio_end
+websocketClient.ts:149 [WS AUDIO] ⏰ 时间戳: 11:34:03.530
+websocketClient.ts:150 [WS AUDIO] 📦 完整事件结构:
+websocketClient.ts:151 {
+  "type": "audio_end",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 1,
+  "response_id": "response_410304",
+  "duration_ms": 3511.367835002602,
+  "timestamp": "2025-09-30T11:34:03.457574",
+  "_routed_from": "agent",
+  "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+}
+websocketClient.ts:155 
+[WS AUDIO] 📋 提取的数据字段:
+websocketClient.ts:156   - type: audio_end
+websocketClient.ts:157   - idx: 1
+websocketClient.ts:158   - format/fmt: N/A
+websocketClient.ts:159   - sample_rate: N/A
+websocketClient.ts:160   - response_id: response_410304
+websocketClient.ts:161   - sentence_index: N/A
+websocketClient.ts:162   - duration_ms: 3511.367835002602
+websocketClient.ts:174 
+[WS AUDIO] 🔍 数据嵌套检查:
+websocketClient.ts:175   - 有 data 字段: false
+websocketClient.ts:176   - 有 content 字段: false
+websocketClient.ts:177   - 顶层字段: type, user_id, execution_id, idx, response_id, duration_ms, timestamp, _routed_from, _user_id
+websocketClient.ts:184 ================================================================================
+
+websocketClient.ts:289 [WS] Routing unknown type as chat-event: audio_end
+makotoApi.ts:154 
+[API 11:34:03.530] 📨 Event #92: audio_end
+makotoApi.ts:193 
+********************************************************************************
+makotoApi.ts:194 [API AUDIO] 🎵 API层捕获音频事件: audio_end
+makotoApi.ts:195 [API AUDIO] 📦 MakotoEvent 结构:
+makotoApi.ts:196 {
+  "type": "audio_end",
+  "data": {
+    "type": "audio_end",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 1,
+    "response_id": "response_410304",
+    "duration_ms": 3511.367835002602,
+    "timestamp": "2025-09-30T11:34:03.457574",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "response_id": "response_410304",
+  "idx": 1,
+  "_raw": {
+    "type": "audio_end",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 1,
+    "response_id": "response_410304",
+    "duration_ms": 3511.367835002602,
+    "timestamp": "2025-09-30T11:34:03.457574",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  }
+}
+makotoApi.ts:197 [API AUDIO] 📊 原始 data 对象:
+makotoApi.ts:198 {
+  "type": "audio_end",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 1,
+  "response_id": "response_410304",
+  "duration_ms": 3511.367835002602,
+  "timestamp": "2025-09-30T11:34:03.457574",
+  "_routed_from": "agent",
+  "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+}
+makotoApi.ts:201 
+[API AUDIO] 📈 队列状态:
+makotoApi.ts:202   - 队列长度: 2
+makotoApi.ts:203   - 期待音频: true
+makotoApi.ts:204   - 音频已接收: false
+makotoApi.ts:205   - 所有音频完成: false
+makotoApi.ts:206   - 音频响应ID集合: []
+makotoApi.ts:209 
+[API AUDIO] 🔍 字段详情:
+makotoApi.ts:210   - event.type: audio_end
+makotoApi.ts:211   - event.response_id: response_410304
+makotoApi.ts:212   - event.idx: 1
+makotoApi.ts:213   - data.response_id: response_410304
+makotoApi.ts:214   - data.sentence_index: N/A
+makotoApi.ts:215   - data.idx: 1
+makotoApi.ts:227 ********************************************************************************
+
+makotoApi.ts:259 [API] ⚠️ 检测到 V4 音频事件: audio_end - 这不应该出现!
+ChatPage.tsx:413 
+[UI 11:34:03.531] 📥 Event #91: audio_chunk
+ChatPage.tsx:936 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ChatPage.tsx:937 [UI AUDIO] ❌ 检测到 V4 音频事件: audio_chunk
+ChatPage.tsx:938 [UI AUDIO] 这不应该出现! 完整事件:
+ChatPage.tsx:939 {
+  "type": "audio_chunk",
+  "data": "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
+ChatPage.tsx:940 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+ChatPage.tsx:413 
+[UI 11:34:03.533] 📥 Event #92: audio_end
+ChatPage.tsx:936 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ChatPage.tsx:937 [UI AUDIO] ❌ 检测到 V4 音频事件: audio_end
+ChatPage.tsx:938 [UI AUDIO] 这不应该出现! 完整事件:
+ChatPage.tsx:939 {
+  "type": "audio_end",
+  "data": {
+    "type": "audio_end",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 1,
+    "response_id": "response_410304",
+    "duration_ms": 3511.367835002602,
+    "timestamp": "2025-09-30T11:34:03.457574",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "response_id": "response_410304",
+  "idx": 1,
+  "_raw": {
+    "type": "audio_end",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 1,
+    "response_id": "response_410304",
+    "duration_ms": 3511.367835002602,
+    "timestamp": "2025-09-30T11:34:03.457574",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "_id": "8e99b7ad-5072-4ccb-a2bb-cecbc300fc28"
+}
+ChatPage.tsx:940 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+websocketClient.ts:143 
+[WS 11:34:03.588] 📥 EVENT: audio_init
+websocketClient.ts:147 
+================================================================================
+websocketClient.ts:148 [WS AUDIO] 🔊 检测到音频事件: audio_init
+websocketClient.ts:149 [WS AUDIO] ⏰ 时间戳: 11:34:03.588
+websocketClient.ts:150 [WS AUDIO] 📦 完整事件结构:
+websocketClient.ts:151 {
+  "type": "audio_init",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 2,
+  "response_id": "response_410304",
+  "fmt": "wav",
+  "sample_rate": 24000,
+  "timestamp": "2025-09-30T11:34:03.583225",
+  "_routed_from": "agent",
+  "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+}
+websocketClient.ts:155 
+[WS AUDIO] 📋 提取的数据字段:
+websocketClient.ts:156   - type: audio_init
+websocketClient.ts:157   - idx: 2
+websocketClient.ts:158   - format/fmt: wav
+websocketClient.ts:159   - sample_rate: 24000
+websocketClient.ts:160   - response_id: response_410304
+websocketClient.ts:161   - sentence_index: N/A
+websocketClient.ts:162   - duration_ms: N/A
+websocketClient.ts:174 
+[WS AUDIO] 🔍 数据嵌套检查:
+websocketClient.ts:175   - 有 data 字段: false
+websocketClient.ts:176   - 有 content 字段: false
+websocketClient.ts:177   - 顶层字段: type, user_id, execution_id, idx, response_id, fmt, sample_rate, timestamp, _routed_from, _user_id
+websocketClient.ts:184 ================================================================================
+
+websocketClient.ts:289 [WS] Routing unknown type as chat-event: audio_init
+makotoApi.ts:154 
+[API 11:34:03.589] 📨 Event #93: audio_init
+makotoApi.ts:193 
+********************************************************************************
+makotoApi.ts:194 [API AUDIO] 🎵 API层捕获音频事件: audio_init
+makotoApi.ts:195 [API AUDIO] 📦 MakotoEvent 结构:
+makotoApi.ts:196 {
+  "type": "audio_init",
+  "data": {
+    "type": "audio_init",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 2,
+    "response_id": "response_410304",
+    "fmt": "wav",
+    "sample_rate": 24000,
+    "timestamp": "2025-09-30T11:34:03.583225",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "response_id": "response_410304",
+  "idx": 2,
+  "_raw": {
+    "type": "audio_init",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 2,
+    "response_id": "response_410304",
+    "fmt": "wav",
+    "sample_rate": 24000,
+    "timestamp": "2025-09-30T11:34:03.583225",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  }
+}
+makotoApi.ts:197 [API AUDIO] 📊 原始 data 对象:
+makotoApi.ts:198 {
+  "type": "audio_init",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 2,
+  "response_id": "response_410304",
+  "fmt": "wav",
+  "sample_rate": 24000,
+  "timestamp": "2025-09-30T11:34:03.583225",
+  "_routed_from": "agent",
+  "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+}
+makotoApi.ts:201 
+[API AUDIO] 📈 队列状态:
+makotoApi.ts:202   - 队列长度: 1
+makotoApi.ts:203   - 期待音频: true
+makotoApi.ts:204   - 音频已接收: false
+makotoApi.ts:205   - 所有音频完成: false
+makotoApi.ts:206   - 音频响应ID集合: []
+makotoApi.ts:209 
+[API AUDIO] 🔍 字段详情:
+makotoApi.ts:210   - event.type: audio_init
+makotoApi.ts:211   - event.response_id: response_410304
+makotoApi.ts:212   - event.idx: 2
+makotoApi.ts:213   - data.response_id: response_410304
+makotoApi.ts:214   - data.sentence_index: N/A
+makotoApi.ts:215   - data.idx: 2
+makotoApi.ts:227 ********************************************************************************
+
+makotoApi.ts:259 [API] ⚠️ 检测到 V4 音频事件: audio_init - 这不应该出现!
+ChatPage.tsx:413 
+[UI 11:34:03.592] 📥 Event #93: audio_init
+ChatPage.tsx:936 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ChatPage.tsx:937 [UI AUDIO] ❌ 检测到 V4 音频事件: audio_init
+ChatPage.tsx:938 [UI AUDIO] 这不应该出现! 完整事件:
+ChatPage.tsx:939 {
+  "type": "audio_init",
+  "data": {
+    "type": "audio_init",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 2,
+    "response_id": "response_410304",
+    "fmt": "wav",
+    "sample_rate": 24000,
+    "timestamp": "2025-09-30T11:34:03.583225",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "response_id": "response_410304",
+  "idx": 2,
+  "_raw": {
+    "type": "audio_init",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 2,
+    "response_id": "response_410304",
+    "fmt": "wav",
+    "sample_rate": 24000,
+    "timestamp": "2025-09-30T11:34:03.583225",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "_id": "e48b2c65-d958-4c9c-abb5-d74abee781da"
+}
+ChatPage.tsx:940 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+websocketClient.ts:143 
+[WS 11:34:03.600] 📥 EVENT: audio_chunk
+websocketClient.ts:147 
+================================================================================
+websocketClient.ts:148 [WS AUDIO] 🔊 检测到音频事件: audio_chunk
+websocketClient.ts:149 [WS AUDIO] ⏰ 时间戳: 11:34:03.600
+websocketClient.ts:150 [WS AUDIO] 📦 完整事件结构:
+websocketClient.ts:151 {
+  "type": "audio_chunk",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 2,
+  "response_id": "response_410304",
+  "data": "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
+websocketClient.ts:155 
+[WS AUDIO] 📋 提取的数据字段:
+websocketClient.ts:156   - type: audio_chunk
+websocketClient.ts:157   - idx: 2
+websocketClient.ts:158   - format/fmt: N/A
+websocketClient.ts:159   - sample_rate: N/A
+websocketClient.ts:160   - response_id: response_410304
+websocketClient.ts:161   - sentence_index: N/A
+websocketClient.ts:162   - duration_ms: N/A
+websocketClient.ts:167   - audio_data length: 142812 字符
+websocketClient.ts:168   - audio_data preview: SUQzBAAAAAAAIlRTU0UAAAAOAAADTGF2ZjYxLjcuMTAwAAAAAA...
+websocketClient.ts:174 
+[WS AUDIO] 🔍 数据嵌套检查:
+websocketClient.ts:175   - 有 data 字段: true
+websocketClient.ts:176   - 有 content 字段: false
+websocketClient.ts:177   - 顶层字段: type, user_id, execution_id, idx, response_id, data, timestamp, _routed_from, _user_id
+websocketClient.ts:179   - data 内字段: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280, 281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295, 296, 297, 298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340, 341, 342, 343, 344, 345, 346, 347, 348, 349, 350, 351, 352, 353, 354, 355, 356, 357, 358, 359, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382, 383, 384, 385, 386, 387, 388, 389, 390, 391, 392, 393, 394, 395, 396, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 416, 417, 418, 419, 420, 421, 422, 423, 424, 425, 426, 427, 428, 429, 430, 431, 432, 433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 444, 445, 446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502, 503, 504, 505, 506, 507, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518, 519, 520, 521, 522, 523, 524, 525, 526, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555, 556, 557, 558, 559, 560, 561, 562, 563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 574, 575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618, 619, 620, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647, 648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682, 683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707, 708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767, 768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 821, 822, 823, 824, 825, 826, 827, 828, 829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841, 842, 843, 844, 845, 846, 847, 848, 849, 850, 851, 852, 853, 854, 855, 856, 857, 858, 859, 860, 861, 862, 863, 864, 865, 866, 867, 868, 869, 870, 871, 872, 873, 874, 875, 876, 877, 878, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 889, 890, 891, 892, 893, 894, 895, 896, 897, 898, 899, 900, 901, 902, 903, 904, 905, 906, 907, 908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920, 921, 922, 923, 924, 925, 926, 927, 928, 929, 930, 931, 932, 933, 934, 935, 936, 937, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 965, 966, 967, 968, 969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, 996, 997, 998, 999, 1000, 1001, 1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 
+websocketClient.ts:184 ================================================================================
+
+websocketClient.ts:289 [WS] Routing unknown type as chat-event: audio_chunk
+makotoApi.ts:154 
+[API 11:34:03.625] 📨 Event #94: audio_chunk
+makotoApi.ts:193 
+********************************************************************************
+makotoApi.ts:194 [API AUDIO] 🎵 API层捕获音频事件: audio_chunk
+makotoApi.ts:195 [API AUDIO] 📦 MakotoEvent 结构:
+makotoApi.ts:196 {
+  "type": "audio_chunk",
+  "data": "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
+makotoApi.ts:197 [API AUDIO] 📊 原始 data 对象:
+makotoApi.ts:198 {
+  "type": "audio_chunk",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 2,
+  "response_id": "response_410304",
+  "data": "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
+makotoApi.ts:201 
+[API AUDIO] 📈 队列状态:
+makotoApi.ts:202   - 队列长度: 1
+makotoApi.ts:203   - 期待音频: true
+makotoApi.ts:204   - 音频已接收: false
+makotoApi.ts:205   - 所有音频完成: false
+makotoApi.ts:206   - 音频响应ID集合: []
+makotoApi.ts:209 
+[API AUDIO] 🔍 字段详情:
+makotoApi.ts:210   - event.type: audio_chunk
+makotoApi.ts:211   - event.response_id: response_410304
+makotoApi.ts:212   - event.idx: 2
+makotoApi.ts:213   - data.response_id: response_410304
+makotoApi.ts:214   - data.sentence_index: N/A
+makotoApi.ts:215   - data.idx: 2
+makotoApi.ts:220   - 音频数据长度: 142812
+makotoApi.ts:221   - 音频数据预览: SUQzBAAAAAAAIlRTU0UAAAAOAAADTGF2ZjYxLjcuMTAwAAAAAA...
+makotoApi.ts:227 ********************************************************************************
+
+makotoApi.ts:259 [API] ⚠️ 检测到 V4 音频事件: audio_chunk - 这不应该出现!
+websocketClient.ts:143 
+[WS 11:34:03.628] 📥 EVENT: audio_end
+websocketClient.ts:147 
+================================================================================
+websocketClient.ts:148 [WS AUDIO] 🔊 检测到音频事件: audio_end
+websocketClient.ts:149 [WS AUDIO] ⏰ 时间戳: 11:34:03.628
+websocketClient.ts:150 [WS AUDIO] 📦 完整事件结构:
+websocketClient.ts:151 {
+  "type": "audio_end",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 2,
+  "response_id": "response_410304",
+  "duration_ms": 3107.0091260044137,
+  "timestamp": "2025-09-30T11:34:03.583225",
+  "_routed_from": "agent",
+  "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+}
+websocketClient.ts:155 
+[WS AUDIO] 📋 提取的数据字段:
+websocketClient.ts:156   - type: audio_end
+websocketClient.ts:157   - idx: 2
+websocketClient.ts:158   - format/fmt: N/A
+websocketClient.ts:159   - sample_rate: N/A
+websocketClient.ts:160   - response_id: response_410304
+websocketClient.ts:161   - sentence_index: N/A
+websocketClient.ts:162   - duration_ms: 3107.0091260044137
+websocketClient.ts:174 
+[WS AUDIO] 🔍 数据嵌套检查:
+websocketClient.ts:175   - 有 data 字段: false
+websocketClient.ts:176   - 有 content 字段: false
+websocketClient.ts:177   - 顶层字段: type, user_id, execution_id, idx, response_id, duration_ms, timestamp, _routed_from, _user_id
+websocketClient.ts:184 ================================================================================
+
+websocketClient.ts:289 [WS] Routing unknown type as chat-event: audio_end
+makotoApi.ts:154 
+[API 11:34:03.628] 📨 Event #95: audio_end
+makotoApi.ts:193 
+********************************************************************************
+makotoApi.ts:194 [API AUDIO] 🎵 API层捕获音频事件: audio_end
+makotoApi.ts:195 [API AUDIO] 📦 MakotoEvent 结构:
+makotoApi.ts:196 {
+  "type": "audio_end",
+  "data": {
+    "type": "audio_end",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 2,
+    "response_id": "response_410304",
+    "duration_ms": 3107.0091260044137,
+    "timestamp": "2025-09-30T11:34:03.583225",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "response_id": "response_410304",
+  "idx": 2,
+  "_raw": {
+    "type": "audio_end",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 2,
+    "response_id": "response_410304",
+    "duration_ms": 3107.0091260044137,
+    "timestamp": "2025-09-30T11:34:03.583225",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  }
+}
+makotoApi.ts:197 [API AUDIO] 📊 原始 data 对象:
+makotoApi.ts:198 {
+  "type": "audio_end",
+  "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+  "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+  "idx": 2,
+  "response_id": "response_410304",
+  "duration_ms": 3107.0091260044137,
+  "timestamp": "2025-09-30T11:34:03.583225",
+  "_routed_from": "agent",
+  "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+}
+makotoApi.ts:201 
+[API AUDIO] 📈 队列状态:
+makotoApi.ts:202   - 队列长度: 2
+makotoApi.ts:203   - 期待音频: true
+makotoApi.ts:204   - 音频已接收: false
+makotoApi.ts:205   - 所有音频完成: false
+makotoApi.ts:206   - 音频响应ID集合: []
+makotoApi.ts:209 
+[API AUDIO] 🔍 字段详情:
+makotoApi.ts:210   - event.type: audio_end
+makotoApi.ts:211   - event.response_id: response_410304
+makotoApi.ts:212   - event.idx: 2
+makotoApi.ts:213   - data.response_id: response_410304
+makotoApi.ts:214   - data.sentence_index: N/A
+makotoApi.ts:215   - data.idx: 2
+makotoApi.ts:227 ********************************************************************************
+
+makotoApi.ts:259 [API] ⚠️ 检测到 V4 音频事件: audio_end - 这不应该出现!
+ChatPage.tsx:413 
+[UI 11:34:03.628] 📥 Event #94: audio_chunk
+ChatPage.tsx:936 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ChatPage.tsx:937 [UI AUDIO] ❌ 检测到 V4 音频事件: audio_chunk
+ChatPage.tsx:938 [UI AUDIO] 这不应该出现! 完整事件:
+ChatPage.tsx:939 {
+  "type": "audio_chunk",
+  "data": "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
+ChatPage.tsx:940 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+ChatPage.tsx:413 
+[UI 11:34:03.630] 📥 Event #95: audio_end
+ChatPage.tsx:936 
+!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+ChatPage.tsx:937 [UI AUDIO] ❌ 检测到 V4 音频事件: audio_end
+ChatPage.tsx:938 [UI AUDIO] 这不应该出现! 完整事件:
+ChatPage.tsx:939 {
+  "type": "audio_end",
+  "data": {
+    "type": "audio_end",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 2,
+    "response_id": "response_410304",
+    "duration_ms": 3107.0091260044137,
+    "timestamp": "2025-09-30T11:34:03.583225",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "response_id": "response_410304",
+  "idx": 2,
+  "_raw": {
+    "type": "audio_end",
+    "user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5",
+    "execution_id": "d19b9590-0fbb-454f-a8b2-2049de81d4c8",
+    "idx": 2,
+    "response_id": "response_410304",
+    "duration_ms": 3107.0091260044137,
+    "timestamp": "2025-09-30T11:34:03.583225",
+    "_routed_from": "agent",
+    "_user_id": "82cdc4e7-760a-4de1-bb6f-7524576d71a5"
+  },
+  "_id": "a07b9102-941d-4210-ab2a-683529f0d2ce"
+}
+ChatPage.tsx:940 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+makotoApi.ts:293 [API] ⏱️ No task follow-ups arrived after 5s wait
+makotoApi.ts:298 [API] 🔊 Still waiting for audio to complete in voice mode...
+makotoApi.ts:302 [API] ⏱️ Started audio wait timer
+websocketClient.ts?t=1759227492523:228 [WebSocket] Sending ping
+websocketClient.ts?t=1759227492523:104 
+[WS 11:34:15.947] 📥 EVENT: pong
+websocketClient.ts:341 [WebSocket] Sending ping
+websocketClient.ts:143 
+[WS 11:34:24.180] 📥 EVENT: pong
+makotoApi.ts:452 [API] ⚠️ AUDIO TIMEOUT - Waited 20004ms for audio, giving up
+makotoApi.ts:453 [API] 🏁 ENDING STREAM (audio timeout)

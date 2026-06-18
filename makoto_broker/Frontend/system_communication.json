@@ -1,0 +1,751 @@
+{
+  "metadata": {
+    "title": "Memory System Communication Architecture",
+    "version": "1.0.0",
+    "created": "2025-01-09",
+    "description": "Complete mapping of all inter-component communications in the Memory System"
+  },
+  
+  "components": {
+    "broker": {
+      "id": "broker",
+      "name": "Broker FastAPI",
+      "type": "gateway",
+      "port": 8080,
+      "description": "Central gateway managing container instances and routing",
+      "technologies": ["FastAPI", "Redis", "PostgreSQL"],
+      "responsibilities": [
+        "Request routing and proxying",
+        "Container orchestration",
+        "Agent session management", 
+        "WebSocket connection handling",
+        "User authentication"
+      ]
+    },
+    "container": {
+      "id": "container",
+      "name": "Container FastAPI",
+      "type": "processor",
+      "port": 8000,
+      "description": "Core processing engine for memory generation and search",
+      "technologies": ["FastAPI", "Celery", "PostgreSQL", "Qdrant"],
+      "responsibilities": [
+        "Conversation processing",
+        "Memory generation",
+        "Vector search operations",
+        "Profile analysis",
+        "Task monitoring"
+      ]
+    },
+    "client": {
+      "id": "client",
+      "name": "Client Application",
+      "type": "frontend",
+      "port": 5173,
+      "description": "React/TypeScript frontend for user interactions",
+      "technologies": ["React", "TypeScript", "Vite", "WebSocket"],
+      "responsibilities": [
+        "User interface",
+        "Real-time chat",
+        "Data visualization",
+        "WebSocket management"
+      ]
+    },
+    "makoto": {
+      "id": "makoto",
+      "name": "Makoto v7.2",
+      "type": "ai-persona",
+      "ports": {
+        "api_server": 8000,
+        "task_gateway": 9900,
+        "websocket": 8080
+      },
+      "description": "AI Persona framework with distributed task execution",
+      "technologies": ["LangGraph", "FastAPI", "Redis", "SSE"],
+      "responsibilities": [
+        "AI conversation management",
+        "Tool execution",
+        "Mental state management",
+        "Task distribution"
+      ]
+    }
+  },
+  
+  "endpoints": {
+    "broker_endpoints": [
+      {
+        "path": "/containers/",
+        "method": "GET",
+        "category": "container-management",
+        "description": "List all containers and their status",
+        "callers": ["client", "monitoring"],
+        "response_type": "container_list"
+      },
+      {
+        "path": "/containers/create",
+        "method": "POST",
+        "category": "container-management",
+        "description": "Create a new container instance",
+        "callers": ["admin"],
+        "response_type": "container_info"
+      },
+      {
+        "path": "/containers/{container_id}",
+        "method": "DELETE",
+        "category": "container-management",
+        "description": "Delete a specific container",
+        "callers": ["admin"],
+        "response_type": "status"
+      },
+      {
+        "path": "/containers/{container_id}/health",
+        "method": "GET",
+        "category": "container-management",
+        "description": "Check container health status",
+        "callers": ["monitoring", "client"],
+        "response_type": "health_status"
+      },
+      {
+        "path": "/agents/register",
+        "method": "POST",
+        "category": "agent-management",
+        "description": "Register an agent with the broker",
+        "callers": ["makoto", "container"],
+        "response_type": "agent_registration",
+        "communication_type": "on-start-report"
+      },
+      {
+        "path": "/agents/{agent_id}/health",
+        "method": "POST",
+        "category": "agent-management",
+        "description": "Agent health report",
+        "callers": ["makoto", "container"],
+        "response_type": "status",
+        "communication_type": "beat-report"
+      },
+      {
+        "path": "/agents/{agent_id}/session/start",
+        "method": "POST",
+        "category": "agent-management",
+        "description": "Start agent session",
+        "callers": ["makoto"],
+        "response_type": "session_info",
+        "communication_type": "session-init"
+      },
+      {
+        "path": "/agents/{agent_id}/session/end",
+        "method": "POST",
+        "category": "agent-management",
+        "description": "End agent session",
+        "callers": ["makoto"],
+        "response_type": "status",
+        "communication_type": "session-complete"
+      },
+      {
+        "path": "/conversation/create",
+        "method": "POST",
+        "category": "conversation",
+        "description": "Create new conversation",
+        "callers": ["client", "makoto"],
+        "targets": ["container"],
+        "response_type": "conversation_id",
+        "communication_type": "task-request"
+      },
+      {
+        "path": "/conversation/process",
+        "method": "POST",
+        "category": "conversation",
+        "description": "Process conversation for memory extraction",
+        "callers": ["client", "makoto"],
+        "targets": ["container"],
+        "response_type": "processing_status",
+        "communication_type": "task-request"
+      },
+      {
+        "path": "/memory/search",
+        "method": "GET",
+        "category": "memory",
+        "description": "Search through memory vectors",
+        "callers": ["client", "makoto"],
+        "targets": ["container"],
+        "response_type": "search_results",
+        "communication_type": "query"
+      },
+      {
+        "path": "/profile/{user_id}",
+        "method": "GET",
+        "category": "profile",
+        "description": "Get user profile",
+        "callers": ["client", "makoto"],
+        "targets": ["container"],
+        "response_type": "user_profile",
+        "communication_type": "query"
+      },
+      {
+        "path": "/ws/client/{user_id}",
+        "method": "WEBSOCKET",
+        "category": "websocket",
+        "description": "Client WebSocket connection for real-time communication",
+        "callers": ["client"],
+        "response_type": "websocket_stream",
+        "communication_type": "real-time-bidirectional"
+      },
+      {
+        "path": "/ws/agent/{agent_id}",
+        "method": "WEBSOCKET",
+        "category": "websocket",
+        "description": "Agent WebSocket connection",
+        "callers": ["makoto"],
+        "response_type": "websocket_stream",
+        "communication_type": "real-time-bidirectional"
+      }
+    ],
+    
+    "container_endpoints": [
+      {
+        "path": "/conversation/process",
+        "method": "POST",
+        "category": "conversation",
+        "description": "Process conversation for memory generation",
+        "callers": ["broker"],
+        "response_type": "memory_generation_result",
+        "communication_type": "task-processing"
+      },
+      {
+        "path": "/search/semantic",
+        "method": "POST",
+        "category": "search",
+        "description": "Semantic search through memories",
+        "callers": ["broker"],
+        "response_type": "search_results",
+        "communication_type": "query"
+      },
+      {
+        "path": "/search/hybrid",
+        "method": "POST",
+        "category": "search",
+        "description": "Hybrid search combining multiple methods",
+        "callers": ["broker"],
+        "response_type": "search_results",
+        "communication_type": "query"
+      },
+      {
+        "path": "/profile/analyze",
+        "method": "POST",
+        "category": "profile",
+        "description": "Analyze user behavior patterns",
+        "callers": ["broker"],
+        "response_type": "analysis_results",
+        "communication_type": "task-processing"
+      },
+      {
+        "path": "/task-monitoring/",
+        "method": "GET",
+        "category": "monitoring",
+        "description": "Comprehensive task monitoring overview",
+        "callers": ["broker", "monitoring"],
+        "response_type": "monitoring_data",
+        "communication_type": "status-report"
+      },
+      {
+        "path": "/task-monitoring/tasks/active",
+        "method": "GET",
+        "category": "monitoring",
+        "description": "All currently active tasks",
+        "callers": ["broker", "monitoring"],
+        "response_type": "active_tasks",
+        "communication_type": "status-report"
+      },
+      {
+        "path": "/health",
+        "method": "GET",
+        "category": "health",
+        "description": "Container health check",
+        "callers": ["broker", "monitoring"],
+        "response_type": "health_status",
+        "communication_type": "beat-report"
+      },
+      {
+        "path": "/database/status",
+        "method": "GET",
+        "category": "database",
+        "description": "Database connection status",
+        "callers": ["broker", "monitoring"],
+        "response_type": "db_status",
+        "communication_type": "status-report"
+      }
+    ],
+    
+    "makoto_endpoints": [
+      {
+        "path": "/chat",
+        "method": "POST",
+        "category": "chat",
+        "description": "Synchronous chat endpoint",
+        "callers": ["client", "broker"],
+        "response_type": "chat_response",
+        "communication_type": "request-response"
+      },
+      {
+        "path": "/chat/stream",
+        "method": "POST",
+        "category": "chat",
+        "description": "Server-Sent Events streaming interface",
+        "callers": ["client", "broker"],
+        "response_type": "sse_stream",
+        "communication_type": "streaming"
+      },
+      {
+        "path": "/jobs",
+        "method": "POST",
+        "category": "task-gateway",
+        "description": "Submit task to execution queue",
+        "callers": ["persona-server"],
+        "response_type": "job_id",
+        "communication_type": "task-request"
+      },
+      {
+        "path": "/jobs/pull",
+        "method": "GET",
+        "category": "task-gateway",
+        "description": "Pull job for execution",
+        "callers": ["runner"],
+        "response_type": "job_details",
+        "communication_type": "task-pull"
+      },
+      {
+        "path": "/events",
+        "method": "POST",
+        "category": "task-gateway",
+        "description": "Push task progress/completion events",
+        "callers": ["runner"],
+        "response_type": "status",
+        "communication_type": "event-push"
+      },
+      {
+        "path": "/heartbeat",
+        "method": "POST",
+        "category": "task-gateway",
+        "description": "Runner heartbeat registration",
+        "callers": ["runner"],
+        "response_type": "status",
+        "communication_type": "beat-report"
+      }
+    ]
+  },
+  
+  "communication_flows": [
+    {
+      "id": "user-chat-flow",
+      "name": "User Chat Conversation",
+      "type": "real-time-chat",
+      "steps": [
+        {
+          "step": 1,
+          "from": "client",
+          "to": "broker",
+          "protocol": "WebSocket",
+          "endpoint": "/ws/client/{user_id}",
+          "description": "Client establishes WebSocket connection"
+        },
+        {
+          "step": 2,
+          "from": "broker",
+          "to": "makoto",
+          "protocol": "WebSocket",
+          "endpoint": "/ws/agent/{agent_id}",
+          "description": "Broker connects to Makoto AI agent"
+        },
+        {
+          "step": 3,
+          "from": "makoto",
+          "to": "broker",
+          "protocol": "WebSocket",
+          "data": "response_stream",
+          "description": "Makoto streams response back"
+        },
+        {
+          "step": 4,
+          "from": "broker",
+          "to": "client",
+          "protocol": "WebSocket",
+          "data": "response_stream",
+          "description": "Broker forwards response to client"
+        }
+      ]
+    },
+    {
+      "id": "memory-generation-flow",
+      "name": "Conversation Memory Generation",
+      "type": "task-processing",
+      "steps": [
+        {
+          "step": 1,
+          "from": "client",
+          "to": "broker",
+          "protocol": "HTTP",
+          "method": "POST",
+          "endpoint": "/conversation/process",
+          "description": "Client initiates memory processing"
+        },
+        {
+          "step": 2,
+          "from": "broker",
+          "to": "container",
+          "protocol": "HTTP",
+          "method": "POST",
+          "endpoint": "/conversation/process",
+          "description": "Broker forwards to container"
+        },
+        {
+          "step": 3,
+          "from": "container",
+          "to": "celery",
+          "protocol": "Redis Queue",
+          "description": "Container queues async task"
+        },
+        {
+          "step": 4,
+          "from": "celery",
+          "to": "qdrant",
+          "protocol": "gRPC",
+          "description": "Store vector embeddings"
+        },
+        {
+          "step": 5,
+          "from": "celery",
+          "to": "postgresql",
+          "protocol": "SQL",
+          "description": "Store structured metadata"
+        },
+        {
+          "step": 6,
+          "from": "container",
+          "to": "broker",
+          "protocol": "HTTP",
+          "data": "processing_result",
+          "description": "Return processing status"
+        }
+      ]
+    },
+    {
+      "id": "search-flow",
+      "name": "Memory Search Operation",
+      "type": "query",
+      "steps": [
+        {
+          "step": 1,
+          "from": "client",
+          "to": "broker",
+          "protocol": "HTTP",
+          "method": "GET",
+          "endpoint": "/memory/search",
+          "description": "Client initiates search"
+        },
+        {
+          "step": 2,
+          "from": "broker",
+          "to": "container",
+          "protocol": "HTTP",
+          "method": "POST",
+          "endpoint": "/search/semantic",
+          "description": "Broker forwards to container"
+        },
+        {
+          "step": 3,
+          "from": "container",
+          "to": "qdrant",
+          "protocol": "gRPC",
+          "description": "Query vector database"
+        },
+        {
+          "step": 4,
+          "from": "container",
+          "to": "postgresql",
+          "protocol": "SQL",
+          "description": "Fetch metadata for results"
+        },
+        {
+          "step": 5,
+          "from": "container",
+          "to": "broker",
+          "protocol": "HTTP",
+          "data": "search_results",
+          "description": "Return search results"
+        },
+        {
+          "step": 6,
+          "from": "broker",
+          "to": "client",
+          "protocol": "HTTP",
+          "data": "search_results",
+          "description": "Forward results to client"
+        }
+      ]
+    },
+    {
+      "id": "task-execution-flow",
+      "name": "Makoto Task Execution",
+      "type": "distributed-task",
+      "steps": [
+        {
+          "step": 1,
+          "from": "persona-server",
+          "to": "task-gateway",
+          "protocol": "HTTP",
+          "method": "POST",
+          "endpoint": "/jobs",
+          "description": "Submit task to gateway"
+        },
+        {
+          "step": 2,
+          "from": "runner",
+          "to": "task-gateway",
+          "protocol": "HTTP",
+          "method": "GET",
+          "endpoint": "/jobs/pull",
+          "description": "Runner pulls task"
+        },
+        {
+          "step": 3,
+          "from": "runner",
+          "to": "task-gateway",
+          "protocol": "HTTP",
+          "method": "POST",
+          "endpoint": "/events",
+          "data": "TaskProgress",
+          "description": "Report progress (0-1)"
+        },
+        {
+          "step": 4,
+          "from": "runner",
+          "to": "task-gateway",
+          "protocol": "HTTP",
+          "method": "POST",
+          "endpoint": "/events",
+          "data": "TaskDone/TaskError",
+          "description": "Report completion or error"
+        },
+        {
+          "step": 5,
+          "from": "task-gateway",
+          "to": "persona-server",
+          "protocol": "Redis PubSub",
+          "data": "task_result",
+          "description": "Notify completion"
+        }
+      ]
+    },
+    {
+      "id": "health-monitoring-flow",
+      "name": "System Health Monitoring",
+      "type": "monitoring",
+      "steps": [
+        {
+          "step": 1,
+          "from": "container",
+          "to": "broker",
+          "protocol": "HTTP",
+          "method": "POST",
+          "endpoint": "/agents/{agent_id}/health",
+          "description": "Container sends health beat"
+        },
+        {
+          "step": 2,
+          "from": "makoto-runner",
+          "to": "task-gateway",
+          "protocol": "HTTP",
+          "method": "POST",
+          "endpoint": "/heartbeat",
+          "description": "Runner sends heartbeat"
+        },
+        {
+          "step": 3,
+          "from": "monitoring",
+          "to": "broker",
+          "protocol": "HTTP",
+          "method": "GET",
+          "endpoint": "/containers/{container_id}/health",
+          "description": "Check container health"
+        },
+        {
+          "step": 4,
+          "from": "monitoring",
+          "to": "container",
+          "protocol": "HTTP",
+          "method": "GET",
+          "endpoint": "/task-monitoring/",
+          "description": "Get task monitoring data"
+        }
+      ]
+    }
+  ],
+  
+  "event_types": {
+    "websocket_events": [
+      {
+        "type": "connected",
+        "description": "WebSocket connection established",
+        "direction": "server->client"
+      },
+      {
+        "type": "message",
+        "description": "Chat message",
+        "direction": "bidirectional"
+      },
+      {
+        "type": "token",
+        "description": "Streaming token from AI",
+        "direction": "server->client"
+      },
+      {
+        "type": "response",
+        "description": "Complete AI response",
+        "direction": "server->client"
+      },
+      {
+        "type": "tool_progress",
+        "description": "Tool execution progress",
+        "direction": "server->client"
+      },
+      {
+        "type": "turn_done",
+        "description": "Turn completion signal",
+        "direction": "server->client"
+      },
+      {
+        "type": "dialog_chain_update",
+        "description": "Dialog state update",
+        "direction": "server->client"
+      },
+      {
+        "type": "error",
+        "description": "Error notification",
+        "direction": "server->client"
+      }
+    ],
+    "task_events": [
+      {
+        "type": "TaskProgress",
+        "description": "Task execution progress (0-1)",
+        "source": "runner",
+        "target": "task-gateway"
+      },
+      {
+        "type": "TaskDone",
+        "description": "Task completed successfully",
+        "source": "runner",
+        "target": "task-gateway"
+      },
+      {
+        "type": "TaskError",
+        "description": "Task failed with error",
+        "source": "runner",
+        "target": "task-gateway"
+      }
+    ],
+    "system_events": [
+      {
+        "type": "on-start-report",
+        "description": "Component initialization report",
+        "frequency": "once"
+      },
+      {
+        "type": "beat-report",
+        "description": "Regular health heartbeat",
+        "frequency": "periodic"
+      },
+      {
+        "type": "status-report",
+        "description": "Status update report",
+        "frequency": "on-demand"
+      },
+      {
+        "type": "task-request",
+        "description": "New task submission",
+        "frequency": "on-demand"
+      },
+      {
+        "type": "session-init",
+        "description": "Session initialization",
+        "frequency": "per-session"
+      },
+      {
+        "type": "session-complete",
+        "description": "Session termination",
+        "frequency": "per-session"
+      }
+    ]
+  },
+  
+  "protocols": {
+    "http": {
+      "description": "REST API communication",
+      "use_cases": ["CRUD operations", "Status queries", "Synchronous requests"]
+    },
+    "websocket": {
+      "description": "Real-time bidirectional communication",
+      "use_cases": ["Live chat", "Event streaming", "Status updates"]
+    },
+    "sse": {
+      "description": "Server-Sent Events for unidirectional streaming",
+      "use_cases": ["AI response streaming", "Progress updates"]
+    },
+    "redis_pubsub": {
+      "description": "Redis publish/subscribe messaging",
+      "use_cases": ["Event broadcasting", "Task completion notifications"]
+    },
+    "redis_queue": {
+      "description": "Redis-backed task queue (Celery)",
+      "use_cases": ["Async task processing", "Background jobs"]
+    },
+    "grpc": {
+      "description": "gRPC for vector database communication",
+      "use_cases": ["Qdrant vector operations"]
+    },
+    "sql": {
+      "description": "PostgreSQL database queries",
+      "use_cases": ["Metadata storage", "User management"]
+    }
+  },
+  
+  "data_stores": {
+    "postgresql": {
+      "instances": 2,
+      "purpose": "Relational data and metadata",
+      "accessed_by": ["broker", "container"]
+    },
+    "qdrant": {
+      "instances": 1,
+      "purpose": "Vector embeddings and similarity search",
+      "accessed_by": ["container"]
+    },
+    "redis": {
+      "instances": 1,
+      "purpose": "Task queue, caching, pub/sub messaging",
+      "accessed_by": ["broker", "container", "makoto"]
+    }
+  },
+  
+  "visualization_hints": {
+    "node_colors": {
+      "broker": "#FF6B6B",
+      "container": "#4ECDC4",
+      "client": "#45B7D1",
+      "makoto": "#96CEB4"
+    },
+    "edge_styles": {
+      "http": "solid",
+      "websocket": "dashed",
+      "redis": "dotted",
+      "internal": "dashdotted"
+    },
+    "layout_suggestion": "hierarchical",
+    "grouping": {
+      "frontend_layer": ["client"],
+      "gateway_layer": ["broker"],
+      "processing_layer": ["container", "makoto"],
+      "data_layer": ["postgresql", "qdrant", "redis"]
+    }
+  }
+}

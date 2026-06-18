@@ -1,0 +1,525 @@
+{
+  "test_info": {
+    "timestamp": "2025-10-06T07:51:35.304443",
+    "version": "1.0",
+    "test_case_id": 1
+  },
+  "test_cases": [
+    {
+      "input": {
+        "text": "诶。。。这首歌的旋律真让人怀念呢。每次听到《我们的时光》，总会让我想起酒吧里那些美好瞬间。你对这首歌有什么特别的感觉吗？"
+      },
+      "audio": {
+        "base64_mp3": "removed for debug",
+        "size_kb": 234.43,
+        "duration_seconds": 12.5,
+        "format": "mp3",
+        "sample_rate": 32000
+      },
+      "lipsync": {
+        "timeline": [
+          {
+            "phoneme": "a",
+            "start": 0.0,
+            "end": 0.26,
+            "viseme": "A",
+            "word": "嗯",
+            "pinyin": "n2",
+            "tone": 2
+          },
+          {
+            "phoneme": "sil",
+            "start": 0.26,
+            "end": 1.18,
+            "viseme": "E",
+            "word": "",
+            "pinyin": "silence",
+            "tone": 5
+          },
+          {
+            "phoneme": "e",
+            "start": 1.18,
+            "end": 1.36,
+            "viseme": "E",
+            "word": "这",
+            "pinyin": "zhe4",
+            "tone": 4
+          },
+          {
+            "phoneme": "o",
+            "start": 1.36,
+            "end": 1.5,
+            "viseme": "O",
+            "word": "首",
+            "pinyin": "shou3",
+            "tone": 3
+          },
+          {
+            "phoneme": "e",
+            "start": 1.5,
+            "end": 1.62,
+            "viseme": "E",
+            "word": "歌",
+            "pinyin": "ge1",
+            "tone": 1
+          },
+          {
+            "phoneme": "e",
+            "start": 1.62,
+            "end": 1.72,
+            "viseme": "E",
+            "word": "的",
+            "pinyin": "de",
+            "tone": 5
+          },
+          {
+            "phoneme": "a",
+            "start": 1.72,
+            "end": 1.94,
+            "viseme": "A",
+            "word": "弦",
+            "pinyin": "xian2",
+            "tone": 2
+          },
+          {
+            "phoneme": "i",
+            "start": 1.94,
+            "end": 2.14,
+            "viseme": "I",
+            "word": "力",
+            "pinyin": "li4",
+            "tone": 4
+          },
+          {
+            "phoneme": "e",
+            "start": 2.14,
+            "end": 2.34,
+            "viseme": "E",
+            "word": "真",
+            "pinyin": "zhen1",
+            "tone": 1
+          },
+          {
+            "phoneme": "a",
+            "start": 2.34,
+            "end": 2.48,
+            "viseme": "A",
+            "word": "让",
+            "pinyin": "rang4",
+            "tone": 4
+          },
+          {
+            "phoneme": "e",
+            "start": 2.48,
+            "end": 2.6,
+            "viseme": "E",
+            "word": "人",
+            "pinyin": "ren2",
+            "tone": 2
+          },
+          {
+            "phoneme": "a",
+            "start": 2.6,
+            "end": 2.84,
+            "viseme": "A",
+            "word": "怀",
+            "pinyin": "huai2",
+            "tone": 2
+          },
+          {
+            "phoneme": "a",
+            "start": 2.84,
+            "end": 3.16,
+            "viseme": "A",
+            "word": "念",
+            "pinyin": "nian4",
+            "tone": 4
+          },
+          {
+            "phoneme": "e",
+            "start": 3.16,
+            "end": 3.36,
+            "viseme": "E",
+            "word": "呢",
+            "pinyin": "ne",
+            "tone": 5
+          },
+          {
+            "phoneme": "sil",
+            "start": 3.36,
+            "end": 3.8,
+            "viseme": "E",
+            "word": "",
+            "pinyin": "silence",
+            "tone": 5
+          },
+          {
+            "phoneme": "e",
+            "start": 3.8,
+            "end": 3.94,
+            "viseme": "E",
+            "word": "每",
+            "pinyin": "mei3",
+            "tone": 3
+          },
+          {
+            "phoneme": "i",
+            "start": 3.94,
+            "end": 4.24,
+            "viseme": "I",
+            "word": "次",
+            "pinyin": "ci4",
+            "tone": 4
+          },
+          {
+            "phoneme": "i",
+            "start": 4.24,
+            "end": 4.78,
+            "viseme": "I",
+            "word": "听",
+            "pinyin": "ting1",
+            "tone": 1
+          },
+          {
+            "phoneme": "a",
+            "start": 4.78,
+            "end": 4.96,
+            "viseme": "A",
+            "word": "到",
+            "pinyin": "dao4",
+            "tone": 4
+          },
+          {
+            "phoneme": "e",
+            "start": 5.14,
+            "end": 5.26,
+            "viseme": "E",
+            "word": "的",
+            "pinyin": "de",
+            "tone": 5
+          },
+          {
+            "phoneme": "i",
+            "start": 5.26,
+            "end": 5.46,
+            "viseme": "I",
+            "word": "时",
+            "pinyin": "shi2",
+            "tone": 2
+          },
+          {
+            "phoneme": "a",
+            "start": 5.46,
+            "end": 5.66,
+            "viseme": "A",
+            "word": "光",
+            "pinyin": "guang1",
+            "tone": 1
+          },
+          {
+            "phoneme": "sil",
+            "start": 5.66,
+            "end": 6.38,
+            "viseme": "E",
+            "word": "",
+            "pinyin": "silence",
+            "tone": 5
+          },
+          {
+            "phoneme": "e",
+            "start": 6.38,
+            "end": 6.74,
+            "viseme": "E",
+            "word": "呵",
+            "pinyin": "he1",
+            "tone": 1
+          },
+          {
+            "phoneme": "e",
+            "start": 6.74,
+            "end": 7.1,
+            "viseme": "E",
+            "word": "呵",
+            "pinyin": "he1",
+            "tone": 1
+          },
+          {
+            "phoneme": "sil",
+            "start": 7.1,
+            "end": 7.4,
+            "viseme": "E",
+            "word": "",
+            "pinyin": "silence",
+            "tone": 5
+          },
+          {
+            "phoneme": "o",
+            "start": 7.4,
+            "end": 7.6,
+            "viseme": "O",
+            "word": "总",
+            "pinyin": "zong3",
+            "tone": 3
+          },
+          {
+            "phoneme": "e",
+            "start": 7.6,
+            "end": 7.78,
+            "viseme": "E",
+            "word": "会",
+            "pinyin": "hui4",
+            "tone": 4
+          },
+          {
+            "phoneme": "a",
+            "start": 7.78,
+            "end": 7.88,
+            "viseme": "A",
+            "word": "让",
+            "pinyin": "rang4",
+            "tone": 4
+          },
+          {
+            "phoneme": "o",
+            "start": 7.88,
+            "end": 7.99,
+            "viseme": "O",
+            "word": "我",
+            "pinyin": "wo3",
+            "tone": 3
+          },
+          {
+            "phoneme": "a",
+            "start": 7.99,
+            "end": 8.1,
+            "viseme": "A",
+            "word": "想",
+            "pinyin": "xiang3",
+            "tone": 3
+          },
+          {
+            "phoneme": "i",
+            "start": 8.1,
+            "end": 8.54,
+            "viseme": "I",
+            "word": "起",
+            "pinyin": "qi3",
+            "tone": 3
+          },
+          {
+            "phoneme": "sil",
+            "start": 8.54,
+            "end": 8.76,
+            "viseme": "E",
+            "word": "",
+            "pinyin": "silence",
+            "tone": 5
+          },
+          {
+            "phoneme": "a",
+            "start": 8.84,
+            "end": 9.02,
+            "viseme": "A",
+            "word": "吧",
+            "pinyin": "ba1",
+            "tone": 1
+          },
+          {
+            "phoneme": "sil",
+            "start": 9.02,
+            "end": 9.14,
+            "viseme": "E",
+            "word": "",
+            "pinyin": "silence",
+            "tone": 5
+          },
+          {
+            "phoneme": "a",
+            "start": 9.16,
+            "end": 9.28,
+            "viseme": "A",
+            "word": "那",
+            "pinyin": "na4",
+            "tone": 4
+          },
+          {
+            "phoneme": "e",
+            "start": 9.28,
+            "end": 9.4,
+            "viseme": "E",
+            "word": "些",
+            "pinyin": "xie1",
+            "tone": 1
+          },
+          {
+            "phoneme": "e",
+            "start": 9.4,
+            "end": 9.56,
+            "viseme": "E",
+            "word": "美",
+            "pinyin": "mei3",
+            "tone": 3
+          },
+          {
+            "phoneme": "a",
+            "start": 9.56,
+            "end": 9.74,
+            "viseme": "A",
+            "word": "好",
+            "pinyin": "hao3",
+            "tone": 3
+          },
+          {
+            "phoneme": "u",
+            "start": 9.74,
+            "end": 9.94,
+            "viseme": "U",
+            "word": "瞬",
+            "pinyin": "shun4",
+            "tone": 4
+          },
+          {
+            "phoneme": "a",
+            "start": 9.94,
+            "end": 10.2,
+            "viseme": "A",
+            "word": "间",
+            "pinyin": "jian1",
+            "tone": 1
+          },
+          {
+            "phoneme": "sil",
+            "start": 10.2,
+            "end": 10.64,
+            "viseme": "E",
+            "word": "",
+            "pinyin": "silence",
+            "tone": 5
+          },
+          {
+            "phoneme": "i",
+            "start": 10.64,
+            "end": 10.74,
+            "viseme": "I",
+            "word": "你",
+            "pinyin": "ni3",
+            "tone": 3
+          },
+          {
+            "phoneme": "e",
+            "start": 10.74,
+            "end": 10.84,
+            "viseme": "E",
+            "word": "对",
+            "pinyin": "dui4",
+            "tone": 4
+          },
+          {
+            "phoneme": "e",
+            "start": 10.84,
+            "end": 10.96,
+            "viseme": "E",
+            "word": "这",
+            "pinyin": "zhe4",
+            "tone": 4
+          },
+          {
+            "phoneme": "o",
+            "start": 10.96,
+            "end": 11.1,
+            "viseme": "O",
+            "word": "首",
+            "pinyin": "shou3",
+            "tone": 3
+          },
+          {
+            "phoneme": "e",
+            "start": 11.1,
+            "end": 11.28,
+            "viseme": "E",
+            "word": "歌",
+            "pinyin": "ge1",
+            "tone": 1
+          },
+          {
+            "phoneme": "o",
+            "start": 11.28,
+            "end": 11.4,
+            "viseme": "O",
+            "word": "有",
+            "pinyin": "you3",
+            "tone": 3
+          },
+          {
+            "phoneme": "e",
+            "start": 11.58,
+            "end": 11.78,
+            "viseme": "E",
+            "word": "特",
+            "pinyin": "te4",
+            "tone": 4
+          },
+          {
+            "phoneme": "e",
+            "start": 11.78,
+            "end": 12.0,
+            "viseme": "E",
+            "word": "别",
+            "pinyin": "bie2",
+            "tone": 2
+          },
+          {
+            "phoneme": "a",
+            "start": 12.0,
+            "end": 12.14,
+            "viseme": "A",
+            "word": "感",
+            "pinyin": "gan3",
+            "tone": 3
+          },
+          {
+            "phoneme": "ue",
+            "start": 12.14,
+            "end": 12.34,
+            "viseme": "A",
+            "word": "觉",
+            "pinyin": "jue2",
+            "tone": 2
+          },
+          {
+            "phoneme": "a",
+            "start": 12.34,
+            "end": 12.5,
+            "viseme": "A",
+            "word": "吗",
+            "pinyin": "ma",
+            "tone": 5
+          }
+        ],
+        "audio_duration": 12.5,
+        "phoneme_count": 53,
+        "word_count": 53,
+        "metadata": {
+          "language": "zh"
+        }
+      },
+      "animation_timeline": [
+        {
+          "timestamp_ms": 2500,
+          "animation": "acknowledging",
+          "duration_ms": 1540,
+          "intensity": 0.8
+        },
+        {
+          "timestamp_ms": 7500,
+          "animation": "lengthy-head-nod",
+          "duration_ms": 1710,
+          "intensity": 0.8
+        }
+      ],
+      "metadata": {
+        "recognized_text": "嗯，这首歌的弦力真让人怀念呢，每次听到我们的时光，呵呵，总会让我想起《酒吧》里那些美好瞬间，你对这首歌有什么特别的感觉吗?"
+      }
+    }
+  ]
+}

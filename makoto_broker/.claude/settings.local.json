@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -c \"import admin_routes; print(''Admin routes module imports successfully'')\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "id": "acknowledging",
+    "chinese_name": "点头认可",
+    "duration": 1.54,
+    "description": "轻微点头表示认可或理解",
+    "tags": ["specific"]
+  },
+  {
+    "id": "angry",
+    "chinese_name": "生气",
+    "duration": 19.13,
+    "description": "表达愤怒或不满的情绪动作",
+    "tags": ["idle"]
+  },
+  {
+    "id": "annoyed-head-shake",
+    "chinese_name": "烦躁摇头",
+    "duration": 2.5,
+    "description": "表示烦躁或不耐烦地摇头",
+    "tags": ["specific"]
+  },
+  {
+    "id": "being-cocky",
+    "chinese_name": "得意自信",
+    "duration": 2.71,
+    "description": "展现自信或略带得意的姿态",
+    "tags": ["specific"]
+  },
+  {
+    "id": "blowkiss",
+    "chinese_name": "飞吻",
+    "duration": 4.53,
+    "description": "向对方送出飞吻",
+    "tags": ["specific"]
+  },
+  {
+    "id": "dance",
+    "chinese_name": "跳舞",
+    "duration": 21.93,
+    "description": "欢快的舞蹈动作",
+    "tags": ["occasional"]
+  },
+  {
+    "id": "dismissing-gesture",
+    "chinese_name": "挥手拒绝",
+    "duration": 3.21,
+    "description": "用手势表示拒绝或不屑",
+    "tags": ["specific"]
+  },
+  {
+    "id": "hard-head-nod",
+    "chinese_name": "用力点头",
+    "duration": 1.63,
+    "description": "用力点头表示强烈认同",
+    "tags": ["specific"]
+  },
+  {
+    "id": "head-nod-yes",
+    "chinese_name": "点头同意",
+    "duration": 2.5,
+    "description": "点头表示同意或肯定",
+    "tags": ["specific"]
+  },
+  {
+    "id": "idle-1",
+    "chinese_name": "闲置动作1",
+    "duration": 8.33,
+    "description": "自然的站立闲置动作，带有轻微身体摆动",
+    "tags": ["idle"]
+  },
+  {
+    "id": "lengthy-head-nod",
+    "chinese_name": "恍然大悟",
+    "duration": 1.71,
+    "description": "恍然大悟、理解领会的点头动作",
+    "tags": ["specific"]
+  },
+  {
+    "id": "look-away-gesture",
+    "chinese_name": "转头看向别处",
+    "duration": 1.71,
+    "description": "转头看向别处，表示思考或回避",
+    "tags": ["specific"]
+  },
+  {
+    "id": "no",
+    "chinese_name": "摇头拒绝",
+    "duration": 4.97,
+    "description": "搞怪的拒绝动作，身体前倾配合摇头摇手指",
+    "tags": ["specific"]
+  },
+  {
+    "id": "relieved-sigh",
+    "chinese_name": "松了口气",
+    "duration": 3.0,
+    "description": "放松下来，表示如释重负",
+    "tags": ["specific"]
+  },
+  {
+    "id": "rest",
+    "chinese_name": "休息放松",
+    "duration": 16.6,
+    "description": "放松休息的姿态",
+    "tags": ["idle"]
+  },
+  {
+    "id": "shaking-head-no",
+    "chinese_name": "摇头否定",
+    "duration": 1.79,
+    "description": "轻微摇头表示否定或不同意",
+    "tags": ["specific"]
+  },
+  {
+    "id": "standing-idle",
+    "chinese_name": "站立待机",
+    "duration": 6.0,
+    "description": "站立状态的自然待机动作",
+    "tags": ["idle"]
+  },
+  {
+    "id": "talking",
+    "chinese_name": "说话交流",
+    "duration": 5.13,
+    "description": "手叉腰配合手势的说话动作",
+    "tags": ["specific"]
+  },
+  {
+    "id": "Thankful",
+    "chinese_name": "感谢",
+    "duration": 2.97,
+    "description": "表达感谢或感激",
+    "tags": ["specific"]
+  },
+  {
+    "id": "thinking",
+    "chinese_name": "思考",
+    "duration": 4.21,
+    "description": "陷入思考的动作，展现沉思的状态",
+    "tags": ["specific"]
+  },
+  {
+    "id": "thought-no",
+    "chinese_name": "嗯...不对",
+    "duration": 3.03,
+    "description": "表示否定或不认同的思考动作",
+    "tags": ["specific"]
+  },
+  {
+    "id": "waving",
+    "chinese_name": "挥手",
+    "duration": 4.7,
+    "description": "挥手打招呼或告别",
+    "tags": ["specific"]
+  },
+  {
+    "id": "weight-shift",
+    "chinese_name": "重心转移",
+    "duration": 9.42,
+    "description": "身体重心左右转移的动作",
+    "tags": ["idle"]
+  }
+]

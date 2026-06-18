@@ -1,0 +1,74 @@
+version: '3.8'
+
+services:
+  redis:
+    image: redis:7-alpine
+    container_name: broker-redis
+    expose:
+      - "6379"
+    volumes:
+      - broker_redis_data:/data  # Named volume for Redis persistence
+    networks:
+      - broker-network
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  postgres:
+    image: postgres:15
+    container_name: broker-postgres
+    environment:
+      POSTGRES_DB: broker_db
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_HOST_AUTH_METHOD: trust
+    ports:
+      - "5433:5432"
+    expose:
+      - "5432"
+    volumes:
+      - broker_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    networks:
+      - broker-network
+
+  broker-fastapi:
+    build: .
+    container_name: broker-fastapi
+    ports:
+      - "8080:8080"
+    env_file:
+      - .env  # Import all environment variables from .env file
+    environment:
+      # Docker-specific environment variables (override .env values if present)
+      - DATABASE_URL=postgresql://postgres:postgres@postgres:5432/broker_db
+      - PYTHONPATH=/app
+      - DOCKER_HOST_INTERNAL=host.docker.internal
+      - REDIS_URL=redis://redis:6379
+      - TZ=Asia/Shanghai
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    volumes:
+      - .:/app
+    networks:
+      - broker-network
+    command: gunicorn main:app -c gunicorn_config.py
+
+volumes:
+  broker_postgres_data:
+    driver: local
+  broker_redis_data:
+    driver: local
+
+networks:
+  broker-network:
+    driver: bridge 

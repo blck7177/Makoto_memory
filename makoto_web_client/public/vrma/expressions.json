@@ -1,0 +1,484 @@
+[
+  {
+    "id": "neutral",
+    "chinese_name": "中性",
+    "duration": 0.3,
+    "description": "默认中性表情",
+    "tags": ["base", "neutral"],
+    "blend_recipe": {
+      "neutral": 1.0
+    }
+  },
+  {
+    "id": "happy",
+    "chinese_name": "开心",
+    "duration": 0.3,
+    "description": "基础开心表情",
+    "tags": ["base", "positive"],
+    "blend_recipe": {
+      "happy": 1.0
+    }
+  },
+  {
+    "id": "angry",
+    "chinese_name": "生气",
+    "duration": 0.3,
+    "description": "基础生气表情",
+    "tags": ["base", "negative"],
+    "blend_recipe": {
+      "angry": 1.0
+    }
+  },
+  {
+    "id": "sad",
+    "chinese_name": "难过",
+    "duration": 0.3,
+    "description": "基础难过表情",
+    "tags": ["base", "negative"],
+    "blend_recipe": {
+      "sad": 1.0
+    }
+  },
+  {
+    "id": "relaxed",
+    "chinese_name": "放松",
+    "duration": 0.3,
+    "description": "基础放松表情",
+    "tags": ["base", "neutral"],
+    "blend_recipe": {
+      "relaxed": 1.0
+    }
+  },
+  {
+    "id": "surprised",
+    "chinese_name": "惊讶",
+    "duration": 0.3,
+    "description": "基础惊讶表情",
+    "tags": ["base", "reactive"],
+    "blend_recipe": {
+      "surprised": 1.0
+    }
+  },
+  {
+    "id": "blink",
+    "chinese_name": "眨眼",
+    "duration": 0.15,
+    "description": "双眼眨眼",
+    "tags": ["base", "blink"],
+    "blend_recipe": {
+      "blink": 1.0
+    }
+  },
+  {
+    "id": "blinkLeft",
+    "chinese_name": "左眼眨眼",
+    "duration": 0.15,
+    "description": "左眼单独眨眼",
+    "tags": ["base", "blink"],
+    "blend_recipe": {
+      "blinkLeft": 1.0
+    }
+  },
+  {
+    "id": "blinkRight",
+    "chinese_name": "右眼眨眼",
+    "duration": 0.15,
+    "description": "右眼单独眨眼",
+    "tags": ["base", "blink"],
+    "blend_recipe": {
+      "blinkRight": 1.0
+    }
+  },
+  {
+    "id": "aa",
+    "chinese_name": "口型-啊",
+    "duration": 0.3,
+    "description": "口型：啊（a）音",
+    "tags": ["base", "viseme"],
+    "blend_recipe": {
+      "aa": 1.0
+    }
+  },
+  {
+    "id": "ih",
+    "chinese_name": "口型-衣",
+    "duration": 0.3,
+    "description": "口型：衣（i）音",
+    "tags": ["base", "viseme"],
+    "blend_recipe": {
+      "ih": 1.0
+    }
+  },
+  {
+    "id": "ou",
+    "chinese_name": "口型-呜",
+    "duration": 0.3,
+    "description": "口型：呜（u）音",
+    "tags": ["base", "viseme"],
+    "blend_recipe": {
+      "ou": 1.0
+    }
+  },
+  {
+    "id": "ee",
+    "chinese_name": "口型-诶",
+    "duration": 0.3,
+    "description": "口型：诶（e）音",
+    "tags": ["base", "viseme"],
+    "blend_recipe": {
+      "ee": 1.0
+    }
+  },
+  {
+    "id": "oh",
+    "chinese_name": "口型-哦",
+    "duration": 0.3,
+    "description": "口型：哦（o）音",
+    "tags": ["base", "viseme"],
+    "blend_recipe": {
+      "oh": 1.0
+    }
+  },
+  {
+    "id": "slight_smile",
+    "chinese_name": "轻微微笑",
+    "duration": 0.3,
+    "description": "礼貌、含蓄的微笑",
+    "tags": ["blended", "smile", "positive"],
+    "blend_recipe": {
+      "happy": 0.35,
+      "relaxed": 0.1
+    }
+  },
+  {
+    "id": "warm_smile",
+    "chinese_name": "温暖微笑",
+    "duration": 0.3,
+    "description": "友好、亲切的微笑",
+    "tags": ["blended", "smile", "positive"],
+    "blend_recipe": {
+      "happy": 0.7,
+      "relaxed": 0.3
+    }
+  },
+  {
+    "id": "big_smile",
+    "chinese_name": "灿烂笑容",
+    "duration": 0.3,
+    "description": "非常开心的大笑",
+    "tags": ["blended", "smile", "positive"],
+    "blend_recipe": {
+      "happy": 1.0,
+      "relaxed": 0.2
+    }
+  },
+  {
+    "id": "smirk",
+    "chinese_name": "得意笑",
+    "duration": 0.3,
+    "description": "有点狡黠、得意的笑容",
+    "tags": ["blended", "smile", "playful"],
+    "blend_recipe": {
+      "happy": 0.45,
+      "relaxed": 0.2,
+      "blinkLeft": 0.25
+    }
+  },
+  {
+    "id": "relieved",
+    "chinese_name": "如释重负",
+    "duration": 0.4,
+    "description": "放下心来的轻松感",
+    "tags": ["blended", "complex", "positive"],
+    "blend_recipe": {
+      "happy": 0.5,
+      "relaxed": 0.7
+    }
+  },
+  {
+    "id": "nervous",
+    "chinese_name": "紧张",
+    "duration": 0.3,
+    "description": "紧张不安的情绪",
+    "tags": ["blended", "complex", "negative"],
+    "blend_recipe": {
+      "surprised": 0.4,
+      "sad": 0.3
+    }
+  },
+  {
+    "id": "worried",
+    "chinese_name": "担忧",
+    "duration": 0.3,
+    "description": "担心、忧虑的表情",
+    "tags": ["blended", "complex", "negative"],
+    "blend_recipe": {
+      "sad": 0.6,
+      "surprised": 0.3
+    }
+  },
+  {
+    "id": "frustrated",
+    "chinese_name": "沮丧",
+    "duration": 0.3,
+    "description": "挫败、沮丧的心情",
+    "tags": ["blended", "complex", "negative"],
+    "blend_recipe": {
+      "angry": 0.4,
+      "sad": 0.6
+    }
+  },
+  {
+    "id": "annoyed",
+    "chinese_name": "烦恼",
+    "duration": 0.3,
+    "description": "烦躁、不耐烦的感觉",
+    "tags": ["blended", "complex", "negative"],
+    "blend_recipe": {
+      "angry": 0.5,
+      "relaxed": 0.2
+    }
+  },
+  {
+    "id": "disappointed",
+    "chinese_name": "失望",
+    "duration": 0.4,
+    "description": "失落、失望的情绪",
+    "tags": ["blended", "complex", "negative"],
+    "blend_recipe": {
+      "sad": 0.7,
+      "relaxed": 0.15
+    }
+  },
+  {
+    "id": "thoughtful",
+    "chinese_name": "沉思",
+    "duration": 0.3,
+    "description": "认真思考的状态",
+    "tags": ["blended", "cognitive", "neutral"],
+    "blend_recipe": {
+      "relaxed": 0.6,
+      "sad": 0.2
+    }
+  },
+  {
+    "id": "curious",
+    "chinese_name": "好奇",
+    "duration": 0.3,
+    "description": "充满好奇心的表情",
+    "tags": ["blended", "cognitive", "positive"],
+    "blend_recipe": {
+      "surprised": 0.5,
+      "happy": 0.25
+    }
+  },
+  {
+    "id": "confused",
+    "chinese_name": "困惑",
+    "duration": 0.3,
+    "description": "迷惑不解的样子",
+    "tags": ["blended", "cognitive", "neutral"],
+    "blend_recipe": {
+      "surprised": 0.5,
+      "sad": 0.25
+    }
+  },
+  {
+    "id": "skeptical",
+    "chinese_name": "怀疑",
+    "duration": 0.3,
+    "description": "质疑、怀疑的态度",
+    "tags": ["blended", "cognitive", "neutral"],
+    "blend_recipe": {
+      "angry": 0.3,
+      "surprised": 0.25
+    }
+  },
+  {
+    "id": "focused",
+    "chinese_name": "专注",
+    "duration": 0.3,
+    "description": "集中注意力的状态",
+    "tags": ["blended", "cognitive", "neutral"],
+    "blend_recipe": {
+      "relaxed": 0.5,
+      "blinkLeft": 0.15
+    }
+  },
+  {
+    "id": "playful",
+    "chinese_name": "顽皮",
+    "duration": 0.3,
+    "description": "顽皮、爱玩的样子",
+    "tags": ["blended", "playful", "positive"],
+    "blend_recipe": {
+      "happy": 0.6,
+      "surprised": 0.2
+    }
+  },
+  {
+    "id": "mischievous",
+    "chinese_name": "淘气",
+    "duration": 0.3,
+    "description": "淘气、恶作剧的表情",
+    "tags": ["blended", "playful", "positive"],
+    "blend_recipe": {
+      "happy": 0.55,
+      "blinkLeft": 0.4
+    }
+  },
+  {
+    "id": "wink",
+    "chinese_name": "俏皮眨眼",
+    "duration": 0.2,
+    "description": "单眼眨眼配合微笑",
+    "tags": ["blended", "playful", "positive"],
+    "blend_recipe": {
+      "blinkLeft": 1.0,
+      "happy": 0.35
+    }
+  },
+  {
+    "id": "cheeky",
+    "chinese_name": "调皮",
+    "duration": 0.3,
+    "description": "调皮捣蛋的笑容",
+    "tags": ["blended", "playful", "positive"],
+    "blend_recipe": {
+      "happy": 0.5,
+      "relaxed": 0.2,
+      "blinkRight": 0.3
+    }
+  },
+  {
+    "id": "sympathetic",
+    "chinese_name": "同情",
+    "duration": 0.4,
+    "description": "同情、怜悯的表情",
+    "tags": ["blended", "empathy", "neutral"],
+    "blend_recipe": {
+      "sad": 0.45,
+      "relaxed": 0.3
+    }
+  },
+  {
+    "id": "concerned",
+    "chinese_name": "关切",
+    "duration": 0.3,
+    "description": "关心、担心的眼神",
+    "tags": ["blended", "empathy", "neutral"],
+    "blend_recipe": {
+      "sad": 0.5,
+      "surprised": 0.3
+    }
+  },
+  {
+    "id": "empathetic",
+    "chinese_name": "共鸣",
+    "duration": 0.4,
+    "description": "理解、感同身受的表情",
+    "tags": ["blended", "empathy", "positive"],
+    "blend_recipe": {
+      "sad": 0.3,
+      "happy": 0.25,
+      "relaxed": 0.3
+    }
+  },
+  {
+    "id": "comforting",
+    "chinese_name": "安慰",
+    "duration": 0.4,
+    "description": "安慰、抚慰的温柔表情",
+    "tags": ["blended", "empathy", "positive"],
+    "blend_recipe": {
+      "relaxed": 0.6,
+      "happy": 0.3
+    }
+  },
+  {
+    "id": "amazed",
+    "chinese_name": "惊叹",
+    "duration": 0.3,
+    "description": "惊讶并带着喜悦",
+    "tags": ["blended", "surprise", "positive"],
+    "blend_recipe": {
+      "surprised": 0.7,
+      "happy": 0.4
+    }
+  },
+  {
+    "id": "shocked",
+    "chinese_name": "震惊",
+    "duration": 0.25,
+    "description": "极度震惊的反应",
+    "tags": ["blended", "surprise", "reactive"],
+    "blend_recipe": {
+      "surprised": 1.0
+    }
+  },
+  {
+    "id": "slightly_surprised",
+    "chinese_name": "轻微惊讶",
+    "duration": 0.3,
+    "description": "稍有意外的表情",
+    "tags": ["blended", "surprise", "reactive"],
+    "blend_recipe": {
+      "surprised": 0.4
+    }
+  },
+  {
+    "id": "alarmed",
+    "chinese_name": "惊恐",
+    "duration": 0.25,
+    "description": "惊吓、恐慌的表情",
+    "tags": ["blended", "surprise", "negative"],
+    "blend_recipe": {
+      "surprised": 0.6,
+      "sad": 0.4
+    }
+  },
+  {
+    "id": "calm",
+    "chinese_name": "平静",
+    "duration": 0.4,
+    "description": "平和、冷静的状态",
+    "tags": ["blended", "misc", "neutral"],
+    "blend_recipe": {
+      "relaxed": 0.8
+    }
+  },
+  {
+    "id": "tired",
+    "chinese_name": "疲惫",
+    "duration": 0.5,
+    "description": "疲倦、困乏的样子",
+    "tags": ["blended", "misc", "neutral"],
+    "blend_recipe": {
+      "relaxed": 0.5,
+      "sad": 0.3,
+      "blink": 0.4
+    }
+  },
+  {
+    "id": "content",
+    "chinese_name": "满意",
+    "duration": 0.4,
+    "description": "满足、知足的表情",
+    "tags": ["blended", "misc", "positive"],
+    "blend_recipe": {
+      "happy": 0.4,
+      "relaxed": 0.5
+    }
+  },
+  {
+    "id": "uncertain",
+    "chinese_name": "不确定",
+    "duration": 0.3,
+    "description": "犹豫、不确定的状态",
+    "tags": ["blended", "misc", "neutral"],
+    "blend_recipe": {
+      "surprised": 0.3,
+      "sad": 0.2
+    }
+  }
+]
